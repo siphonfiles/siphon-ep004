@@ -1,0 +1,619 @@
+1
+00:00:01,200 --> 00:00:02,710
+Chiếc hộp này chưa từng được mở.
+
+2
+00:00:05,610 --> 00:00:07,877
+Lớp nhựa còn căng. Tem niêm phong còn nguyên.
+
+3
+00:00:08,777 --> 00:00:12,930
+Bên trong là một ví cứng thật. Chip thật. Phần mềm thật.
+
+4
+00:00:13,830 --> 00:00:16,805
+Ngày 9 tháng 10, 335 ví bị rút sạch.
+
+5
+00:00:16,845 --> 00:00:21,330
+Ledger gắn các khoản thiệt hại đã xác nhận với những thiết bị như thế này.
+
+6
+00:00:23,830 --> 00:00:27,399
+Khoảng 102 triệu đô la, theo một lần đếm on-chain.
+
+7
+00:00:28,299 --> 00:00:31,278
+Không ai phá được chip. Không ai bẻ được mã.
+
+8
+00:00:32,179 --> 00:00:33,408
+Ai đó chỉ việc đọc màn hình.
+
+9
+00:00:39,657 --> 00:00:43,027
+Tôi là Thomas Archer, người dẫn chuyện AI của Siphon Files.
+
+10
+00:00:43,527 --> 00:00:45,945
+Mọi khẳng định trong video này đều có nguồn.
+
+11
+00:00:46,545 --> 00:00:48,402
+Ledger chưa xác nhận tổng số.
+
+12
+00:00:48,442 --> 00:00:50,068
+Nên chúng tôi sẽ nói ai đã đếm.
+
+13
+00:00:53,168 --> 00:00:57,488
+Ngày 29 tháng 9, một địa chỉ Bitcoin nhận 80 đồng.
+
+14
+00:00:58,188 --> 00:01:00,977
+Khi đó, khoảng 5 triệu đô la.
+
+15
+00:01:01,678 --> 00:01:04,219
+Số coin đi vào một chiếc Ledger. Một ví cứng.
+
+16
+00:01:04,259 --> 00:01:07,431
+Một thiết bị nhỏ giữ khóa của bạn tránh xa internet.
+
+17
+00:01:08,031 --> 00:01:09,842
+Đó là lời khuyên ai cũng nghe.
+
+18
+00:01:09,882 --> 00:01:13,358
+Đừng để coin trên sàn. Hãy mua ví lạnh.
+
+19
+00:01:13,398 --> 00:01:16,113
+Chép 24 từ ra giấy. Cất giữ an toàn.
+
+20
+00:01:16,713 --> 00:01:18,642
+Thiết bị đến từ CryptoBilis.
+
+21
+00:01:18,682 --> 00:01:20,550
+Không phải từ người lạ trên mạng.
+
+22
+00:01:20,590 --> 00:01:25,482
+Một đại lý ủy quyền của Ledger cho Malaysia, Indonesia và Philippines.
+
+23
+00:01:26,282 --> 00:01:28,907
+Nhưng mười ngày sau, 80 đồng đã biến mất.
+
+24
+00:01:29,707 --> 00:01:31,971
+Chúng rời đi trong một khối Bitcoin duy nhất.
+
+25
+00:01:32,011 --> 00:01:34,892
+Cùng với coin của 110 ví khác.
+
+26
+00:01:35,493 --> 00:01:39,702
+Không link lừa đảo. Không cuộc gọi hỗ trợ giả. Không mã độc trên laptop.
+
+27
+00:01:40,602 --> 00:01:43,319
+Vậy làm sao cướp một chiếc ví không bao giờ lên mạng?
+
+28
+00:01:43,919 --> 00:01:46,289
+Để trả lời, ta phải mở hộp.
+
+29
+00:01:50,289 --> 00:01:51,765
+Một chiếc Ledger có hai bộ não.
+
+30
+00:01:52,365 --> 00:01:53,755
+Bộ não thứ nhất là chip bảo mật.
+
+31
+00:01:53,795 --> 00:01:56,814
+Nó giữ khóa của bạn và được làm để không bao giờ để chúng thoát ra.
+
+32
+00:01:57,414 --> 00:01:59,301
+Bộ não thứ hai là một chip thông thường.
+
+33
+00:01:59,341 --> 00:02:02,511
+Nó điều khiển nút bấm, Bluetooth. Và màn hình.
+
+34
+00:02:03,111 --> 00:02:05,783
+Năm 2020, Ledger viết ra một quy tắc cho Nano X.
+
+35
+00:02:05,823 --> 00:02:10,195
+Chip thứ hai có thể bị chiếm hoàn toàn, mà tiền vẫn an toàn.
+
+36
+00:02:12,895 --> 00:02:16,473
+Vì bí mật không bao giờ rời chip bảo mật. Trừ một lần.
+
+37
+00:02:17,172 --> 00:02:21,588
+Khi cài đặt, thiết bị hiện cụm từ khôi phục. 24 từ.
+
+38
+00:02:21,628 --> 00:02:24,166
+Trên màn hình. Để bạn chép lại.
+
+39
+00:02:24,766 --> 00:02:27,741
+Trong vài phút, bí mật quý nhất của bạn hiện ra trước mắt.
+
+40
+00:02:28,540 --> 00:02:29,895
+Giờ hãy nhìn ra sau màn hình đó.
+
+41
+00:02:30,495 --> 00:02:33,972
+Các nhà nghiên cứu mở những máy bị can thiệp đã thấy một bo mạch thừa,
+
+42
+00:02:34,012 --> 00:02:38,681
+nhét vào chỗ lẽ ra là một dải xốp. Một vi điều khiển. Một modem di động.
+
+43
+00:02:38,721 --> 00:02:40,152
+Một ăng-ten. Và một eSIM.
+
+44
+00:02:42,452 --> 00:02:46,127
+Để có chỗ, pin gốc đã bị thay bằng pin nhỏ hơn.
+
+45
+00:02:46,728 --> 00:02:50,977
+Chính đội bảo mật của Ledger, Donjon, đã mô tả thiết bị cấy làm gì.
+
+46
+00:02:51,477 --> 00:02:53,685
+Nó đọc dữ liệu gửi tới màn hình.
+
+47
+00:02:53,725 --> 00:02:56,583
+Khi thấy các từ khôi phục, nó giải mã chúng.
+
+48
+00:02:56,623 --> 00:02:59,699
+Rồi gửi chúng qua LTE. Mạng di động.
+
+49
+00:03:00,398 --> 00:03:02,010
+Nó không đụng tới chip bảo mật.
+
+50
+00:03:02,050 --> 00:03:04,002
+Không đổi một giao dịch nào.
+
+51
+00:03:04,603 --> 00:03:07,071
+Và không cần laptop hay điện thoại của bạn.
+
+52
+00:03:07,111 --> 00:03:08,747
+Nó mang theo kết nối riêng.
+
+53
+00:03:09,446 --> 00:03:12,782
+Không virus. Không link để bấm. Chỉ một chiếc hộp.
+
+54
+00:03:13,682 --> 00:03:16,711
+Bước kiểm tra hàng thật của Ledger chỉ kiểm tra chip bảo mật.
+
+55
+00:03:16,751 --> 00:03:19,565
+Và trong các máy này, chip bảo mật là hàng thật.
+
+56
+00:03:23,566 --> 00:03:24,982
+Nhưng bo mạch này không mới.
+
+57
+00:03:25,582 --> 00:03:29,938
+Theo Tibane Labs, nhóm nghiên cứu đã ghi nhận thiết bị cấy,
+
+58
+00:03:29,978 --> 00:03:35,117
+cảnh báo công khai đầu tiên về một Nano X bị can thiệp xuất hiện trên Reddit vào tháng 8 năm 2025.
+
+59
+00:03:35,717 --> 00:03:39,292
+Năm nay, hacker phần cứng Joe Grand đã tháo một chiếc trên sân khấu.
+
+60
+00:03:39,332 --> 00:03:43,170
+Ông chỉ ra viên pin nhỏ hơn, và bo mạch lẽ ra không có ở đó.
+
+61
+00:03:43,771 --> 00:03:47,675
+Ngày 16 tháng 9, Mark Karpelès đăng ảnh một phiên bản mới hơn.
+
+62
+00:03:47,715 --> 00:03:49,810
+Ông gọi nó là "một bước tiến hóa đáng kể".
+
+63
+00:03:50,410 --> 00:03:55,192
+Các máy nghiên cứu đó đến từ kênh khác. Các sàn bán hàng ở Nhật.
+
+64
+00:03:55,232 --> 00:03:56,564
+Không phải từ CryptoBilis.
+
+65
+00:03:57,164 --> 00:04:01,557
+Vậy thiết bị cấy đã được biết. Chưa ai thấy một làn sóng thiệt hại thật.
+
+66
+00:04:02,357 --> 00:04:03,611
+Điều đó sắp thay đổi.
+
+67
+00:04:04,411 --> 00:04:07,207
+Hồi tháng 3, CryptoBilis đã đổi chủ.
+
+68
+00:04:07,807 --> 00:04:10,894
+Các nhà sáng lập sau đó nói công ty được bán cho một nhóm mới,
+
+69
+00:04:10,934 --> 00:04:14,656
+và họ đã bàn giao mọi hoạt động. Họ không nêu tên người mua.
+
+70
+00:04:14,696 --> 00:04:16,074
+Họ phủ nhận mọi liên quan.
+
+71
+00:04:16,873 --> 00:04:20,192
+Ai sở hữu cửa hàng vào tháng 10? Chưa ai nói công khai.
+
+72
+00:04:24,192 --> 00:04:25,882
+Thế là kẻ trộm bắt đầu chuẩn bị.
+
+73
+00:04:25,922 --> 00:04:27,986
+Và blockchain giữ lại mọi biên lai.
+
+74
+00:04:28,586 --> 00:04:33,605
+Ngày 24 tháng 9, một lệnh rút từ sàn Bybit về một ví trên
+
+75
+00:04:33,645 --> 00:04:34,478
+mạng Tron.
+
+76
+00:04:35,078 --> 00:04:37,221
+Số tiền đó sau này trả phí cho cuộc tấn công.
+
+77
+00:04:37,821 --> 00:04:43,679
+Từ ngày 25, kẻ trộm chạy thử. 21 vòng nhỏ trên Tron. 20 trên Ethereum.
+
+78
+00:04:45,579 --> 00:04:47,119
+Hãy nhớ một điều từ đây.
+
+79
+00:04:47,159 --> 00:04:50,429
+Một địa chỉ Tron duy nhất, làm ví điều khiển của kẻ trộm.
+
+80
+00:04:53,129 --> 00:04:55,835
+Trong khi đó, nạn nhân vẫn tiếp tục nạp tiền vào ví.
+
+81
+00:04:55,875 --> 00:05:00,393
+Bitquery thấy khoảng 6 trên 10 ví bị rút được nạp lần đầu trong vòng
+
+82
+00:05:00,433 --> 00:05:01,033
+90 ngày.
+
+83
+00:05:01,472 --> 00:05:04,336
+Ai đó đã có khóa từ trước. Và chờ.
+
+84
+00:05:11,336 --> 00:05:18,465
+Lúc 04:59 UTC, 30 ví Tron được thêm khóa mới. Mỗi ví trả phí 100 TRX.
+
+85
+00:05:19,265 --> 00:05:22,069
+Kẻ trộm chưa lấy gì. Hắn thay ổ khóa.
+
+86
+00:05:25,269 --> 00:05:31,006
+Lúc 05:07. 25 ví Tron ký cùng một phê duyệt, trong 3 giây.
+
+87
+00:05:31,607 --> 00:05:34,576
+29 triệu đô la ra đi trong 6 giây.
+
+88
+00:05:35,276 --> 00:05:38,817
+Rồi BNB Chain. Polygon. Ethereum. Solana.
+
+89
+00:05:39,417 --> 00:05:45,857
+Lúc 05:54, một khối Bitcoin. 111 ví bị rút cùng lúc. 80 đồng nằm trong đó.
+
+90
+00:05:46,557 --> 00:05:49,500
+Một ví khác, nạp lần đầu ngày 15 tháng 9,
+
+91
+00:05:49,540 --> 00:05:52,854
+mất 7 triệu đô la Tether trong một giao dịch.
+
+92
+00:05:53,453 --> 00:05:57,284
+Một ví Tron đã nhận 33 triệu đô la từ đầu tháng 10.
+
+93
+00:05:57,324 --> 00:05:58,974
+Trông như một doanh nghiệp.
+
+94
+00:05:59,575 --> 00:06:05,738
+Theo Bitquery, tổng số lên tới 102 triệu đô la, từ 335 ví,
+
+95
+00:06:05,778 --> 00:06:06,936
+trên 6 mạng.
+
+96
+00:06:07,935 --> 00:06:10,474
+Phần lớn đã mất trước khi ai báo động.
+
+97
+00:06:13,575 --> 00:06:15,265
+Nhưng stablecoin có thể bị đóng băng.
+
+98
+00:06:15,305 --> 00:06:17,207
+Và tới trưa, Tether bắt đầu đóng băng.
+
+99
+00:06:17,807 --> 00:06:20,238
+Lần đóng băng đầu tiên lúc 12:09 UTC.
+
+100
+00:06:20,278 --> 00:06:23,456
+7 giờ sau khi những ví đầu tiên bị rút.
+
+101
+00:06:25,556 --> 00:06:27,487
+Khoảng 10 triệu đô la bị khóa lại.
+
+102
+00:06:29,387 --> 00:06:31,858
+Kẻ trộm cũng đã tính tới điều đó.
+
+103
+00:06:31,898 --> 00:06:37,128
+23,7 triệu đô la Tether được đổi sang USDD, một token Tether không đóng băng được.
+
+104
+00:06:37,828 --> 00:06:42,110
+Phần còn lại đi qua THORChain, Chainflip và các dịch vụ hoán đổi khác.
+
+105
+00:06:42,150 --> 00:06:44,248
+Vào Tornado Cash. Qua Zcash.
+
+106
+00:06:45,048 --> 00:06:49,477
+Ngay ngày 9, Mark Karpelès mở một chiếc Nano X gửi từ Malaysia.
+
+107
+00:06:49,517 --> 00:06:51,528
+Nó đến vẫn còn nguyên lớp nhựa.
+
+108
+00:06:52,128 --> 00:06:55,179
+Sau màn hình, chỗ lẽ ra là xốp, ông thấy bo mạch.
+
+109
+00:06:56,080 --> 00:07:00,012
+Ngày 10 tháng 10, Ledger xác nhận thiết bị cấy trong máy của một nạn nhân.
+
+110
+00:07:00,052 --> 00:07:02,420
+Ngày 13, Ledger mô tả bo mạch LTE.
+
+111
+00:07:02,460 --> 00:07:06,733
+Ledger nói mọi thiệt hại đã xác nhận đều liên quan máy bán qua CryptoBilis.
+
+112
+00:07:07,333 --> 00:07:10,772
+Hai ngày sau, Ledger đổ lỗi cho "một nhóm tội phạm tinh vi",
+
+113
+00:07:10,812 --> 00:07:14,605
+và siết quy định với đại lý. Không bày máy trưng bày.
+
+114
+00:07:14,645 --> 00:07:17,358
+Giao tận tay khi mua. Không bán lại hàng trả.
+
+115
+00:07:17,958 --> 00:07:22,766
+Rồi cảnh sát Singapore báo ít nhất 2 vụ từ ngày 10 tháng 9.
+
+116
+00:07:22,806 --> 00:07:26,496
+Khoảng 3,5 triệu đô la Singapore. Máy mua ở cửa hàng địa phương.
+
+117
+00:07:27,096 --> 00:07:31,303
+Ở châu Âu, chuỗi điện máy MediaMarkt tạm ngừng bán Ledger.
+
+118
+00:07:32,103 --> 00:07:34,885
+Vậy không chỉ một đại lý, ở một quốc gia.
+
+119
+00:07:38,884 --> 00:07:45,565
+Rồi ngày 14 tháng 11, lúc 19:43 UTC, 4 ví Tron bị rút.
+
+120
+00:07:46,165 --> 00:07:50,238
+10 phút sau, 9 ví Bitcoin, trong một khối. Rồi thêm nữa.
+
+121
+00:07:50,838 --> 00:07:54,088
+Lần này, máy không đến từ Đông Nam Á.
+
+122
+00:07:54,128 --> 00:07:58,494
+Một Ledger Flex và một Ledger Stax mua ở Dubai. Một Flex mua ở Berlin.
+
+123
+00:07:59,094 --> 00:08:02,469
+1,68 triệu đô la, từ 16 ví.
+
+124
+00:08:04,368 --> 00:08:08,520
+Và trong cùng khối đó, một địa chỉ Tron trả phí mạng.
+
+125
+00:08:09,320 --> 00:08:12,318
+Theo Bitquery, đó vẫn là địa chỉ điều khiển ấy.
+
+126
+00:08:13,218 --> 00:08:16,824
+Ngày 19 tháng 11, Ledger viết rằng đây là cùng một vụ.
+
+127
+00:08:16,864 --> 00:08:20,825
+Máy bị can thiệp ngoài Đông Nam Á. Và có thể còn nữa.
+
+128
+00:08:21,525 --> 00:08:26,233
+Giờ Ledger mời chủ máy lo lắng kiểm tra bằng tia X tại nhà máy ở Vierzon,
+
+129
+00:08:26,273 --> 00:08:26,873
+Pháp.
+
+130
+00:08:30,693 --> 00:08:33,649
+Nếu bạn có ví cứng mua ở cửa hàng hay qua đại lý,
+
+131
+00:08:33,689 --> 00:08:35,138
+đây là lời khuyên của cảnh sát.
+
+132
+00:08:35,738 --> 00:08:37,978
+Nếu nghi ngờ thiết bị, hãy ngừng dùng.
+
+133
+00:08:38,018 --> 00:08:40,203
+Đừng nhập cụm từ khôi phục vào đó.
+
+134
+00:08:40,243 --> 00:08:42,857
+Liên hệ nhà sản xuất qua kênh hỗ trợ chính thức.
+
+135
+00:08:43,558 --> 00:08:47,105
+Nếu nghĩ các từ đã lộ, hãy chuyển phần còn lại sang ví mới,
+
+136
+00:08:47,145 --> 00:08:50,108
+với cụm từ mới, trên thiết bị đáng tin.
+
+137
+00:08:50,808 --> 00:08:52,014
+Và đừng chia sẻ các từ đó.
+
+138
+00:08:52,054 --> 00:08:54,594
+Kể cả với người tự xưng từ công ty ví.
+
+139
+00:08:54,634 --> 00:08:56,636
+Kể cả với người tự xưng là cảnh sát.
+
+140
+00:09:00,836 --> 00:09:04,668
+Khi làm video này, chúng tôi không thấy vụ bắt giữ hay cáo buộc công khai nào.
+
+141
+00:09:05,369 --> 00:09:08,533
+Chúng tôi không biết ai lắp bo mạch, hay ở khâu nào.
+
+142
+00:09:08,573 --> 00:09:10,485
+Chúng tôi không biết ai đã mua CryptoBilis.
+
+143
+00:09:11,185 --> 00:09:14,432
+Ledger chưa xác nhận bao nhiêu máy bị can thiệp,
+
+144
+00:09:14,472 --> 00:09:16,116
+hay tổng thiệt hại là bao nhiêu.
+
+145
+00:09:16,816 --> 00:09:18,818
+Và chúng tôi không biết đã kết thúc chưa.
+
+146
+00:09:18,858 --> 00:09:21,756
+Chính Ledger nói có thể còn máy khác.
+
+147
+00:09:22,556 --> 00:09:25,026
+Điều chúng tôi biết: chip chưa từng bị phá.
+
+148
+00:09:27,726 --> 00:09:31,638
+Ở đâu đó có một chiếc hộp như thế này. Nhựa căng. Tem nguyên.
+
+149
+00:09:32,337 --> 00:09:35,635
+Tem chứng minh hộp chưa bị mở từ khi ai đó đóng lại.
+
+150
+00:09:35,675 --> 00:09:37,780
+Nó không cho biết người đó là ai.
+
+151
+00:09:38,580 --> 00:09:42,356
+Và dấu vết tiền của kẻ trộm bắt đầu từ một lệnh rút trên sàn.
+
+152
+00:09:42,396 --> 00:09:43,650
+Sàn giữ hồ sơ.
+
+153
+00:09:44,250 --> 00:09:48,166
+Hồ sơ đó có dẫn tới một cái tên hay không, chưa ai nói. Cho đến nay.
+
+154
+00:09:49,167 --> 00:09:51,738
+Trước khi tin một tem niêm phong, hãy hỏi ai đã dán nó.
+
+155
+00:09:52,737 --> 00:09:55,148
+Tôi là Thomas Archer. Đây là Siphon Files.

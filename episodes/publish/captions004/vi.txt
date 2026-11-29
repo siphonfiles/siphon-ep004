@@ -1,0 +1,155 @@
+Chiếc hộp này chưa từng được mở.
+Lớp nhựa còn căng. Tem niêm phong còn nguyên.
+Bên trong là một ví cứng thật. Chip thật. Phần mềm thật.
+Ngày 9 tháng 10, 335 ví bị rút sạch.
+Ledger gắn các khoản thiệt hại đã xác nhận với những thiết bị như thế này.
+Khoảng 102 triệu đô la, theo một lần đếm on-chain.
+Không ai phá được chip. Không ai bẻ được mã.
+Ai đó chỉ việc đọc màn hình.
+Tôi là Thomas Archer, người dẫn chuyện AI của Siphon Files.
+Mọi khẳng định trong video này đều có nguồn.
+Ledger chưa xác nhận tổng số.
+Nên chúng tôi sẽ nói ai đã đếm.
+Ngày 29 tháng 9, một địa chỉ Bitcoin nhận 80 đồng.
+Khi đó, khoảng 5 triệu đô la.
+Số coin đi vào một chiếc Ledger. Một ví cứng.
+Một thiết bị nhỏ giữ khóa của bạn tránh xa internet.
+Đó là lời khuyên ai cũng nghe.
+Đừng để coin trên sàn. Hãy mua ví lạnh.
+Chép 24 từ ra giấy. Cất giữ an toàn.
+Thiết bị đến từ CryptoBilis.
+Không phải từ người lạ trên mạng.
+Một đại lý ủy quyền của Ledger cho Malaysia, Indonesia và Philippines.
+Nhưng mười ngày sau, 80 đồng đã biến mất.
+Chúng rời đi trong một khối Bitcoin duy nhất.
+Cùng với coin của 110 ví khác.
+Không link lừa đảo. Không cuộc gọi hỗ trợ giả. Không mã độc trên laptop.
+Vậy làm sao cướp một chiếc ví không bao giờ lên mạng?
+Để trả lời, ta phải mở hộp.
+Một chiếc Ledger có hai bộ não.
+Bộ não thứ nhất là chip bảo mật.
+Nó giữ khóa của bạn và được làm để không bao giờ để chúng thoát ra.
+Bộ não thứ hai là một chip thông thường.
+Nó điều khiển nút bấm, Bluetooth. Và màn hình.
+Năm 2020, Ledger viết ra một quy tắc cho Nano X.
+Chip thứ hai có thể bị chiếm hoàn toàn, mà tiền vẫn an toàn.
+Vì bí mật không bao giờ rời chip bảo mật. Trừ một lần.
+Khi cài đặt, thiết bị hiện cụm từ khôi phục. 24 từ.
+Trên màn hình. Để bạn chép lại.
+Trong vài phút, bí mật quý nhất của bạn hiện ra trước mắt.
+Giờ hãy nhìn ra sau màn hình đó.
+Các nhà nghiên cứu mở những máy bị can thiệp đã thấy một bo mạch thừa,
+nhét vào chỗ lẽ ra là một dải xốp. Một vi điều khiển. Một modem di động.
+Một ăng-ten. Và một eSIM.
+Để có chỗ, pin gốc đã bị thay bằng pin nhỏ hơn.
+Chính đội bảo mật của Ledger, Donjon, đã mô tả thiết bị cấy làm gì.
+Nó đọc dữ liệu gửi tới màn hình.
+Khi thấy các từ khôi phục, nó giải mã chúng.
+Rồi gửi chúng qua LTE. Mạng di động.
+Nó không đụng tới chip bảo mật.
+Không đổi một giao dịch nào.
+Và không cần laptop hay điện thoại của bạn.
+Nó mang theo kết nối riêng.
+Không virus. Không link để bấm. Chỉ một chiếc hộp.
+Bước kiểm tra hàng thật của Ledger chỉ kiểm tra chip bảo mật.
+Và trong các máy này, chip bảo mật là hàng thật.
+Nhưng bo mạch này không mới.
+Theo Tibane Labs, nhóm nghiên cứu đã ghi nhận thiết bị cấy,
+cảnh báo công khai đầu tiên về một Nano X bị can thiệp xuất hiện trên Reddit vào tháng 8 năm 2025.
+Năm nay, hacker phần cứng Joe Grand đã tháo một chiếc trên sân khấu.
+Ông chỉ ra viên pin nhỏ hơn, và bo mạch lẽ ra không có ở đó.
+Ngày 16 tháng 9, Mark Karpelès đăng ảnh một phiên bản mới hơn.
+Ông gọi nó là "một bước tiến hóa đáng kể".
+Các máy nghiên cứu đó đến từ kênh khác. Các sàn bán hàng ở Nhật.
+Không phải từ CryptoBilis.
+Vậy thiết bị cấy đã được biết. Chưa ai thấy một làn sóng thiệt hại thật.
+Điều đó sắp thay đổi.
+Hồi tháng 3, CryptoBilis đã đổi chủ.
+Các nhà sáng lập sau đó nói công ty được bán cho một nhóm mới,
+và họ đã bàn giao mọi hoạt động. Họ không nêu tên người mua.
+Họ phủ nhận mọi liên quan.
+Ai sở hữu cửa hàng vào tháng 10? Chưa ai nói công khai.
+Thế là kẻ trộm bắt đầu chuẩn bị.
+Và blockchain giữ lại mọi biên lai.
+Ngày 24 tháng 9, một lệnh rút từ sàn Bybit về một ví trên
+mạng Tron.
+Số tiền đó sau này trả phí cho cuộc tấn công.
+Từ ngày 25, kẻ trộm chạy thử. 21 vòng nhỏ trên Tron. 20 trên Ethereum.
+Hãy nhớ một điều từ đây.
+Một địa chỉ Tron duy nhất, làm ví điều khiển của kẻ trộm.
+Trong khi đó, nạn nhân vẫn tiếp tục nạp tiền vào ví.
+Bitquery thấy khoảng 6 trên 10 ví bị rút được nạp lần đầu trong vòng
+90 ngày.
+Ai đó đã có khóa từ trước. Và chờ.
+Lúc 04:59 UTC, 30 ví Tron được thêm khóa mới. Mỗi ví trả phí 100 TRX.
+Kẻ trộm chưa lấy gì. Hắn thay ổ khóa.
+Lúc 05:07. 25 ví Tron ký cùng một phê duyệt, trong 3 giây.
+29 triệu đô la ra đi trong 6 giây.
+Rồi BNB Chain. Polygon. Ethereum. Solana.
+Lúc 05:54, một khối Bitcoin. 111 ví bị rút cùng lúc. 80 đồng nằm trong đó.
+Một ví khác, nạp lần đầu ngày 15 tháng 9,
+mất 7 triệu đô la Tether trong một giao dịch.
+Một ví Tron đã nhận 33 triệu đô la từ đầu tháng 10.
+Trông như một doanh nghiệp.
+Theo Bitquery, tổng số lên tới 102 triệu đô la, từ 335 ví,
+trên 6 mạng.
+Phần lớn đã mất trước khi ai báo động.
+Nhưng stablecoin có thể bị đóng băng.
+Và tới trưa, Tether bắt đầu đóng băng.
+Lần đóng băng đầu tiên lúc 12:09 UTC.
+7 giờ sau khi những ví đầu tiên bị rút.
+Khoảng 10 triệu đô la bị khóa lại.
+Kẻ trộm cũng đã tính tới điều đó.
+23,7 triệu đô la Tether được đổi sang USDD, một token Tether không đóng băng được.
+Phần còn lại đi qua THORChain, Chainflip và các dịch vụ hoán đổi khác.
+Vào Tornado Cash. Qua Zcash.
+Ngay ngày 9, Mark Karpelès mở một chiếc Nano X gửi từ Malaysia.
+Nó đến vẫn còn nguyên lớp nhựa.
+Sau màn hình, chỗ lẽ ra là xốp, ông thấy bo mạch.
+Ngày 10 tháng 10, Ledger xác nhận thiết bị cấy trong máy của một nạn nhân.
+Ngày 13, Ledger mô tả bo mạch LTE.
+Ledger nói mọi thiệt hại đã xác nhận đều liên quan máy bán qua CryptoBilis.
+Hai ngày sau, Ledger đổ lỗi cho "một nhóm tội phạm tinh vi",
+và siết quy định với đại lý. Không bày máy trưng bày.
+Giao tận tay khi mua. Không bán lại hàng trả.
+Rồi cảnh sát Singapore báo ít nhất 2 vụ từ ngày 10 tháng 9.
+Khoảng 3,5 triệu đô la Singapore. Máy mua ở cửa hàng địa phương.
+Ở châu Âu, chuỗi điện máy MediaMarkt tạm ngừng bán Ledger.
+Vậy không chỉ một đại lý, ở một quốc gia.
+Rồi ngày 14 tháng 11, lúc 19:43 UTC, 4 ví Tron bị rút.
+10 phút sau, 9 ví Bitcoin, trong một khối. Rồi thêm nữa.
+Lần này, máy không đến từ Đông Nam Á.
+Một Ledger Flex và một Ledger Stax mua ở Dubai. Một Flex mua ở Berlin.
+1,68 triệu đô la, từ 16 ví.
+Và trong cùng khối đó, một địa chỉ Tron trả phí mạng.
+Theo Bitquery, đó vẫn là địa chỉ điều khiển ấy.
+Ngày 19 tháng 11, Ledger viết rằng đây là cùng một vụ.
+Máy bị can thiệp ngoài Đông Nam Á. Và có thể còn nữa.
+Giờ Ledger mời chủ máy lo lắng kiểm tra bằng tia X tại nhà máy ở Vierzon,
+Pháp.
+Nếu bạn có ví cứng mua ở cửa hàng hay qua đại lý,
+đây là lời khuyên của cảnh sát.
+Nếu nghi ngờ thiết bị, hãy ngừng dùng.
+Đừng nhập cụm từ khôi phục vào đó.
+Liên hệ nhà sản xuất qua kênh hỗ trợ chính thức.
+Nếu nghĩ các từ đã lộ, hãy chuyển phần còn lại sang ví mới,
+với cụm từ mới, trên thiết bị đáng tin.
+Và đừng chia sẻ các từ đó.
+Kể cả với người tự xưng từ công ty ví.
+Kể cả với người tự xưng là cảnh sát.
+Khi làm video này, chúng tôi không thấy vụ bắt giữ hay cáo buộc công khai nào.
+Chúng tôi không biết ai lắp bo mạch, hay ở khâu nào.
+Chúng tôi không biết ai đã mua CryptoBilis.
+Ledger chưa xác nhận bao nhiêu máy bị can thiệp,
+hay tổng thiệt hại là bao nhiêu.
+Và chúng tôi không biết đã kết thúc chưa.
+Chính Ledger nói có thể còn máy khác.
+Điều chúng tôi biết: chip chưa từng bị phá.
+Ở đâu đó có một chiếc hộp như thế này. Nhựa căng. Tem nguyên.
+Tem chứng minh hộp chưa bị mở từ khi ai đó đóng lại.
+Nó không cho biết người đó là ai.
+Và dấu vết tiền của kẻ trộm bắt đầu từ một lệnh rút trên sàn.
+Sàn giữ hồ sơ.
+Hồ sơ đó có dẫn tới một cái tên hay không, chưa ai nói. Cho đến nay.
+Trước khi tin một tem niêm phong, hãy hỏi ai đã dán nó.
+Tôi là Thomas Archer. Đây là Siphon Files.
