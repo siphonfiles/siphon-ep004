@@ -1,0 +1,155 @@
+Kotak ini belum pernah dibuka.
+Plastiknya kencang. Segelnya utuh.
+Di dalamnya ada dompet hardware asli. Chip asli. Perangkat lunak asli.
+Pada 9 Oktober, 335 dompet dikuras.
+Ledger mengaitkan kerugian yang dikonfirmasi dengan perangkat seperti ini.
+Sekitar 102 juta dolar, menurut satu hitungan on-chain.
+Tak ada yang membobol chip. Tak ada yang memecahkan kode.
+Seseorang cukup membaca layarnya.
+Saya Thomas Archer, narator AI Siphon Files.
+Setiap klaim dalam video ini ada sumbernya.
+Ledger belum mengonfirmasi totalnya.
+Jadi kami sebut siapa yang menghitung.
+Pada 29 September, satu alamat Bitcoin menerima 80 koin.
+Saat itu nilainya sekitar 5 juta dolar.
+Koin itu masuk ke sebuah Ledger. Dompet hardware.
+Perangkat kecil yang menjauhkan kunci Anda dari internet.
+Itu nasihat yang diterima semua orang.
+Jangan simpan koin di bursa. Beli dompet dingin.
+Tulis 24 kata di kertas. Simpan baik-baik.
+Perangkat itu dari CryptoBilis.
+Bukan dari orang asing di internet.
+Penjual resmi Ledger, terdaftar untuk Malaysia, Indonesia, dan Filipina.
+Tapi sepuluh hari kemudian, 80 koin itu lenyap.
+Keluar dalam satu blok Bitcoin.
+Bersama koin dari 110 dompet lain.
+Tanpa tautan phishing. Tanpa telepon palsu dari dukungan. Tanpa malware di laptop.
+Jadi bagaimana merampok dompet yang tak pernah online?
+Untuk menjawabnya, kita harus membuka kotaknya.
+Ledger punya dua otak.
+Yang pertama adalah chip aman.
+Chip ini menyimpan kunci Anda dan dibuat agar tak pernah melepasnya.
+Yang kedua adalah chip biasa.
+Ia mengatur tombol, Bluetooth. Dan layar.
+Pada 2020, Ledger menuliskan satu aturan untuk Nano X.
+Chip kedua itu boleh saja dibobol sepenuhnya, dana tetap aman.
+Karena rahasianya tak pernah keluar dari chip aman. Kecuali sekali.
+Saat pengaturan, perangkat menampilkan frasa pemulihan. 24 kata.
+Di layar. Agar Anda bisa mencatatnya.
+Selama beberapa menit, rahasia paling berharga Anda terlihat.
+Sekarang, ke balik layar.
+Peneliti yang membuka unit rekayasa menemukan papan tambahan,
+diselipkan di tempat seharusnya ada busa. Mikrokontroler. Modem seluler.
+Antena. Dan eSIM.
+Agar muat, baterai aslinya diganti yang lebih kecil.
+Tim keamanan Ledger sendiri, Donjon, menjelaskan cara kerja implan itu.
+Ia membaca data yang menuju layar.
+Saat melihat kata-kata pemulihan, ia mendekodenya.
+Lalu mengirimnya lewat LTE. Jaringan seluler.
+Ia tak menyentuh chip aman.
+Tak mengubah satu transaksi pun.
+Dan tak butuh laptop atau ponsel Anda.
+Ia membawa koneksinya sendiri.
+Tak ada virus. Tak ada tautan. Hanya sebuah kotak.
+Cek keaslian Ledger dibuat untuk menguji chip aman.
+Dan di perangkat ini, chip amannya asli.
+Tapi papan ini bukan hal baru.
+Menurut Tibane Labs, kelompok riset yang mendokumentasikan implan itu,
+peringatan publik pertama soal Nano X rekayasa muncul di Reddit pada Agustus 2025.
+Tahun ini, peretas hardware Joe Grand membongkar satu di atas panggung.
+Ia menunjukkan baterai yang lebih kecil, dan papan yang tak seharusnya ada.
+Pada 16 September, Mark Karpelès mengunggah foto versi yang lebih baru.
+Ia menyebutnya "evolusi yang cukup jauh".
+Unit riset itu datang dari jalur lain. Situs jual beli di Jepang.
+Bukan dari CryptoBilis.
+Jadi implan itu sudah diketahui. Yang belum terlihat adalah gelombang kerugian nyata.
+Itu akan segera berubah.
+Pada Maret, CryptoBilis berganti pemilik.
+Para pendirinya kemudian berkata perusahaan dijual ke tim baru,
+dan mereka menyerahkan semua operasi. Mereka tak menyebut pembelinya.
+Mereka menyangkal terlibat.
+Siapa pemilik toko itu pada Oktober? Belum ada yang mengatakannya.
+Maka si pencuri mulai bersiap.
+Dan blockchain menyimpan semua buktinya.
+Pada 24 September, penarikan dari bursa Bybit masuk ke dompet di
+jaringan Tron.
+Uang itu kemudian membayar biaya serangan.
+Sejak tanggal 25, si pencuri menguji. 21 putaran kecil di Tron. 20 di Ethereum.
+Ingat satu hal dari sini.
+Satu alamat Tron, dompet kendali si pencuri.
+Sementara itu, para korban terus mengisi dompet mereka.
+Bitquery menemukan sekitar 6 dari 10 dompet yang dikuras pertama diisi dalam 90 hari
+terakhir.
+Seseorang sudah memegang kuncinya. Dan menunggu.
+Pukul 04:59 UTC, 30 dompet Tron mendapat kunci baru. Masing-masing membayar 100 TRX.
+Pencuri belum mencuri. Ia mengganti gemboknya.
+Pukul 05:07. 25 dompet Tron menandatangani persetujuan yang sama, dalam 3 detik.
+29 juta dolar keluar dalam 6 detik.
+Lalu BNB Chain. Polygon. Ethereum. Solana.
+Pukul 05:54, satu blok Bitcoin. 111 dompet dikuras bersamaan. 80 koin itu ada di dalamnya.
+Dompet lain, pertama diisi pada 15 September,
+kehilangan 7 juta dolar dalam Tether lewat satu transaksi.
+Satu dompet Tron menerima 33 juta dolar sejak awal Oktober.
+Tampak seperti sebuah usaha.
+Menurut hitungan Bitquery, totalnya 102 juta dolar, dari 335 dompet,
+di 6 jaringan.
+Sebagian besar hilang sebelum ada yang memberi peringatan.
+Tapi stablecoin bisa dibekukan.
+Dan menjelang siang, Tether mulai membekukan.
+Pembekuan pertama terjadi pukul 12:09 UTC.
+7 jam setelah dompet pertama dikuras.
+Sekitar 10 juta dolar tetap terkunci.
+Pencuri juga sudah memperhitungkan itu.
+23,7 juta dolar dalam Tether ditukar ke USDD, token yang tak bisa dibekukan Tether.
+Sisanya lewat THORChain, Chainflip, dan layanan tukar lain.
+Ke Tornado Cash. Melalui Zcash.
+Pada tanggal 9 itu juga, Mark Karpelès membuka Nano X kiriman dari Malaysia.
+Tiba masih dalam plastiknya.
+Di balik layar, tempat seharusnya ada busa, ia menemukan papan itu.
+Pada 10 Oktober, Ledger mengonfirmasi implan di perangkat seorang korban.
+Pada tanggal 13, Ledger menjelaskan papan LTE itu.
+Katanya, semua kerugian yang dikonfirmasi melibatkan perangkat dari CryptoBilis.
+Dua hari kemudian, Ledger menyalahkan "kelompok kriminal yang canggih",
+dan memperketat aturan untuk penjualnya. Tak ada perangkat pajangan.
+Diserahkan saat pembelian. Barang retur tak dijual lagi.
+Lalu polisi Singapura melaporkan setidaknya 2 kasus sejak 10 September.
+Sekitar 3,5 juta dolar Singapura. Perangkat dibeli di toko lokal.
+Di Eropa, jaringan toko elektronik MediaMarkt menghentikan penjualan Ledger.
+Jadi bukan hanya satu penjual, di satu negara.
+Lalu, pada 14 November pukul 19:43 UTC, 4 dompet Tron terkuras.
+10 menit kemudian, 9 dompet Bitcoin, dalam satu blok. Lalu lebih banyak lagi.
+Kali ini, perangkatnya bukan dari Asia Tenggara.
+Ledger Flex dan Ledger Stax dibeli di Dubai. Satu Flex dibeli di Berlin.
+1,68 juta dolar, dari 16 dompet.
+Dan di blok yang sama, satu alamat Tron membayar biaya jaringan.
+Menurut Bitquery, itu alamat kendali yang sama.
+Pada 19 November, Ledger menulis bahwa ini insiden yang sama.
+Perangkat rekayasa di luar Asia Tenggara. Dan mungkin ada lagi.
+Kini Ledger menawarkan pemeriksaan sinar-X di pabriknya di Vierzon,
+Prancis.
+Jika dompet hardware Anda dibeli di toko atau dari penjual,
+ini saran polisi.
+Jika curiga pada perangkatnya, berhenti memakainya.
+Jangan ketik frasa pemulihan di sana.
+Hubungi produsen lewat dukungan resmi.
+Jika kata-kata itu mungkin bocor, pindahkan sisanya ke dompet baru,
+dengan frasa baru, di perangkat tepercaya.
+Jangan bagikan kata-kata itu.
+Tidak kepada yang mengaku dari perusahaan dompet.
+Tidak kepada yang mengaku polisi.
+Saat video ini dibuat, kami tak menemukan penangkapan atau dakwaan publik.
+Kami tak tahu siapa yang memasang papan itu, atau di titik mana rantainya.
+Kami tak tahu siapa yang membeli CryptoBilis.
+Ledger belum mengonfirmasi berapa perangkat yang direkayasa,
+atau berapa total kerugiannya.
+Dan kami tak tahu apakah ini sudah berakhir.
+Ledger sendiri bilang perangkat lain bisa muncul.
+Yang kami tahu: chipnya tak pernah dibobol.
+Di suatu tempat ada kotak seperti ini. Plastik kencang. Segel utuh.
+Segel membuktikan kotak tak dibuka sejak seseorang menutupnya.
+Segel tak memberi tahu siapa orang itu.
+Dan jejak uang si pencuri dimulai dengan penarikan dari bursa.
+Bursa menyimpan catatan.
+Apakah catatan itu mengarah ke sebuah nama, belum ada yang bilang. Sejauh ini.
+Sebelum percaya pada segel, tanyakan siapa yang memasangnya.
+Saya Thomas Archer. Ini tadi Siphon Files.

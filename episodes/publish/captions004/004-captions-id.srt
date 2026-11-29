@@ -1,0 +1,619 @@
+1
+00:00:01,200 --> 00:00:02,710
+Kotak ini belum pernah dibuka.
+
+2
+00:00:05,610 --> 00:00:07,877
+Plastiknya kencang. Segelnya utuh.
+
+3
+00:00:08,777 --> 00:00:12,930
+Di dalamnya ada dompet hardware asli. Chip asli. Perangkat lunak asli.
+
+4
+00:00:13,830 --> 00:00:16,805
+Pada 9 Oktober, 335 dompet dikuras.
+
+5
+00:00:16,845 --> 00:00:21,330
+Ledger mengaitkan kerugian yang dikonfirmasi dengan perangkat seperti ini.
+
+6
+00:00:23,830 --> 00:00:27,399
+Sekitar 102 juta dolar, menurut satu hitungan on-chain.
+
+7
+00:00:28,299 --> 00:00:31,278
+Tak ada yang membobol chip. Tak ada yang memecahkan kode.
+
+8
+00:00:32,179 --> 00:00:33,408
+Seseorang cukup membaca layarnya.
+
+9
+00:00:39,657 --> 00:00:43,027
+Saya Thomas Archer, narator AI Siphon Files.
+
+10
+00:00:43,527 --> 00:00:45,945
+Setiap klaim dalam video ini ada sumbernya.
+
+11
+00:00:46,545 --> 00:00:48,402
+Ledger belum mengonfirmasi totalnya.
+
+12
+00:00:48,442 --> 00:00:50,068
+Jadi kami sebut siapa yang menghitung.
+
+13
+00:00:53,168 --> 00:00:57,488
+Pada 29 September, satu alamat Bitcoin menerima 80 koin.
+
+14
+00:00:58,188 --> 00:01:00,977
+Saat itu nilainya sekitar 5 juta dolar.
+
+15
+00:01:01,678 --> 00:01:04,219
+Koin itu masuk ke sebuah Ledger. Dompet hardware.
+
+16
+00:01:04,259 --> 00:01:07,431
+Perangkat kecil yang menjauhkan kunci Anda dari internet.
+
+17
+00:01:08,031 --> 00:01:09,842
+Itu nasihat yang diterima semua orang.
+
+18
+00:01:09,882 --> 00:01:13,358
+Jangan simpan koin di bursa. Beli dompet dingin.
+
+19
+00:01:13,398 --> 00:01:16,113
+Tulis 24 kata di kertas. Simpan baik-baik.
+
+20
+00:01:16,713 --> 00:01:18,642
+Perangkat itu dari CryptoBilis.
+
+21
+00:01:18,682 --> 00:01:20,550
+Bukan dari orang asing di internet.
+
+22
+00:01:20,590 --> 00:01:25,482
+Penjual resmi Ledger, terdaftar untuk Malaysia, Indonesia, dan Filipina.
+
+23
+00:01:26,282 --> 00:01:28,907
+Tapi sepuluh hari kemudian, 80 koin itu lenyap.
+
+24
+00:01:29,707 --> 00:01:31,971
+Keluar dalam satu blok Bitcoin.
+
+25
+00:01:32,011 --> 00:01:34,892
+Bersama koin dari 110 dompet lain.
+
+26
+00:01:35,493 --> 00:01:39,702
+Tanpa tautan phishing. Tanpa telepon palsu dari dukungan. Tanpa malware di laptop.
+
+27
+00:01:40,602 --> 00:01:43,319
+Jadi bagaimana merampok dompet yang tak pernah online?
+
+28
+00:01:43,919 --> 00:01:46,289
+Untuk menjawabnya, kita harus membuka kotaknya.
+
+29
+00:01:50,289 --> 00:01:51,765
+Ledger punya dua otak.
+
+30
+00:01:52,365 --> 00:01:53,755
+Yang pertama adalah chip aman.
+
+31
+00:01:53,795 --> 00:01:56,814
+Chip ini menyimpan kunci Anda dan dibuat agar tak pernah melepasnya.
+
+32
+00:01:57,414 --> 00:01:59,301
+Yang kedua adalah chip biasa.
+
+33
+00:01:59,341 --> 00:02:02,511
+Ia mengatur tombol, Bluetooth. Dan layar.
+
+34
+00:02:03,111 --> 00:02:05,783
+Pada 2020, Ledger menuliskan satu aturan untuk Nano X.
+
+35
+00:02:05,823 --> 00:02:10,195
+Chip kedua itu boleh saja dibobol sepenuhnya, dana tetap aman.
+
+36
+00:02:12,895 --> 00:02:16,473
+Karena rahasianya tak pernah keluar dari chip aman. Kecuali sekali.
+
+37
+00:02:17,172 --> 00:02:21,588
+Saat pengaturan, perangkat menampilkan frasa pemulihan. 24 kata.
+
+38
+00:02:21,628 --> 00:02:24,166
+Di layar. Agar Anda bisa mencatatnya.
+
+39
+00:02:24,766 --> 00:02:27,741
+Selama beberapa menit, rahasia paling berharga Anda terlihat.
+
+40
+00:02:28,540 --> 00:02:29,895
+Sekarang, ke balik layar.
+
+41
+00:02:30,495 --> 00:02:33,972
+Peneliti yang membuka unit rekayasa menemukan papan tambahan,
+
+42
+00:02:34,012 --> 00:02:38,681
+diselipkan di tempat seharusnya ada busa. Mikrokontroler. Modem seluler.
+
+43
+00:02:38,721 --> 00:02:40,152
+Antena. Dan eSIM.
+
+44
+00:02:42,452 --> 00:02:46,127
+Agar muat, baterai aslinya diganti yang lebih kecil.
+
+45
+00:02:46,728 --> 00:02:50,977
+Tim keamanan Ledger sendiri, Donjon, menjelaskan cara kerja implan itu.
+
+46
+00:02:51,477 --> 00:02:53,685
+Ia membaca data yang menuju layar.
+
+47
+00:02:53,725 --> 00:02:56,583
+Saat melihat kata-kata pemulihan, ia mendekodenya.
+
+48
+00:02:56,623 --> 00:02:59,699
+Lalu mengirimnya lewat LTE. Jaringan seluler.
+
+49
+00:03:00,398 --> 00:03:02,010
+Ia tak menyentuh chip aman.
+
+50
+00:03:02,050 --> 00:03:04,002
+Tak mengubah satu transaksi pun.
+
+51
+00:03:04,603 --> 00:03:07,071
+Dan tak butuh laptop atau ponsel Anda.
+
+52
+00:03:07,111 --> 00:03:08,747
+Ia membawa koneksinya sendiri.
+
+53
+00:03:09,446 --> 00:03:12,782
+Tak ada virus. Tak ada tautan. Hanya sebuah kotak.
+
+54
+00:03:13,682 --> 00:03:16,711
+Cek keaslian Ledger dibuat untuk menguji chip aman.
+
+55
+00:03:16,751 --> 00:03:19,565
+Dan di perangkat ini, chip amannya asli.
+
+56
+00:03:23,566 --> 00:03:24,982
+Tapi papan ini bukan hal baru.
+
+57
+00:03:25,582 --> 00:03:29,938
+Menurut Tibane Labs, kelompok riset yang mendokumentasikan implan itu,
+
+58
+00:03:29,978 --> 00:03:35,117
+peringatan publik pertama soal Nano X rekayasa muncul di Reddit pada Agustus 2025.
+
+59
+00:03:35,717 --> 00:03:39,292
+Tahun ini, peretas hardware Joe Grand membongkar satu di atas panggung.
+
+60
+00:03:39,332 --> 00:03:43,170
+Ia menunjukkan baterai yang lebih kecil, dan papan yang tak seharusnya ada.
+
+61
+00:03:43,771 --> 00:03:47,675
+Pada 16 September, Mark Karpelès mengunggah foto versi yang lebih baru.
+
+62
+00:03:47,715 --> 00:03:49,810
+Ia menyebutnya "evolusi yang cukup jauh".
+
+63
+00:03:50,410 --> 00:03:55,192
+Unit riset itu datang dari jalur lain. Situs jual beli di Jepang.
+
+64
+00:03:55,232 --> 00:03:56,564
+Bukan dari CryptoBilis.
+
+65
+00:03:57,164 --> 00:04:01,557
+Jadi implan itu sudah diketahui. Yang belum terlihat adalah gelombang kerugian nyata.
+
+66
+00:04:02,357 --> 00:04:03,611
+Itu akan segera berubah.
+
+67
+00:04:04,411 --> 00:04:07,207
+Pada Maret, CryptoBilis berganti pemilik.
+
+68
+00:04:07,807 --> 00:04:10,894
+Para pendirinya kemudian berkata perusahaan dijual ke tim baru,
+
+69
+00:04:10,934 --> 00:04:14,656
+dan mereka menyerahkan semua operasi. Mereka tak menyebut pembelinya.
+
+70
+00:04:14,696 --> 00:04:16,074
+Mereka menyangkal terlibat.
+
+71
+00:04:16,873 --> 00:04:20,192
+Siapa pemilik toko itu pada Oktober? Belum ada yang mengatakannya.
+
+72
+00:04:24,192 --> 00:04:25,882
+Maka si pencuri mulai bersiap.
+
+73
+00:04:25,922 --> 00:04:27,986
+Dan blockchain menyimpan semua buktinya.
+
+74
+00:04:28,586 --> 00:04:33,605
+Pada 24 September, penarikan dari bursa Bybit masuk ke dompet di
+
+75
+00:04:33,645 --> 00:04:34,478
+jaringan Tron.
+
+76
+00:04:35,078 --> 00:04:37,221
+Uang itu kemudian membayar biaya serangan.
+
+77
+00:04:37,821 --> 00:04:43,679
+Sejak tanggal 25, si pencuri menguji. 21 putaran kecil di Tron. 20 di Ethereum.
+
+78
+00:04:45,579 --> 00:04:47,119
+Ingat satu hal dari sini.
+
+79
+00:04:47,159 --> 00:04:50,429
+Satu alamat Tron, dompet kendali si pencuri.
+
+80
+00:04:53,129 --> 00:04:55,835
+Sementara itu, para korban terus mengisi dompet mereka.
+
+81
+00:04:55,875 --> 00:05:00,393
+Bitquery menemukan sekitar 6 dari 10 dompet yang dikuras pertama diisi dalam 90 hari
+
+82
+00:05:00,433 --> 00:05:01,033
+terakhir.
+
+83
+00:05:01,472 --> 00:05:04,336
+Seseorang sudah memegang kuncinya. Dan menunggu.
+
+84
+00:05:11,336 --> 00:05:18,465
+Pukul 04:59 UTC, 30 dompet Tron mendapat kunci baru. Masing-masing membayar 100 TRX.
+
+85
+00:05:19,265 --> 00:05:22,069
+Pencuri belum mencuri. Ia mengganti gemboknya.
+
+86
+00:05:25,269 --> 00:05:31,006
+Pukul 05:07. 25 dompet Tron menandatangani persetujuan yang sama, dalam 3 detik.
+
+87
+00:05:31,607 --> 00:05:34,576
+29 juta dolar keluar dalam 6 detik.
+
+88
+00:05:35,276 --> 00:05:38,817
+Lalu BNB Chain. Polygon. Ethereum. Solana.
+
+89
+00:05:39,417 --> 00:05:45,857
+Pukul 05:54, satu blok Bitcoin. 111 dompet dikuras bersamaan. 80 koin itu ada di dalamnya.
+
+90
+00:05:46,557 --> 00:05:49,500
+Dompet lain, pertama diisi pada 15 September,
+
+91
+00:05:49,540 --> 00:05:52,854
+kehilangan 7 juta dolar dalam Tether lewat satu transaksi.
+
+92
+00:05:53,453 --> 00:05:57,284
+Satu dompet Tron menerima 33 juta dolar sejak awal Oktober.
+
+93
+00:05:57,324 --> 00:05:58,974
+Tampak seperti sebuah usaha.
+
+94
+00:05:59,575 --> 00:06:05,738
+Menurut hitungan Bitquery, totalnya 102 juta dolar, dari 335 dompet,
+
+95
+00:06:05,778 --> 00:06:06,936
+di 6 jaringan.
+
+96
+00:06:07,935 --> 00:06:10,474
+Sebagian besar hilang sebelum ada yang memberi peringatan.
+
+97
+00:06:13,575 --> 00:06:15,265
+Tapi stablecoin bisa dibekukan.
+
+98
+00:06:15,305 --> 00:06:17,207
+Dan menjelang siang, Tether mulai membekukan.
+
+99
+00:06:17,807 --> 00:06:20,238
+Pembekuan pertama terjadi pukul 12:09 UTC.
+
+100
+00:06:20,278 --> 00:06:23,456
+7 jam setelah dompet pertama dikuras.
+
+101
+00:06:25,556 --> 00:06:27,487
+Sekitar 10 juta dolar tetap terkunci.
+
+102
+00:06:29,387 --> 00:06:31,858
+Pencuri juga sudah memperhitungkan itu.
+
+103
+00:06:31,898 --> 00:06:37,128
+23,7 juta dolar dalam Tether ditukar ke USDD, token yang tak bisa dibekukan Tether.
+
+104
+00:06:37,828 --> 00:06:42,110
+Sisanya lewat THORChain, Chainflip, dan layanan tukar lain.
+
+105
+00:06:42,150 --> 00:06:44,248
+Ke Tornado Cash. Melalui Zcash.
+
+106
+00:06:45,048 --> 00:06:49,477
+Pada tanggal 9 itu juga, Mark Karpelès membuka Nano X kiriman dari Malaysia.
+
+107
+00:06:49,517 --> 00:06:51,528
+Tiba masih dalam plastiknya.
+
+108
+00:06:52,128 --> 00:06:55,179
+Di balik layar, tempat seharusnya ada busa, ia menemukan papan itu.
+
+109
+00:06:56,080 --> 00:07:00,012
+Pada 10 Oktober, Ledger mengonfirmasi implan di perangkat seorang korban.
+
+110
+00:07:00,052 --> 00:07:02,420
+Pada tanggal 13, Ledger menjelaskan papan LTE itu.
+
+111
+00:07:02,460 --> 00:07:06,733
+Katanya, semua kerugian yang dikonfirmasi melibatkan perangkat dari CryptoBilis.
+
+112
+00:07:07,333 --> 00:07:10,772
+Dua hari kemudian, Ledger menyalahkan "kelompok kriminal yang canggih",
+
+113
+00:07:10,812 --> 00:07:14,605
+dan memperketat aturan untuk penjualnya. Tak ada perangkat pajangan.
+
+114
+00:07:14,645 --> 00:07:17,358
+Diserahkan saat pembelian. Barang retur tak dijual lagi.
+
+115
+00:07:17,958 --> 00:07:22,766
+Lalu polisi Singapura melaporkan setidaknya 2 kasus sejak 10 September.
+
+116
+00:07:22,806 --> 00:07:26,496
+Sekitar 3,5 juta dolar Singapura. Perangkat dibeli di toko lokal.
+
+117
+00:07:27,096 --> 00:07:31,303
+Di Eropa, jaringan toko elektronik MediaMarkt menghentikan penjualan Ledger.
+
+118
+00:07:32,103 --> 00:07:34,885
+Jadi bukan hanya satu penjual, di satu negara.
+
+119
+00:07:38,884 --> 00:07:45,565
+Lalu, pada 14 November pukul 19:43 UTC, 4 dompet Tron terkuras.
+
+120
+00:07:46,165 --> 00:07:50,238
+10 menit kemudian, 9 dompet Bitcoin, dalam satu blok. Lalu lebih banyak lagi.
+
+121
+00:07:50,838 --> 00:07:54,088
+Kali ini, perangkatnya bukan dari Asia Tenggara.
+
+122
+00:07:54,128 --> 00:07:58,494
+Ledger Flex dan Ledger Stax dibeli di Dubai. Satu Flex dibeli di Berlin.
+
+123
+00:07:59,094 --> 00:08:02,469
+1,68 juta dolar, dari 16 dompet.
+
+124
+00:08:04,368 --> 00:08:08,520
+Dan di blok yang sama, satu alamat Tron membayar biaya jaringan.
+
+125
+00:08:09,320 --> 00:08:12,318
+Menurut Bitquery, itu alamat kendali yang sama.
+
+126
+00:08:13,218 --> 00:08:16,824
+Pada 19 November, Ledger menulis bahwa ini insiden yang sama.
+
+127
+00:08:16,864 --> 00:08:20,825
+Perangkat rekayasa di luar Asia Tenggara. Dan mungkin ada lagi.
+
+128
+00:08:21,525 --> 00:08:26,233
+Kini Ledger menawarkan pemeriksaan sinar-X di pabriknya di Vierzon,
+
+129
+00:08:26,273 --> 00:08:26,873
+Prancis.
+
+130
+00:08:30,693 --> 00:08:33,649
+Jika dompet hardware Anda dibeli di toko atau dari penjual,
+
+131
+00:08:33,689 --> 00:08:35,138
+ini saran polisi.
+
+132
+00:08:35,738 --> 00:08:37,978
+Jika curiga pada perangkatnya, berhenti memakainya.
+
+133
+00:08:38,018 --> 00:08:40,203
+Jangan ketik frasa pemulihan di sana.
+
+134
+00:08:40,243 --> 00:08:42,857
+Hubungi produsen lewat dukungan resmi.
+
+135
+00:08:43,558 --> 00:08:47,105
+Jika kata-kata itu mungkin bocor, pindahkan sisanya ke dompet baru,
+
+136
+00:08:47,145 --> 00:08:50,108
+dengan frasa baru, di perangkat tepercaya.
+
+137
+00:08:50,808 --> 00:08:52,014
+Jangan bagikan kata-kata itu.
+
+138
+00:08:52,054 --> 00:08:54,594
+Tidak kepada yang mengaku dari perusahaan dompet.
+
+139
+00:08:54,634 --> 00:08:56,636
+Tidak kepada yang mengaku polisi.
+
+140
+00:09:00,836 --> 00:09:04,668
+Saat video ini dibuat, kami tak menemukan penangkapan atau dakwaan publik.
+
+141
+00:09:05,369 --> 00:09:08,533
+Kami tak tahu siapa yang memasang papan itu, atau di titik mana rantainya.
+
+142
+00:09:08,573 --> 00:09:10,485
+Kami tak tahu siapa yang membeli CryptoBilis.
+
+143
+00:09:11,185 --> 00:09:14,432
+Ledger belum mengonfirmasi berapa perangkat yang direkayasa,
+
+144
+00:09:14,472 --> 00:09:16,116
+atau berapa total kerugiannya.
+
+145
+00:09:16,816 --> 00:09:18,818
+Dan kami tak tahu apakah ini sudah berakhir.
+
+146
+00:09:18,858 --> 00:09:21,756
+Ledger sendiri bilang perangkat lain bisa muncul.
+
+147
+00:09:22,556 --> 00:09:25,026
+Yang kami tahu: chipnya tak pernah dibobol.
+
+148
+00:09:27,726 --> 00:09:31,638
+Di suatu tempat ada kotak seperti ini. Plastik kencang. Segel utuh.
+
+149
+00:09:32,337 --> 00:09:35,635
+Segel membuktikan kotak tak dibuka sejak seseorang menutupnya.
+
+150
+00:09:35,675 --> 00:09:37,780
+Segel tak memberi tahu siapa orang itu.
+
+151
+00:09:38,580 --> 00:09:42,356
+Dan jejak uang si pencuri dimulai dengan penarikan dari bursa.
+
+152
+00:09:42,396 --> 00:09:43,650
+Bursa menyimpan catatan.
+
+153
+00:09:44,250 --> 00:09:48,166
+Apakah catatan itu mengarah ke sebuah nama, belum ada yang bilang. Sejauh ini.
+
+154
+00:09:49,167 --> 00:09:51,738
+Sebelum percaya pada segel, tanyakan siapa yang memasangnya.
+
+155
+00:09:52,737 --> 00:09:55,148
+Saya Thomas Archer. Ini tadi Siphon Files.
