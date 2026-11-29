@@ -38,4 +38,4 @@ Note: $102M is Bitquery's count, not confirmed by Ledger; the description says s
 ## Still to do before upload
 - [S2], [S5], [S19] linked (29 Nov 2026; URLs as embedded/linked by Forklog, The Block and Ryder). To open once on X before upload: S19 post text and date. [S6] stays as text: no public URL found for the LinkedIn post (reported by Bitcoin.com News / Odaily).
 - Chapter times re-checked on the final render.
-- Translated titles/descriptions and captions (14 languages).
+- Captions in 14 languages done (29 Nov 2026): `episodes/publish/captions004/004-captions-<lang>.srt` (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko), same timings as the English file, checked with `scripts/build_captions_ep004.py` (numbers, names, reading speed). Translated titles/descriptions after the title is chosen.
