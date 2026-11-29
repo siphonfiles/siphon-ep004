@@ -1,0 +1,155 @@
+To pudełko nigdy nie było otwierane.
+Folia jest napięta. Plomba nienaruszona.
+W środku prawdziwy portfel sprzętowy. Prawdziwy chip. Prawdziwe oprogramowanie.
+9 października opróżniono 335 portfeli.
+Ledger powiązał potwierdzone straty z urządzeniami takimi jak to.
+Około 102 milionów dolarów według jednego wyliczenia on-chain.
+Nikt nie złamał chipu. Nikt nie złamał kodu.
+Ktoś po prostu odczytał ekran.
+Jestem Thomas Archer, narrator AI kanału Siphon Files.
+Każde twierdzenie w tym filmie ma źródło.
+Ledger nie potwierdził łącznych kwot.
+Więc powiemy, kto je policzył.
+29 września jeden adres Bitcoin otrzymał 80 monet.
+Wtedy było to około 5 milionów dolarów.
+Monety trafiły na Ledgera. Portfel sprzętowy.
+Małe urządzenie, które trzyma twoje klucze z dala od internetu.
+To rada, którą słyszy każdy.
+Nie trzymaj monet na giełdzie. Kup zimny portfel.
+Zapisz 24 słowa na papierze. Schowaj je bezpiecznie.
+Urządzenie pochodziło z CryptoBilis.
+Nie od obcego w internecie.
+Autoryzowany sprzedawca Ledgera, wpisany dla Malezji, Indonezji i Filipin.
+Ale dziesięć dni później 80 monet zniknęło.
+Wyszły w jednym bloku Bitcoina.
+Razem z monetami 110 innych portfeli.
+Bez linku phishingowego. Bez fałszywego telefonu z pomocy. Bez malware na laptopie.
+Jak więc okraść portfel, który nigdy nie jest online?
+Żeby odpowiedzieć, musimy otworzyć pudełko.
+Ledger ma dwa mózgi.
+Pierwszy to bezpieczny chip.
+Trzyma twoje klucze i jest zbudowany tak, by nigdy ich nie wypuścić.
+Drugi to zwykły chip.
+Obsługuje przyciski, Bluetooth. I ekran.
+W 2020 roku Ledger spisał zasadę dla Nano X.
+Ten drugi chip mógł być całkowicie przejęty, a środki i tak byłyby bezpieczne.
+Bo sekret nigdy nie opuszcza bezpiecznego chipu. Poza jednym razem.
+Przy konfiguracji urządzenie pokazuje frazę odzyskiwania. 24 słowa.
+Na ekranie. Żebyś mógł je przepisać.
+Przez kilka minut twój najcenniejszy sekret jest na widoku.
+Teraz zajrzyjmy za ekran.
+Badacze, którzy otworzyli zmodyfikowane egzemplarze, znaleźli dodatkową płytkę,
+wsuniętą tam, gdzie powinien być pasek pianki. Mikrokontroler. Modem komórkowy.
+Antena. I eSIM.
+Żeby zrobić miejsce, oryginalną baterię wymieniono na mniejszą.
+Własny zespół bezpieczeństwa Ledgera, Donjon, opisał, co robi implant.
+Odczytuje dane wysyłane do ekranu.
+Gdy widzi słowa odzyskiwania, dekoduje je.
+Potem wysyła je przez LTE. Sieć komórkową.
+Nie dotyka bezpiecznego chipu.
+Nie zmienia żadnej transakcji.
+I nie potrzebuje twojego laptopa ani telefonu.
+Miał własne połączenie.
+Żadnego wirusa. Żadnego linku. Tylko pudełko.
+Test autentyczności Ledgera sprawdza bezpieczny chip.
+A w tych urządzeniach bezpieczny chip był prawdziwy.
+Ale ta płytka nie była nowa.
+Według Tibane Labs, grupy badawczej, która udokumentowała implant,
+pierwsze publiczne ostrzeżenie o zmodyfikowanym Nano X pojawiło się w serwisie Reddit w sierpniu 2025.
+W tym roku haker sprzętowy Joe Grand rozebrał jeden na scenie.
+Pokazał mniejszą baterię i płytkę, której nie powinno tam być.
+16 września Mark Karpelès opublikował zdjęcia nowszej wersji.
+Nazwał ją „sporą ewolucją”.
+Te egzemplarze pochodziły z innych kanałów. Z japońskich serwisów sprzedażowych.
+Nie z CryptoBilis.
+Implant był więc znany. Nikt jednak nie pokazał fali prawdziwych strat.
+To miało się zmienić.
+W marcu CryptoBilis zmienił właściciela.
+Założyciele powiedzieli później, że firmę sprzedano nowemu zespołowi
+i że przekazali całą działalność. Nie podali nabywcy.
+Zaprzeczają udziałowi.
+Kto był właścicielem sklepu w październiku? Nikt nie powiedział publicznie.
+Więc złodziej zaczął się przygotowywać.
+A blockchain zachował paragony.
+24 września wypłata z giełdy Bybit trafiła do portfela w
+sieci Tron.
+Te pieniądze opłaciły później opłaty ataku.
+Od 25. złodziej robił testy. 21 małych pętli na Tronie. 20 na Ethereum.
+Zapamiętajcie z tego jedno.
+Jeden adres Tron, służący złodziejowi za portfel kontrolny.
+Tymczasem ofiary dalej zasilały swoje portfele.
+Bitquery ustaliło, że około 6 na 10 opróżnionych portfeli zasilono po raz pierwszy w ostatnich
+90 dniach.
+Ktoś miał klucze wcześniej. I czekał.
+O 04:59 UTC 30 portfeli Tron dostało nowy klucz. Każdy zapłacił 100 TRX opłaty.
+Złodziej jeszcze nie kradł. Wymieniał zamki.
+O 05:07. 25 portfeli Tron podpisuje tę samą zgodę w ciągu 3 sekund.
+29 milionów dolarów wychodzi w 6 sekund.
+Potem BNB Chain. Polygon. Ethereum. Solana.
+O 05:54 jeden blok Bitcoina. 111 portfeli opróżnionych naraz. Było w nim 80 monet.
+Inny portfel, pierwszy raz zasilony 15 września,
+stracił 7 milionów dolarów w Tetherze w jednej transakcji.
+Jeden portfel Tron przyjął 33 miliony dolarów od początku października.
+Wyglądało to na biznes.
+Według Bitquery suma sięgnęła 102 milionów dolarów z 335 portfeli,
+w 6 sieciach.
+Większość zniknęła, zanim ktokolwiek podniósł alarm.
+Ale stablecoiny można zamrozić.
+I do południa Tether zamrażał.
+Pierwsze zamrożenie nastąpiło o 12:09 UTC.
+7 godzin po opróżnieniu pierwszych portfeli.
+Około 10 milionów dolarów zostało zablokowanych.
+Złodziej przewidział i to.
+23,7 miliona dolarów w Tetherze wymieniono na USDD, token, którego Tether nie może zamrozić.
+Reszta przeszła przez THORChain, Chainflip i inne usługi wymiany.
+Do Tornado Cash. Przez Zcash.
+Jeszcze 9. Mark Karpelès otworzył Nano X wysłany mu z Malezji.
+Przyszedł wciąż w folii.
+Za ekranem, tam gdzie powinna być pianka, znalazł płytkę.
+10 października Ledger potwierdził implant w urządzeniu ofiary.
+13. opisał płytkę LTE.
+Podał, że każda potwierdzona strata dotyczyła urządzeń sprzedanych przez CryptoBilis.
+Dwa dni później obwinił „wyrafinowaną grupę przestępczą”
+i zaostrzył zasady dla sprzedawców. Żadnych urządzeń na wystawie.
+Wydawane przy zakupie. Bez odsprzedaży zwrotów.
+Potem policja w Singapurze zgłosiła co najmniej 2 przypadki od 10 września.
+Około 3,5 miliona dolarów singapurskich. Urządzenia z lokalnych sklepów.
+W Europie sieć elektroniki MediaMarkt wstrzymała sprzedaż Ledgerów.
+Więc to nie był jeden sprzedawca w jednym kraju.
+Potem, 14 listopada o 19:43 UTC, opróżniono 4 portfele Tron.
+10 minut później 9 portfeli Bitcoin w jednym bloku. Potem kolejne.
+Tym razem urządzenia nie pochodziły z Azji Południowo-Wschodniej.
+Ledger Flex i Ledger Stax kupione w Dubaju. Flex kupiony w Berlinie.
+1,68 miliona dolarów z 16 portfeli.
+A w tym samym bloku jeden adres Tron zapłacił opłaty sieci.
+Według Bitquery był to ten sam adres kontrolny.
+19 listopada Ledger napisał, że to ten sam incydent.
+Zmodyfikowane urządzenia poza Azją Południowo-Wschodnią. I mogą być kolejne.
+Ledger oferuje teraz zaniepokojonym właścicielom prześwietlenie w fabryce w Vierzon,
+we Francji.
+Jeśli masz portfel sprzętowy ze sklepu lub od sprzedawcy,
+oto co radzi policja.
+Jeśli podejrzewasz urządzenie, przestań go używać.
+Nie wpisuj w nim frazy odzyskiwania.
+Skontaktuj się z producentem przez oficjalne wsparcie.
+Jeśli słowa mogły wyciec, przenieś resztę do nowego portfela,
+z nową frazą, na zaufanym urządzeniu.
+I nigdy nie podawaj tych słów.
+Ani komuś, kto mówi, że jest z firmy.
+Ani komuś, kto mówi, że jest z policji.
+Gdy robimy ten film, nie znaleźliśmy publicznych aresztowań ani zarzutów.
+Nie wiemy, kto montował płytki ani w którym miejscu łańcucha.
+Nie wiemy, kto kupił CryptoBilis.
+Ledger nie potwierdził, ile urządzeń zmodyfikowano
+ani ile łącznie stracono.
+I nie wiemy, czy to koniec.
+Sam Ledger mówi, że mogą pojawić się kolejne urządzenia.
+Oto co wiemy. Chip nigdy nie został złamany.
+Gdzieś jest pudełko takie jak to. Folia napięta. Plomba cała.
+Plomba dowodzi, że nikt nie otworzył pudełka, odkąd ktoś je zamknął.
+Nie mówi, kim był ten ktoś.
+A ślad pieniędzy złodzieja zaczyna się od wypłaty z giełdy.
+Giełdy prowadzą rejestry.
+Czy prowadzą do nazwiska, nikt nie powiedział. Na razie.
+Zanim zaufasz plombie, zapytaj, kto ją założył.
+Jestem Thomas Archer. To było Siphon Files.
