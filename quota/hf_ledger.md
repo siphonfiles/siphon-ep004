@@ -47,4 +47,6 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 - Ținuta lui Thomas pentru ep. 005: 3 portrete Z-Image (21 s) + birou Qwen-Image-Edit ≈ **$0,3**.
 - Nu schimbă startul zilei 4 pentru clipurile ep. 004 (29 nov, 07:40).
 
-**29 nov, 07:41 (ZIUA 4, start real):** longcat-batch cu d15, e8, f6, g5 (4 clipuri 720p; al 4-lea din credite, ≤ $2/zi). Ziua 5 cel mai devreme 30 nov, 08:41: k5, k6, b7 (ultima zi de clipuri).
+**29 nov, 07:41:** pornirea a căzut în 36 s înainte de orice apel HF (căile joburilor fără folderul `ep004/`), deci **zero cotă consumată**.
+
+**29 nov, 08:34 (ZIUA 4, start real):** longcat-batch cu d15, e8, f6, g5 (4 clipuri 720p; al 4-lea din credite, ≤ $2/zi). Ziua 5 cel mai devreme 30 nov, 09:34: k5, k6, b7 (ultima zi de clipuri).
