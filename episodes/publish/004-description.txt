@@ -24,14 +24,14 @@ CHAPTERS
 
 SOURCES (every claim in the video is tagged [S#])
 [S1] Singapore Police Force, advisory on tampered cryptocurrency hardware wallets, 28 Oct 2026: https://www.police.gov.sg/media-hub/news/2026/10/20261028_police_advisory_on_tampered_cryptocurrency_hardware_wallets
-[S2] Ledger and Ledger Support on X, 9-13 Oct 2026 (implant confirmed in one victim's device; Ledger Donjon's description of the LTE implant)
+[S2] Ledger and Ledger Support on X, 9-13 Oct 2026 (implant confirmed in one victim's device; Ledger Donjon's description of the LTE implant): https://x.com/Ledger/status/2109896739985453358
 [S4] Bitquery, on-chain investigation of the 9 Oct drains: https://bitquery.io/investigations/ledger-cryptobilis-hack
-[S5] Mark Karpeles / Tibane Labs, posts of 16 Sep and 9 Oct 2026 and the Tibane Labs field report on implanted Nano X units
+[S5] Mark Karpeles / Tibane Labs, posts of 16 Sep and 9 Oct 2026 and the Tibane Labs field report on implanted Nano X units: https://www.tibane.net/research/ledger-nano-x-implant
 [S6] Arravind Prabu (former CryptoBilis co-founder), LinkedIn statement, 10 Oct 2026
 [S7] Joe Grand, "Reverse Engineering a Ledger Nano X Hardware Implant": https://grandideastudio.com/portfolio/security/ledger-hardware-implant/
 [S13] Ledger Support, "Update on the Hardware Implant Incident Investigation" (19 Nov 2026): https://support.ledger.com/article/Update-on-the-Hardware-Implant-Incident-Investigation
 [S14] Bitquery, "The CryptoBilis thief came back", 18 Nov 2026: https://www.bitquery.io/investigations/ledger-hack-dubai-berlin
 [S15] Ledger Donjon, Security Bulletin 013, 9 July 2020: https://donjon.ledger.com/lsb/013/
-[S19] MediaMarkt Saturn pause of Ledger sales, announced by Ledger on X, 13 Oct 2026
+[S19] MediaMarkt Saturn pause of Ledger sales, announced by Ledger on X, 13 Oct 2026: https://x.com/Ledger/status/2109984923343782374
 
 #Ledger #CryptoHack #HardwareWallet

@@ -36,6 +36,6 @@ Note: $102M is Bitquery's count, not confirmed by Ledger; the description says s
 - **On the morning of publication:** re-check the dated facts: arrests or charges, Ledger's device and loss totals, new waves, who bought CryptoBilis. Update STATUS if anything changed.
 
 ## Still to do before upload
-- Exact URLs for [S2], [S5], [S6], [S19] (X / LinkedIn posts) (only the ones verified in `research/ep004-facts.md` are linked now; never guess a URL).
+- [S2], [S5], [S19] linked (29 Nov 2026; URLs as embedded/linked by Forklog, The Block and Ryder). To open once on X before upload: S19 post text and date. [S6] stays as text: no public URL found for the LinkedIn post (reported by Bitcoin.com News / Odaily).
 - Chapter times re-checked on the final render.
 - Translated titles/descriptions and captions (14 languages).
