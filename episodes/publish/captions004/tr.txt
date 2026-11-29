@@ -1,0 +1,155 @@
+Bu kutu hiç açılmadı.
+Ambalaj gergin. Mühür sağlam.
+İçinde gerçek bir donanım cüzdanı var. Gerçek çip. Gerçek yazılım.
+9 Ekim'de 335 cüzdan boşaltıldı.
+Ledger doğrulanan kayıpları bunun gibi cihazlara bağladı.
+Bir on-chain sayıma göre yaklaşık 102 milyon dolar.
+Kimse çipi kırmadı. Kimse kodu çözmedi.
+Biri sadece ekranı okudu.
+Ben Thomas Archer, Siphon Files'ın yapay zekâ anlatıcısı.
+Bu videodaki her iddianın bir kaynağı var.
+Ledger toplamları doğrulamadı.
+O yüzden kimin saydığını söyleyeceğiz.
+29 Eylül'de bir Bitcoin adresi 80 coin aldı.
+O sırada bu yaklaşık 5 milyon dolardı.
+Coinler bir Ledger'a gitti. Bir donanım cüzdanı.
+Anahtarlarınızı internetten uzak tutan küçük bir cihaz.
+Herkesin aldığı tavsiye budur.
+Coinlerinizi borsada bırakmayın. Soğuk cüzdan alın.
+24 kelimeyi kâğıda yazın. Güvende tutun.
+Cihaz CryptoBilis'ten gelmişti.
+İnternetteki bir yabancıdan değil.
+Malezya, Endonezya ve Filipinler için listelenmiş yetkili bir Ledger satıcısı.
+Ama on gün sonra 80 coin gitmişti.
+Tek bir Bitcoin bloğunda çıktılar.
+110 başka cüzdanın coinleriyle birlikte.
+Oltalama bağlantısı yok. Sahte destek araması yok. Dizüstünde zararlı yazılım yok.
+Peki hiç internete çıkmayan bir cüzdan nasıl soyulur?
+Cevap için kutuyu açmamız gerekiyor.
+Bir Ledger'ın iki beyni vardır.
+Birincisi güvenli bir çip.
+Anahtarlarınızı tutar ve onları asla dışarı bırakmaz.
+İkincisi sıradan bir çip.
+Düğmeleri, Bluetooth'u yönetir. Ve ekranı.
+2020'de Ledger, Nano X için bir kural yazdı.
+O ikinci çip tamamen ele geçirilse bile fonlar güvende kalacaktı.
+Çünkü sır güvenli çipten hiç çıkmaz. Bir kez hariç.
+Kurulumda cihaz kurtarma ifadenizi gösterir. 24 kelime.
+Ekranda. Not alabilmeniz için.
+Birkaç dakika boyunca en değerli sırrınız görünür durumdadır.
+Şimdi o ekranın arkasına bakın.
+Kurcalanmış cihazları açan araştırmacılar fazladan bir kart buldu,
+bir köpük şeridinin olması gereken yere sıkıştırılmış. Bir mikrodenetleyici. Bir hücresel modem.
+Bir anten. Ve bir eSIM.
+Yer açmak için orijinal pil daha küçüğüyle değiştirilmişti.
+Ledger'ın kendi güvenlik ekibi Donjon, implantın ne yaptığını anlattı.
+Ekrana giden verileri okur.
+Kurtarma kelimelerini görünce onları çözer.
+Sonra LTE üzerinden gönderir. Mobil ağ.
+Güvenli çipe dokunmaz.
+Tek bir işlemi bile değiştirmez.
+Ve ne dizüstünüze ne de telefonunuza ihtiyaç duyar.
+Kendi bağlantısını getirmişti.
+Kapılacak virüs yok. Tıklanacak bağlantı yok. Sadece bir kutu.
+Ledger'ın orijinallik kontrolü güvenli çipi test eder.
+Ve bu cihazlarda güvenli çip gerçekti.
+Ama bu kart yeni değildi.
+İmplantı belgeleyen araştırma grubu Tibane Labs'e göre,
+kurcalanmış bir Nano X hakkındaki ilk kamuya açık uyarı Ağustos 2025'te Reddit'te çıktı.
+Bu yıl donanım hacker'ı Joe Grand sahnede birini söktü.
+Küçük pili ve orada olmaması gereken kartı gösterdi.
+16 Eylül'de Mark Karpelès daha yeni bir sürümün fotoğraflarını paylaştı.
+Buna "epey bir evrim" dedi.
+O araştırma cihazları başka kanallardan geldi. Japonya'daki satış siteleri.
+CryptoBilis'ten değil.
+Yani implant biliniyordu. Gerçek kayıp dalgasını ise henüz kimse göstermemişti.
+Bu değişmek üzereydi.
+Mart'ta CryptoBilis el değiştirmişti.
+Kurucuları daha sonra şirketin yeni bir ekibe satıldığını
+ve tüm operasyonları devrettiklerini söyledi. Alıcının adını vermediler.
+Her türlü ilgiyi reddediyorlar.
+Ekim'de dükkân kimindi? Kimse açıkça söylemedi.
+Böylece hırsız hazırlanmaya başladı.
+Ve blokzincir makbuzları sakladı.
+24 Eylül'de Bybit borsasından bir çekim, Tron ağındaki bir
+cüzdana düştü.
+Bu para daha sonra saldırının ücretlerini ödedi.
+25'inden itibaren hırsız testler yaptı. Tron'da 21 küçük döngü. Ethereum'da 20.
+Buradan tek bir şeyi aklınızda tutun.
+Tek bir Tron adresi, hırsızın kontrol cüzdanı olarak.
+Bu arada kurbanlar cüzdanlarına para yüklemeye devam etti.
+Bitquery'ye göre boşaltılan cüzdanların yaklaşık 10'da 6'sı ilk parasını son 90 gün içinde
+almıştı.
+Birinin elinde anahtarlar önceden vardı. Ve bekledi.
+04:59 UTC'de 30 Tron cüzdanına yeni bir anahtar eklendi. Her biri 100 TRX ücret ödedi.
+Hırsız henüz çalmıyordu. Kilitleri değiştiriyordu.
+05:07'de. 25 Tron cüzdanı 3 saniye içinde aynı onayı imzalıyor.
+29 milyon dolar 6 saniyede çıkıyor.
+Sonra BNB Chain. Polygon. Ethereum. Solana.
+05:54'te tek bir Bitcoin bloğu. 111 cüzdan birlikte boşaltıldı. 80 coin de içindeydi.
+İlk kez 15 Eylül'de para yüklenen başka bir cüzdan,
+tek bir işlemde 7 milyon dolarlık Tether kaybetti.
+Bir Tron cüzdanı Ekim başından beri 33 milyon dolar almıştı.
+Bir işletme gibi görünüyordu.
+Bitquery'nin sayımına göre toplam 335 cüzdandan 102 milyon dolara ulaştı,
+6 ağda.
+Kimse alarm vermeden çoğu gitmişti.
+Ama stablecoinler dondurulabilir.
+Ve öğlene kadar Tether donduruyordu.
+İlk dondurma 12:09 UTC'de geldi.
+İlk cüzdanlar boşaltıldıktan 7 saat sonra.
+Yaklaşık 10 milyon dolar kilitli kaldı.
+Hırsız bunu da planlamıştı.
+23,7 milyon dolarlık Tether, Tether'in donduramadığı bir token olan USDD'ye çevrildi.
+Geri kalanı THORChain, Chainflip ve diğer takas servislerinden geçti.
+Tornado Cash'e. Zcash üzerinden.
+Daha 9'unda, Mark Karpelès Malezya'dan gönderilen bir Nano X'i açtı.
+Hâlâ ambalajında geldi.
+Ekranın arkasında, köpüğün olması gereken yerde kartı buldu.
+10 Ekim'de Ledger bir kurbanın cihazında implant olduğunu doğruladı.
+13'ünde LTE kartını anlattı.
+Doğrulanan her kaybın CryptoBilis üzerinden satılan cihazlarla ilgili olduğunu söyledi.
+İki gün sonra "sofistike bir suç grubunu" suçladı
+ve satıcılar için kuralları sıkılaştırdı. Teşhirde cihaz yok.
+Satın alırken teslim. İadeler yeniden satılmaz.
+Sonra Singapur polisi 10 Eylül'den beri en az 2 vaka bildirdi.
+Yaklaşık 3,5 milyon Singapur doları. Yerel mağazalardan alınan cihazlar.
+Avrupa'da elektronik zinciri MediaMarkt Ledger satışlarını durdurdu.
+Yani mesele tek bir ülkede tek bir satıcı değildi.
+Sonra 14 Kasım'da, 19:43 UTC'de 4 Tron cüzdanı boşaldı.
+10 dakika sonra tek blokta 9 Bitcoin cüzdanı. Sonra daha fazlası.
+Bu kez cihazlar Güneydoğu Asya'dan gelmiyordu.
+Dubai'de alınmış bir Ledger Flex ve bir Ledger Stax. Berlin'de alınmış bir Flex.
+16 cüzdandan 1,68 milyon dolar.
+Ve boşaltmayla aynı blokta bir Tron adresi ağ ücretlerini ödedi.
+Bitquery'ye göre bu aynı kontrol adresiydi.
+19 Kasım'da Ledger bunun aynı olay olduğunu yazdı.
+Güneydoğu Asya dışında kurcalanmış cihazlar. Ve daha fazlası çıkabilir.
+Ledger artık endişeli sahiplere Vierzon'daki fabrikasında röntgen incelemesi sunuyor,
+Fransa.
+Mağazadan ya da bir satıcıdan alınmış bir donanım cüzdanınız varsa,
+polisin tavsiyesi şu.
+Cihazdan şüpheleniyorsanız kullanmayı bırakın.
+Kurtarma ifadenizi ona girmeyin.
+Üreticiyle resmî destek üzerinden iletişime geçin.
+Kelimelerin sızdığını düşünüyorsanız, kalanı yeni bir cüzdana taşıyın,
+yeni bir ifadeyle, güvendiğiniz bir cihazda.
+Ve o kelimeleri asla paylaşmayın.
+Cüzdan şirketinden olduğunu söyleyen biriyle bile.
+Polis olduğunu söyleyen biriyle bile.
+Bu videoyu hazırlarken kamuya açık bir gözaltı ya da suçlama bulamadık.
+Kartları kimin taktığını, zincirin neresinde taktığını bilmiyoruz.
+CryptoBilis'i kimin aldığını bilmiyoruz.
+Ledger kaç cihazın kurcalandığını
+ya da toplam kaybı doğrulamadı.
+Ve bittiğini de bilmiyoruz.
+Ledger'ın kendisi daha fazla cihaz çıkabileceğini söylüyor.
+Bildiğimiz şu: Çip hiç kırılmadı.
+Bir yerlerde bunun gibi bir kutu var. Ambalaj gergin. Mühür sağlam.
+Mühür, kutunun biri kapattığından beri açılmadığını kanıtlar.
+O birinin kim olduğunu söylemez.
+Ve hırsızın para izi bir borsadan yapılan çekimle başlıyor.
+Borsalar kayıt tutar.
+Bu kayıtların bir isme varıp varmadığını kimse söylemedi. Şimdilik.
+Bir mühre güvenmeden önce, onu kimin taktığını sorun.
+Ben Thomas Archer. Bu, Siphon Files'tı.

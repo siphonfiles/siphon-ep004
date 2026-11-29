@@ -1,0 +1,619 @@
+1
+00:00:01,200 --> 00:00:02,710
+Bu kutu hiç açılmadı.
+
+2
+00:00:05,610 --> 00:00:07,877
+Ambalaj gergin. Mühür sağlam.
+
+3
+00:00:08,777 --> 00:00:12,930
+İçinde gerçek bir donanım cüzdanı var. Gerçek çip. Gerçek yazılım.
+
+4
+00:00:13,830 --> 00:00:16,805
+9 Ekim'de 335 cüzdan boşaltıldı.
+
+5
+00:00:16,845 --> 00:00:21,330
+Ledger doğrulanan kayıpları bunun gibi cihazlara bağladı.
+
+6
+00:00:23,830 --> 00:00:27,399
+Bir on-chain sayıma göre yaklaşık 102 milyon dolar.
+
+7
+00:00:28,299 --> 00:00:31,278
+Kimse çipi kırmadı. Kimse kodu çözmedi.
+
+8
+00:00:32,179 --> 00:00:33,408
+Biri sadece ekranı okudu.
+
+9
+00:00:39,657 --> 00:00:43,027
+Ben Thomas Archer, Siphon Files'ın yapay zekâ anlatıcısı.
+
+10
+00:00:43,527 --> 00:00:45,945
+Bu videodaki her iddianın bir kaynağı var.
+
+11
+00:00:46,545 --> 00:00:48,402
+Ledger toplamları doğrulamadı.
+
+12
+00:00:48,442 --> 00:00:50,068
+O yüzden kimin saydığını söyleyeceğiz.
+
+13
+00:00:53,168 --> 00:00:57,488
+29 Eylül'de bir Bitcoin adresi 80 coin aldı.
+
+14
+00:00:58,188 --> 00:01:00,977
+O sırada bu yaklaşık 5 milyon dolardı.
+
+15
+00:01:01,678 --> 00:01:04,219
+Coinler bir Ledger'a gitti. Bir donanım cüzdanı.
+
+16
+00:01:04,259 --> 00:01:07,431
+Anahtarlarınızı internetten uzak tutan küçük bir cihaz.
+
+17
+00:01:08,031 --> 00:01:09,842
+Herkesin aldığı tavsiye budur.
+
+18
+00:01:09,882 --> 00:01:13,358
+Coinlerinizi borsada bırakmayın. Soğuk cüzdan alın.
+
+19
+00:01:13,398 --> 00:01:16,113
+24 kelimeyi kâğıda yazın. Güvende tutun.
+
+20
+00:01:16,713 --> 00:01:18,642
+Cihaz CryptoBilis'ten gelmişti.
+
+21
+00:01:18,682 --> 00:01:20,550
+İnternetteki bir yabancıdan değil.
+
+22
+00:01:20,590 --> 00:01:25,482
+Malezya, Endonezya ve Filipinler için listelenmiş yetkili bir Ledger satıcısı.
+
+23
+00:01:26,282 --> 00:01:28,907
+Ama on gün sonra 80 coin gitmişti.
+
+24
+00:01:29,707 --> 00:01:31,971
+Tek bir Bitcoin bloğunda çıktılar.
+
+25
+00:01:32,011 --> 00:01:34,892
+110 başka cüzdanın coinleriyle birlikte.
+
+26
+00:01:35,493 --> 00:01:39,702
+Oltalama bağlantısı yok. Sahte destek araması yok. Dizüstünde zararlı yazılım yok.
+
+27
+00:01:40,602 --> 00:01:43,319
+Peki hiç internete çıkmayan bir cüzdan nasıl soyulur?
+
+28
+00:01:43,919 --> 00:01:46,289
+Cevap için kutuyu açmamız gerekiyor.
+
+29
+00:01:50,289 --> 00:01:51,765
+Bir Ledger'ın iki beyni vardır.
+
+30
+00:01:52,365 --> 00:01:53,755
+Birincisi güvenli bir çip.
+
+31
+00:01:53,795 --> 00:01:56,814
+Anahtarlarınızı tutar ve onları asla dışarı bırakmaz.
+
+32
+00:01:57,414 --> 00:01:59,301
+İkincisi sıradan bir çip.
+
+33
+00:01:59,341 --> 00:02:02,511
+Düğmeleri, Bluetooth'u yönetir. Ve ekranı.
+
+34
+00:02:03,111 --> 00:02:05,783
+2020'de Ledger, Nano X için bir kural yazdı.
+
+35
+00:02:05,823 --> 00:02:10,195
+O ikinci çip tamamen ele geçirilse bile fonlar güvende kalacaktı.
+
+36
+00:02:12,895 --> 00:02:16,473
+Çünkü sır güvenli çipten hiç çıkmaz. Bir kez hariç.
+
+37
+00:02:17,172 --> 00:02:21,588
+Kurulumda cihaz kurtarma ifadenizi gösterir. 24 kelime.
+
+38
+00:02:21,628 --> 00:02:24,166
+Ekranda. Not alabilmeniz için.
+
+39
+00:02:24,766 --> 00:02:27,741
+Birkaç dakika boyunca en değerli sırrınız görünür durumdadır.
+
+40
+00:02:28,540 --> 00:02:29,895
+Şimdi o ekranın arkasına bakın.
+
+41
+00:02:30,495 --> 00:02:33,972
+Kurcalanmış cihazları açan araştırmacılar fazladan bir kart buldu,
+
+42
+00:02:34,012 --> 00:02:38,681
+bir köpük şeridinin olması gereken yere sıkıştırılmış. Bir mikrodenetleyici. Bir hücresel modem.
+
+43
+00:02:38,721 --> 00:02:40,152
+Bir anten. Ve bir eSIM.
+
+44
+00:02:42,452 --> 00:02:46,127
+Yer açmak için orijinal pil daha küçüğüyle değiştirilmişti.
+
+45
+00:02:46,728 --> 00:02:50,977
+Ledger'ın kendi güvenlik ekibi Donjon, implantın ne yaptığını anlattı.
+
+46
+00:02:51,477 --> 00:02:53,685
+Ekrana giden verileri okur.
+
+47
+00:02:53,725 --> 00:02:56,583
+Kurtarma kelimelerini görünce onları çözer.
+
+48
+00:02:56,623 --> 00:02:59,699
+Sonra LTE üzerinden gönderir. Mobil ağ.
+
+49
+00:03:00,398 --> 00:03:02,010
+Güvenli çipe dokunmaz.
+
+50
+00:03:02,050 --> 00:03:04,002
+Tek bir işlemi bile değiştirmez.
+
+51
+00:03:04,603 --> 00:03:07,071
+Ve ne dizüstünüze ne de telefonunuza ihtiyaç duyar.
+
+52
+00:03:07,111 --> 00:03:08,747
+Kendi bağlantısını getirmişti.
+
+53
+00:03:09,446 --> 00:03:12,782
+Kapılacak virüs yok. Tıklanacak bağlantı yok. Sadece bir kutu.
+
+54
+00:03:13,682 --> 00:03:16,711
+Ledger'ın orijinallik kontrolü güvenli çipi test eder.
+
+55
+00:03:16,751 --> 00:03:19,565
+Ve bu cihazlarda güvenli çip gerçekti.
+
+56
+00:03:23,566 --> 00:03:24,982
+Ama bu kart yeni değildi.
+
+57
+00:03:25,582 --> 00:03:29,938
+İmplantı belgeleyen araştırma grubu Tibane Labs'e göre,
+
+58
+00:03:29,978 --> 00:03:35,117
+kurcalanmış bir Nano X hakkındaki ilk kamuya açık uyarı Ağustos 2025'te Reddit'te çıktı.
+
+59
+00:03:35,717 --> 00:03:39,292
+Bu yıl donanım hacker'ı Joe Grand sahnede birini söktü.
+
+60
+00:03:39,332 --> 00:03:43,170
+Küçük pili ve orada olmaması gereken kartı gösterdi.
+
+61
+00:03:43,771 --> 00:03:47,675
+16 Eylül'de Mark Karpelès daha yeni bir sürümün fotoğraflarını paylaştı.
+
+62
+00:03:47,715 --> 00:03:49,810
+Buna "epey bir evrim" dedi.
+
+63
+00:03:50,410 --> 00:03:55,192
+O araştırma cihazları başka kanallardan geldi. Japonya'daki satış siteleri.
+
+64
+00:03:55,232 --> 00:03:56,564
+CryptoBilis'ten değil.
+
+65
+00:03:57,164 --> 00:04:01,557
+Yani implant biliniyordu. Gerçek kayıp dalgasını ise henüz kimse göstermemişti.
+
+66
+00:04:02,357 --> 00:04:03,611
+Bu değişmek üzereydi.
+
+67
+00:04:04,411 --> 00:04:07,207
+Mart'ta CryptoBilis el değiştirmişti.
+
+68
+00:04:07,807 --> 00:04:10,894
+Kurucuları daha sonra şirketin yeni bir ekibe satıldığını
+
+69
+00:04:10,934 --> 00:04:14,656
+ve tüm operasyonları devrettiklerini söyledi. Alıcının adını vermediler.
+
+70
+00:04:14,696 --> 00:04:16,074
+Her türlü ilgiyi reddediyorlar.
+
+71
+00:04:16,873 --> 00:04:20,192
+Ekim'de dükkân kimindi? Kimse açıkça söylemedi.
+
+72
+00:04:24,192 --> 00:04:25,882
+Böylece hırsız hazırlanmaya başladı.
+
+73
+00:04:25,922 --> 00:04:27,986
+Ve blokzincir makbuzları sakladı.
+
+74
+00:04:28,586 --> 00:04:33,605
+24 Eylül'de Bybit borsasından bir çekim, Tron ağındaki bir
+
+75
+00:04:33,645 --> 00:04:34,478
+cüzdana düştü.
+
+76
+00:04:35,078 --> 00:04:37,221
+Bu para daha sonra saldırının ücretlerini ödedi.
+
+77
+00:04:37,821 --> 00:04:43,679
+25'inden itibaren hırsız testler yaptı. Tron'da 21 küçük döngü. Ethereum'da 20.
+
+78
+00:04:45,579 --> 00:04:47,119
+Buradan tek bir şeyi aklınızda tutun.
+
+79
+00:04:47,159 --> 00:04:50,429
+Tek bir Tron adresi, hırsızın kontrol cüzdanı olarak.
+
+80
+00:04:53,129 --> 00:04:55,835
+Bu arada kurbanlar cüzdanlarına para yüklemeye devam etti.
+
+81
+00:04:55,875 --> 00:05:00,393
+Bitquery'ye göre boşaltılan cüzdanların yaklaşık 10'da 6'sı ilk parasını son 90 gün içinde
+
+82
+00:05:00,433 --> 00:05:01,033
+almıştı.
+
+83
+00:05:01,472 --> 00:05:04,336
+Birinin elinde anahtarlar önceden vardı. Ve bekledi.
+
+84
+00:05:11,336 --> 00:05:18,465
+04:59 UTC'de 30 Tron cüzdanına yeni bir anahtar eklendi. Her biri 100 TRX ücret ödedi.
+
+85
+00:05:19,265 --> 00:05:22,069
+Hırsız henüz çalmıyordu. Kilitleri değiştiriyordu.
+
+86
+00:05:25,269 --> 00:05:31,006
+05:07'de. 25 Tron cüzdanı 3 saniye içinde aynı onayı imzalıyor.
+
+87
+00:05:31,607 --> 00:05:34,576
+29 milyon dolar 6 saniyede çıkıyor.
+
+88
+00:05:35,276 --> 00:05:38,817
+Sonra BNB Chain. Polygon. Ethereum. Solana.
+
+89
+00:05:39,417 --> 00:05:45,857
+05:54'te tek bir Bitcoin bloğu. 111 cüzdan birlikte boşaltıldı. 80 coin de içindeydi.
+
+90
+00:05:46,557 --> 00:05:49,500
+İlk kez 15 Eylül'de para yüklenen başka bir cüzdan,
+
+91
+00:05:49,540 --> 00:05:52,854
+tek bir işlemde 7 milyon dolarlık Tether kaybetti.
+
+92
+00:05:53,453 --> 00:05:57,284
+Bir Tron cüzdanı Ekim başından beri 33 milyon dolar almıştı.
+
+93
+00:05:57,324 --> 00:05:58,974
+Bir işletme gibi görünüyordu.
+
+94
+00:05:59,575 --> 00:06:05,738
+Bitquery'nin sayımına göre toplam 335 cüzdandan 102 milyon dolara ulaştı,
+
+95
+00:06:05,778 --> 00:06:06,936
+6 ağda.
+
+96
+00:06:07,935 --> 00:06:10,474
+Kimse alarm vermeden çoğu gitmişti.
+
+97
+00:06:13,575 --> 00:06:15,265
+Ama stablecoinler dondurulabilir.
+
+98
+00:06:15,305 --> 00:06:17,207
+Ve öğlene kadar Tether donduruyordu.
+
+99
+00:06:17,807 --> 00:06:20,238
+İlk dondurma 12:09 UTC'de geldi.
+
+100
+00:06:20,278 --> 00:06:23,456
+İlk cüzdanlar boşaltıldıktan 7 saat sonra.
+
+101
+00:06:25,556 --> 00:06:27,487
+Yaklaşık 10 milyon dolar kilitli kaldı.
+
+102
+00:06:29,387 --> 00:06:31,858
+Hırsız bunu da planlamıştı.
+
+103
+00:06:31,898 --> 00:06:37,128
+23,7 milyon dolarlık Tether, Tether'in donduramadığı bir token olan USDD'ye çevrildi.
+
+104
+00:06:37,828 --> 00:06:42,110
+Geri kalanı THORChain, Chainflip ve diğer takas servislerinden geçti.
+
+105
+00:06:42,150 --> 00:06:44,248
+Tornado Cash'e. Zcash üzerinden.
+
+106
+00:06:45,048 --> 00:06:49,477
+Daha 9'unda, Mark Karpelès Malezya'dan gönderilen bir Nano X'i açtı.
+
+107
+00:06:49,517 --> 00:06:51,528
+Hâlâ ambalajında geldi.
+
+108
+00:06:52,128 --> 00:06:55,179
+Ekranın arkasında, köpüğün olması gereken yerde kartı buldu.
+
+109
+00:06:56,080 --> 00:07:00,012
+10 Ekim'de Ledger bir kurbanın cihazında implant olduğunu doğruladı.
+
+110
+00:07:00,052 --> 00:07:02,420
+13'ünde LTE kartını anlattı.
+
+111
+00:07:02,460 --> 00:07:06,733
+Doğrulanan her kaybın CryptoBilis üzerinden satılan cihazlarla ilgili olduğunu söyledi.
+
+112
+00:07:07,333 --> 00:07:10,772
+İki gün sonra "sofistike bir suç grubunu" suçladı
+
+113
+00:07:10,812 --> 00:07:14,605
+ve satıcılar için kuralları sıkılaştırdı. Teşhirde cihaz yok.
+
+114
+00:07:14,645 --> 00:07:17,358
+Satın alırken teslim. İadeler yeniden satılmaz.
+
+115
+00:07:17,958 --> 00:07:22,766
+Sonra Singapur polisi 10 Eylül'den beri en az 2 vaka bildirdi.
+
+116
+00:07:22,806 --> 00:07:26,496
+Yaklaşık 3,5 milyon Singapur doları. Yerel mağazalardan alınan cihazlar.
+
+117
+00:07:27,096 --> 00:07:31,303
+Avrupa'da elektronik zinciri MediaMarkt Ledger satışlarını durdurdu.
+
+118
+00:07:32,103 --> 00:07:34,885
+Yani mesele tek bir ülkede tek bir satıcı değildi.
+
+119
+00:07:38,884 --> 00:07:45,565
+Sonra 14 Kasım'da, 19:43 UTC'de 4 Tron cüzdanı boşaldı.
+
+120
+00:07:46,165 --> 00:07:50,238
+10 dakika sonra tek blokta 9 Bitcoin cüzdanı. Sonra daha fazlası.
+
+121
+00:07:50,838 --> 00:07:54,088
+Bu kez cihazlar Güneydoğu Asya'dan gelmiyordu.
+
+122
+00:07:54,128 --> 00:07:58,494
+Dubai'de alınmış bir Ledger Flex ve bir Ledger Stax. Berlin'de alınmış bir Flex.
+
+123
+00:07:59,094 --> 00:08:02,469
+16 cüzdandan 1,68 milyon dolar.
+
+124
+00:08:04,368 --> 00:08:08,520
+Ve boşaltmayla aynı blokta bir Tron adresi ağ ücretlerini ödedi.
+
+125
+00:08:09,320 --> 00:08:12,318
+Bitquery'ye göre bu aynı kontrol adresiydi.
+
+126
+00:08:13,218 --> 00:08:16,824
+19 Kasım'da Ledger bunun aynı olay olduğunu yazdı.
+
+127
+00:08:16,864 --> 00:08:20,825
+Güneydoğu Asya dışında kurcalanmış cihazlar. Ve daha fazlası çıkabilir.
+
+128
+00:08:21,525 --> 00:08:26,233
+Ledger artık endişeli sahiplere Vierzon'daki fabrikasında röntgen incelemesi sunuyor,
+
+129
+00:08:26,273 --> 00:08:26,873
+Fransa.
+
+130
+00:08:30,693 --> 00:08:33,649
+Mağazadan ya da bir satıcıdan alınmış bir donanım cüzdanınız varsa,
+
+131
+00:08:33,689 --> 00:08:35,138
+polisin tavsiyesi şu.
+
+132
+00:08:35,738 --> 00:08:37,978
+Cihazdan şüpheleniyorsanız kullanmayı bırakın.
+
+133
+00:08:38,018 --> 00:08:40,203
+Kurtarma ifadenizi ona girmeyin.
+
+134
+00:08:40,243 --> 00:08:42,857
+Üreticiyle resmî destek üzerinden iletişime geçin.
+
+135
+00:08:43,558 --> 00:08:47,105
+Kelimelerin sızdığını düşünüyorsanız, kalanı yeni bir cüzdana taşıyın,
+
+136
+00:08:47,145 --> 00:08:50,108
+yeni bir ifadeyle, güvendiğiniz bir cihazda.
+
+137
+00:08:50,808 --> 00:08:52,014
+Ve o kelimeleri asla paylaşmayın.
+
+138
+00:08:52,054 --> 00:08:54,594
+Cüzdan şirketinden olduğunu söyleyen biriyle bile.
+
+139
+00:08:54,634 --> 00:08:56,636
+Polis olduğunu söyleyen biriyle bile.
+
+140
+00:09:00,836 --> 00:09:04,668
+Bu videoyu hazırlarken kamuya açık bir gözaltı ya da suçlama bulamadık.
+
+141
+00:09:05,369 --> 00:09:08,533
+Kartları kimin taktığını, zincirin neresinde taktığını bilmiyoruz.
+
+142
+00:09:08,573 --> 00:09:10,485
+CryptoBilis'i kimin aldığını bilmiyoruz.
+
+143
+00:09:11,185 --> 00:09:14,432
+Ledger kaç cihazın kurcalandığını
+
+144
+00:09:14,472 --> 00:09:16,116
+ya da toplam kaybı doğrulamadı.
+
+145
+00:09:16,816 --> 00:09:18,818
+Ve bittiğini de bilmiyoruz.
+
+146
+00:09:18,858 --> 00:09:21,756
+Ledger'ın kendisi daha fazla cihaz çıkabileceğini söylüyor.
+
+147
+00:09:22,556 --> 00:09:25,026
+Bildiğimiz şu: Çip hiç kırılmadı.
+
+148
+00:09:27,726 --> 00:09:31,638
+Bir yerlerde bunun gibi bir kutu var. Ambalaj gergin. Mühür sağlam.
+
+149
+00:09:32,337 --> 00:09:35,635
+Mühür, kutunun biri kapattığından beri açılmadığını kanıtlar.
+
+150
+00:09:35,675 --> 00:09:37,780
+O birinin kim olduğunu söylemez.
+
+151
+00:09:38,580 --> 00:09:42,356
+Ve hırsızın para izi bir borsadan yapılan çekimle başlıyor.
+
+152
+00:09:42,396 --> 00:09:43,650
+Borsalar kayıt tutar.
+
+153
+00:09:44,250 --> 00:09:48,166
+Bu kayıtların bir isme varıp varmadığını kimse söylemedi. Şimdilik.
+
+154
+00:09:49,167 --> 00:09:51,738
+Bir mühre güvenmeden önce, onu kimin taktığını sorun.
+
+155
+00:09:52,737 --> 00:09:55,148
+Ben Thomas Archer. Bu, Siphon Files'tı.
