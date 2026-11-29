@@ -1,0 +1,155 @@
+Diese Schachtel wurde nie geöffnet.
+Die Folie sitzt straff. Das Siegel ist intakt.
+Darin liegt eine echte Hardware-Wallet. Der echte Chip. Die echte Software.
+Am 9. Oktober wurden 335 Wallets geleert.
+Ledger brachte die bestätigten Verluste mit Geräten wie diesem in Verbindung.
+Rund 102 Millionen Dollar, laut einer On-Chain-Zählung.
+Niemand hat den Chip geknackt. Niemand den Code.
+Jemand las nur den Bildschirm.
+Ich bin Thomas Archer, der KI-Erzähler von Siphon Files.
+Jede Aussage in diesem Video hat eine Quelle.
+Ledger hat die Summen nicht bestätigt.
+Also sagen wir Ihnen, wer gezählt hat.
+Am 29. September erhielt eine Bitcoin-Adresse 80 Coins.
+Damals waren das etwa 5 Millionen Dollar.
+Die Coins kamen auf einen Ledger. Eine Hardware-Wallet.
+Ein kleines Gerät, das Ihre Schlüssel vom Internet fernhält.
+Diesen Rat bekommt jeder.
+Lassen Sie Ihre Coins nicht auf einer Börse. Kaufen Sie eine Cold Wallet.
+Die 24 Wörter auf Papier schreiben. Sicher aufbewahren.
+Das Gerät kam von CryptoBilis.
+Kein Fremder auf einem Marktplatz.
+Ein autorisierter Ledger-Händler, gelistet für Malaysia, Indonesien und die Philippinen.
+Doch zehn Tage später waren die 80 Coins weg.
+Sie gingen in einem einzigen Bitcoin-Block.
+Zusammen mit den Coins von 110 anderen Wallets.
+Kein Phishing-Link. Kein falscher Support-Anruf. Keine Malware auf dem Laptop.
+Wie bestiehlt man eine Wallet, die nie online geht?
+Um das zu beantworten, müssen wir die Schachtel öffnen.
+Ein Ledger hat zwei Gehirne.
+Das erste ist ein Sicherheitschip.
+Er hält Ihre Schlüssel und ist so gebaut, dass er sie nie herausgibt.
+Das zweite ist ein gewöhnlicher Chip.
+Er steuert die Tasten, das Bluetooth. Und den Bildschirm.
+2020 legte Ledger für den Nano X eine Regel fest.
+Dieser zweite Chip dürfe vollständig kompromittiert sein, das Geld bliebe trotzdem sicher.
+Denn das Geheimnis verlässt den Sicherheitschip nie. Außer einmal.
+Bei der Einrichtung zeigt das Gerät Ihre Wiederherstellungsphrase. 24 Wörter.
+Auf dem Bildschirm. Damit Sie sie abschreiben.
+Ein paar Minuten lang liegt Ihr wertvollstes Geheimnis offen.
+Nun hinter den Bildschirm.
+Forscher, die manipulierte Geräte öffneten, fanden eine zusätzliche Platine,
+dort, wo ein Schaumstoffstreifen sein sollte. Ein Mikrocontroller. Ein Mobilfunkmodem.
+Eine Antenne. Und eine eSIM.
+Um Platz zu schaffen, war der Akku durch einen kleineren ersetzt worden.
+Ledgers eigenes Sicherheitsteam, das Donjon, beschrieb, was das Implantat tut.
+Es liest die Daten, die zum Bildschirm gehen.
+Sieht es die Wiederherstellungswörter, dekodiert es sie.
+Dann sendet es sie über LTE. Das Mobilfunknetz.
+Den Sicherheitschip berührt es nicht.
+Es ändert keine einzige Transaktion.
+Und es braucht weder Ihren Laptop noch Ihr Handy.
+Es brachte seine eigene Verbindung mit.
+Kein Virus. Kein Link zum Anklicken. Nur eine Schachtel.
+Ledgers Echtheitsprüfung testet den Sicherheitschip.
+Und in diesen Geräten war der Sicherheitschip echt.
+Doch diese Platine war nicht neu.
+Laut Tibane Labs, einer Forschungsgruppe, die das Implantat dokumentiert hat,
+erschien die erste öffentliche Warnung vor einem manipulierten Nano X im August 2025 auf Reddit.
+Dieses Jahr zerlegte der Hardware-Hacker Joe Grand eines auf der Bühne.
+Er zeigte den kleineren Akku und die Platine, die nicht dort sein sollte.
+Am 16. September veröffentlichte Mark Karpelès Fotos einer neueren Version.
+Er nannte sie „eine echte Weiterentwicklung“.
+Diese Forschungsgeräte kamen über andere Kanäle. Online-Marktplätze in Japan.
+Nicht von CryptoBilis.
+Das Implantat war also bekannt. Was noch niemand gezeigt hatte, war eine Welle echter Verluste.
+Das sollte sich bald ändern.
+Im März hatte CryptoBilis den Besitzer gewechselt.
+Die Gründer sagten später, die Firma sei an ein neues Team verkauft worden
+und sie hätten den gesamten Betrieb übergeben. Den Käufer nannten sie nicht.
+Sie bestreiten jede Beteiligung.
+Wem gehörte der Laden im Oktober? Öffentlich hat das niemand gesagt.
+Also bereitete der Dieb sich vor.
+Und die Blockchain bewahrte die Belege auf.
+Am 24. September landete eine Auszahlung von der Börse Bybit in einer Wallet im
+Tron-Netzwerk.
+Damit wurden später die Angriffsgebühren bezahlt.
+Ab dem 25. testete der Dieb. 21 kleine Schleifen auf Tron. 20 auf Ethereum.
+Merken Sie sich davon eines.
+Eine einzige Tron-Adresse, die als Kontroll-Wallet des Diebs diente.
+Unterdessen luden die Opfer weiter Geld auf ihre Wallets.
+Laut Bitquery bekamen etwa 6 von 10 geleerten Wallets erstes Geld in den letzten
+90 Tagen.
+Jemand hatte die Schlüssel im Voraus. Und wartete.
+Um 04:59 UTC bekamen 30 Tron-Wallets einen neuen Schlüssel. Jede zahlte 100 TRX Gebühr.
+Der Dieb stahl noch nicht. Er tauschte die Schlösser aus.
+Um 05:07. 25 Tron-Wallets signieren dieselbe Freigabe, innerhalb von 3 Sekunden.
+29 Millionen Dollar fließen in 6 Sekunden ab.
+Dann BNB Chain. Polygon. Ethereum. Solana.
+Um 05:54 ein Bitcoin-Block. 111 Wallets, gemeinsam geleert. Die 80 Coins waren dabei.
+Eine andere Wallet, erstmals am 15. September aufgeladen,
+verlor in einer einzigen Transaktion 7 Millionen Dollar in Tether.
+Eine Tron-Wallet hatte seit Anfang Oktober 33 Millionen Dollar erhalten.
+Es sah aus wie ein Geschäft.
+Nach Bitquerys Zählung erreichte die Summe 102 Millionen Dollar, aus 335 Wallets,
+in 6 Netzwerken.
+Das meiste war weg, bevor jemand Alarm schlug.
+Doch Stablecoins lassen sich einfrieren.
+Und bis Mittag fror Tether ein.
+Das erste Einfrieren kam um 12:09 UTC.
+7 Stunden, nachdem die ersten Wallets geleert waren.
+Rund 10 Millionen Dollar blieben gesperrt.
+Auch darauf war der Dieb vorbereitet.
+23,7 Millionen Dollar in Tether wurden in USDD getauscht, einen Token, den Tether nicht einfrieren kann.
+Der Rest lief über THORChain, Chainflip und andere Tauschdienste.
+In Tornado Cash. Über Zcash.
+Schon am 9. öffnete Mark Karpelès einen Nano X, der ihm aus Malaysia geschickt wurde.
+Er kam noch in Folie verschweißt an.
+Hinter dem Bildschirm, wo der Schaumstoff sein sollte, fand er die Platine.
+Am 10. Oktober bestätigte Ledger ein Implantat im Gerät eines Opfers.
+Am 13. beschrieb es die LTE-Platine.
+Es hieß, alle bestätigten Verluste betrafen Geräte, die über CryptoBilis verkauft wurden.
+Zwei Tage später machte Ledger „eine raffinierte kriminelle Gruppe“ verantwortlich
+und verschärfte die Regeln für seine Händler. Keine Geräte in der Auslage.
+Übergabe beim Kauf. Kein Weiterverkauf von Rückgaben.
+Dann meldete die Polizei in Singapur mindestens 2 Fälle seit dem 10. September.
+Rund 3,5 Millionen Singapur-Dollar. Geräte aus örtlichen Geschäften.
+In Europa stoppte die Elektronikkette MediaMarkt ihre Ledger-Verkäufe.
+Es war also nicht nur ein Händler in einem Land.
+Dann, am 14. November um 19:43 UTC, wurden 4 Tron-Wallets geleert.
+10 Minuten später 9 Bitcoin-Wallets, in einem Block. Dann weitere.
+Diesmal kamen die Geräte nicht aus Südostasien.
+Ein Ledger Flex und ein Ledger Stax, gekauft in Dubai. Ein Flex, gekauft in Berlin.
+1,68 Millionen Dollar, aus 16 Wallets.
+Und im selben Block wie der Abfluss zahlte eine Tron-Adresse die Netzwerkgebühren.
+Laut Bitquery war es dieselbe Kontrolladresse.
+Am 19. November schrieb Ledger, es sei derselbe Vorfall.
+Manipulierte Geräte außerhalb Südostasiens. Und es könnten weitere auftauchen.
+Ledger bietet besorgten Besitzern jetzt eine Röntgenprüfung in seinem Werk in Vierzon an,
+Frankreich.
+Wer eine Hardware-Wallet aus einem Laden oder vom Händler hat,
+rät die Polizei Folgendes.
+Misstrauen Sie dem Gerät, nutzen Sie es nicht mehr.
+Geben Sie dort keine Wiederherstellungsphrase ein.
+Kontaktieren Sie den Hersteller über den offiziellen Support.
+Wenn die Wörter abgeflossen sein könnten, verschieben Sie den Rest in eine neue Wallet,
+mit neuer Phrase, auf einem Gerät, dem Sie vertrauen.
+Und teilen Sie die Wörter nie.
+Nicht an jemanden, der sagt, er sei vom Hersteller.
+Nicht an jemanden, der sagt, er sei die Polizei.
+Während wir dieses Video machen, fanden wir keine Festnahme und keine Anklage.
+Wir wissen nicht, wer die Platinen einbaute, oder an welcher Stelle der Kette.
+Wir wissen nicht, wer CryptoBilis gekauft hat.
+Ledger hat nicht bestätigt, wie viele Geräte manipuliert wurden
+oder wie viel insgesamt verloren ging.
+Und wir wissen nicht, ob es vorbei ist.
+Ledger selbst sagt, es könnten weitere Geräte auftauchen.
+Was wir wissen: Der Chip wurde nie geknackt.
+Irgendwo gibt es eine Schachtel wie diese. Folie straff. Siegel intakt.
+Ein Siegel beweist: Seit jemand die Schachtel schloss, war sie zu.
+Es sagt Ihnen nicht, wer dieser Jemand war.
+Und die Geldspur des Diebs beginnt mit einer Auszahlung von einer Börse.
+Börsen führen Aufzeichnungen.
+Ob diese zu einem Namen führen, hat niemand gesagt. Bisher.
+Bevor Sie einem Siegel trauen: Wer hat es angebracht?
+Ich bin Thomas Archer. Das war Siphon Files.

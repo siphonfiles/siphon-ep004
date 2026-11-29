@@ -1,0 +1,155 @@
+Cette boîte n'a jamais été ouverte.
+Le film est tendu. Le scellé est intact.
+À l'intérieur, un vrai portefeuille matériel. La vraie puce. Le vrai logiciel.
+Le 9 octobre, 335 portefeuilles ont été vidés.
+Ledger a relié les pertes confirmées à des appareils comme celui-ci.
+Environ 102 millions de dollars, selon un décompte on-chain.
+Personne n'a cassé la puce. Ni le code.
+Quelqu'un a juste lu l'écran.
+Je suis Thomas Archer, le narrateur IA de Siphon Files.
+Chaque affirmation de cette vidéo a sa source.
+Ledger n'a pas confirmé les totaux.
+Alors on vous dit qui a compté.
+Le 29 septembre, une adresse Bitcoin a reçu 80 bitcoins.
+À l'époque, environ 5 millions de dollars.
+Les coins sont allés sur un Ledger. Un portefeuille matériel.
+Un petit appareil qui garde vos clés loin d'Internet.
+C'est le conseil que tout le monde reçoit.
+Ne laissez pas vos coins sur une plateforme. Achetez un portefeuille froid.
+Notez les 24 mots sur papier. Gardez-les en lieu sûr.
+L'appareil venait de CryptoBilis.
+Pas d'un inconnu sur Internet.
+Un revendeur agréé Ledger, référencé pour la Malaisie, l'Indonésie et les Philippines.
+Mais dix jours plus tard, les 80 bitcoins avaient disparu.
+Ils sont partis dans un seul bloc Bitcoin.
+Avec les coins de 110 autres portefeuilles.
+Pas de lien de phishing. Pas de faux appel du support. Pas de malware.
+Alors comment vole-t-on un portefeuille qui ne va jamais en ligne ?
+Pour répondre, il faut ouvrir la boîte.
+Un Ledger a deux cerveaux.
+Le premier est une puce sécurisée.
+Elle garde vos clés et elle est conçue pour ne jamais les laisser sortir.
+Le second est une puce ordinaire.
+Elle gère les boutons, le Bluetooth. Et l'écran.
+En 2020, Ledger a écrit une règle pour le Nano X.
+Cette seconde puce pouvait être totalement compromise, les fonds resteraient en sécurité.
+Car le secret ne quitte jamais la puce sécurisée. Sauf une fois.
+À la configuration, l'appareil affiche votre phrase de récupération. 24 mots.
+À l'écran. Pour que vous les recopiiez.
+Pendant quelques minutes, votre secret le plus précieux est visible.
+Regardez derrière cet écran.
+Les chercheurs qui ont ouvert des unités piégées ont trouvé une carte en plus,
+glissée à la place d'une bande de mousse. Un microcontrôleur. Un modem cellulaire.
+Une antenne. Et une eSIM.
+Pour faire de la place, la batterie d'origine avait été remplacée par une plus petite.
+L'équipe de sécurité de Ledger, le Donjon, a décrit ce que fait l'implant.
+Il lit les données envoyées à l'écran.
+Quand il voit les mots de récupération, il les décode.
+Puis il les envoie en LTE. Le réseau mobile.
+Il ne touche pas la puce sécurisée.
+Il ne change aucune transaction.
+Et il n'a besoin ni de votre PC ni de votre téléphone.
+Il avait sa propre connexion.
+Pas de virus. Pas de lien à cliquer. Juste une boîte.
+Le contrôle d'authenticité de Ledger vérifie la puce sécurisée.
+Et dans ces appareils, la puce sécurisée était la vraie.
+Mais cette carte n'était pas neuve.
+Selon Tibane Labs, un groupe de recherche qui a documenté l'implant,
+la première alerte publique sur un Nano X piégé est apparue sur Reddit en août 2025.
+Cette année, le hacker matériel Joe Grand en a démonté un sur scène.
+Il a montré la petite batterie, et la carte qui n'avait rien à faire là.
+Le 16 septembre, Mark Karpelès a publié des photos d'une version plus récente.
+Il a parlé d'« une sacrée évolution ».
+Ces unités venaient d'autres circuits. Des sites de vente au Japon.
+Pas de CryptoBilis.
+L'implant était donc connu. Personne n'avait encore montré une vague de vraies pertes.
+Cela allait changer.
+En mars, CryptoBilis avait changé de mains.
+Ses fondateurs ont dit plus tard l'avoir vendue à une nouvelle équipe,
+et qu'ils avaient cédé toutes les opérations. Ils n'ont pas nommé l'acheteur.
+Ils nient toute implication.
+Qui possédait la boutique en octobre ? Personne ne l'a dit publiquement.
+Alors le voleur s'est préparé.
+Et la blockchain a gardé les reçus.
+Le 24 septembre, un retrait de la plateforme Bybit est arrivé sur un portefeuille du
+réseau Tron.
+Cet argent a ensuite payé les frais de l'attaque.
+Dès le 25, le voleur a fait des tests. 21 petites boucles sur Tron. 20 sur Ethereum.
+Retenez une seule chose.
+Une seule adresse Tron, qui servait de portefeuille de contrôle au voleur.
+Pendant ce temps, les victimes alimentaient leurs portefeuilles.
+Selon Bitquery, environ 6 portefeuilles vidés sur 10 avaient reçu leurs premiers fonds dans les 90
+derniers jours.
+Quelqu'un avait les clés à l'avance. Et a attendu.
+À 04:59 UTC, 30 portefeuilles Tron reçoivent une nouvelle clé. Chacun paie 100 TRX.
+Le voleur ne volait pas encore. Il changeait les serrures.
+À 05:07. 25 portefeuilles Tron signent la même autorisation, en 3 secondes.
+29 millions de dollars partent en 6 secondes.
+Puis BNB Chain. Polygon. Ethereum. Solana.
+À 05:54, un bloc Bitcoin. 111 portefeuilles vidés ensemble. Les 80 bitcoins en faisaient partie.
+Un autre portefeuille, alimenté pour la première fois le 15 septembre,
+a perdu 7 millions de dollars en Tether en une seule transaction.
+Un portefeuille Tron avait reçu 33 millions de dollars depuis début octobre.
+On aurait dit une entreprise.
+Selon Bitquery, le total a atteint 102 millions de dollars, sur 335 portefeuilles,
+sur 6 réseaux.
+L'essentiel avait disparu avant la moindre alerte.
+Mais les stablecoins peuvent être gelés.
+Et dès midi, Tether gelait.
+Le premier gel est arrivé à 12:09 UTC.
+7 heures après les premiers portefeuilles vidés.
+Environ 10 millions de dollars restent bloqués.
+Le voleur l'avait prévu aussi.
+23,7 millions de dollars en Tether ont été échangés contre de l'USDD, un jeton que Tether ne peut pas geler.
+Le reste est passé par THORChain, Chainflip et d'autres services d'échange.
+Vers Tornado Cash. Via Zcash.
+Le 9 même, Mark Karpelès a ouvert un Nano X envoyé de Malaisie.
+Il est arrivé encore sous film.
+Derrière l'écran, à la place de la mousse, il a trouvé la carte.
+Le 10 octobre, Ledger a confirmé un implant dans l'appareil d'une victime.
+Le 13, il a décrit la carte LTE.
+Selon lui, toutes les pertes confirmées concernaient des appareils vendus par CryptoBilis.
+Deux jours plus tard, il a accusé « un groupe criminel sophistiqué »
+et a durci les règles pour ses revendeurs. Pas d'appareils en vitrine.
+Remis à l'achat. Pas de revente des retours.
+Puis la police de Singapour a signalé au moins 2 cas depuis le 10 septembre.
+Environ 3,5 millions de dollars de Singapour. Appareils achetés en boutique.
+En Europe, la chaîne d'électronique MediaMarkt a suspendu ses ventes Ledger.
+Ce n'était donc pas un seul revendeur, dans un seul pays.
+Puis, le 14 novembre à 19:43 UTC, 4 portefeuilles Tron ont été vidés.
+10 minutes après, 9 portefeuilles Bitcoin, dans un bloc. Puis d'autres.
+Cette fois, les appareils ne venaient pas d'Asie du Sud-Est.
+Un Ledger Flex et un Ledger Stax achetés à Dubaï. Un Flex acheté à Berlin.
+1,68 million de dollars, sur 16 portefeuilles.
+Et dans le même bloc, une adresse Tron a payé les frais de réseau.
+Selon Bitquery, c'était la même adresse de contrôle.
+Le 19 novembre, Ledger a écrit qu'il s'agit du même incident.
+Des appareils piégés hors d'Asie du Sud-Est. Et d'autres pourraient apparaître.
+Ledger propose désormais aux propriétaires inquiets une radiographie dans son usine de Vierzon,
+en France.
+Si votre portefeuille vient d'un magasin ou d'un revendeur,
+voici ce que conseille la police.
+Si vous doutez de l'appareil, cessez de l'utiliser.
+N'y saisissez pas votre phrase de récupération.
+Contactez le fabricant via son support officiel.
+Si vous pensez que les mots ont fuité, transférez le reste vers un nouveau portefeuille,
+avec une nouvelle phrase, sur un appareil de confiance.
+Et ne partagez jamais ces mots.
+Ni avec quelqu'un qui dit venir du fabricant.
+Ni avec quelqu'un qui dit être la police.
+Au moment de cette vidéo, nous n'avons trouvé ni arrestation ni inculpation publique.
+On ne sait pas qui a posé les cartes, ni à quel maillon de la chaîne.
+On ne sait pas qui a racheté CryptoBilis.
+Ledger n'a pas confirmé combien d'appareils ont été piégés,
+ni combien a été perdu au total.
+Et on ne sait pas si c'est fini.
+Ledger dit lui-même que d'autres appareils pourraient apparaître.
+Voici ce qu'on sait. La puce n'a jamais été cassée.
+Quelque part, il y a une boîte comme celle-ci. Film tendu. Scellé intact.
+Un scellé prouve que la boîte n'a pas été ouverte depuis qu'on l'a fermée.
+Il ne dit pas qui l'a fermée.
+Et la piste de l'argent du voleur commence par un retrait sur une plateforme.
+Les plateformes ont des traces.
+Si elles mènent à un nom, personne ne l'a dit. Pour l'instant.
+Avant de vous fier à un scellé, demandez qui l'a posé.
+Je suis Thomas Archer. C'était Siphon Files.
