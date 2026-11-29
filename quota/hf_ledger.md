@@ -46,3 +46,5 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 - Imagini Z-Image: 49 (run-1, 769 s de ceas) + 8 refăcute (run-2, 115 s) ≈ **$1,4**.
 - Ținuta lui Thomas pentru ep. 005: 3 portrete Z-Image (21 s) + birou Qwen-Image-Edit ≈ **$0,3**.
 - Nu schimbă startul zilei 4 pentru clipurile ep. 004 (29 nov, 07:40).
+
+**29 nov, 07:41 (ZIUA 4, start real):** longcat-batch cu d15, e8, f6, g5 (4 clipuri 720p; al 4-lea din credite, ≤ $2/zi). Ziua 5 cel mai devreme 30 nov, 08:41: k5, k6, b7 (ultima zi de clipuri).
