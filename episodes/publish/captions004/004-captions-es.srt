@@ -1,0 +1,619 @@
+1
+00:00:01,200 --> 00:00:02,710
+Esta caja nunca se ha abierto.
+
+2
+00:00:05,610 --> 00:00:07,877
+El plástico está tenso. El precinto, intacto.
+
+3
+00:00:08,777 --> 00:00:12,930
+Dentro hay una billetera física auténtica. El chip real. El software real.
+
+4
+00:00:13,830 --> 00:00:16,805
+El 9 de octubre se vaciaron 335 billeteras.
+
+5
+00:00:16,845 --> 00:00:21,330
+Ledger vinculó las pérdidas confirmadas a dispositivos como este.
+
+6
+00:00:23,830 --> 00:00:27,399
+Unos 102 millones de dólares, según un recuento on-chain.
+
+7
+00:00:28,299 --> 00:00:31,278
+Nadie rompió el chip. Nadie descifró el código.
+
+8
+00:00:32,179 --> 00:00:33,408
+Alguien solo leyó la pantalla.
+
+9
+00:00:39,657 --> 00:00:43,027
+Soy Thomas Archer, el narrador IA de Siphon Files.
+
+10
+00:00:43,527 --> 00:00:45,945
+Cada afirmación de este vídeo tiene una fuente.
+
+11
+00:00:46,545 --> 00:00:48,402
+Ledger no ha confirmado las cifras totales.
+
+12
+00:00:48,442 --> 00:00:50,068
+Así que te diremos quién las contó.
+
+13
+00:00:53,168 --> 00:00:57,488
+El 29 de septiembre, una dirección Bitcoin recibió 80 monedas.
+
+14
+00:00:58,188 --> 00:01:00,977
+Entonces eran unos 5 millones de dólares.
+
+15
+00:01:01,678 --> 00:01:04,219
+Las monedas fueron a un Ledger. Una billetera física.
+
+16
+00:01:04,259 --> 00:01:07,431
+Un pequeño aparato que mantiene tus claves lejos de internet.
+
+17
+00:01:08,031 --> 00:01:09,842
+Es el consejo que recibe todo el mundo.
+
+18
+00:01:09,882 --> 00:01:13,358
+No dejes tus monedas en un exchange. Compra una billetera fría.
+
+19
+00:01:13,398 --> 00:01:16,113
+Escribe las 24 palabras en papel. Guárdalas bien.
+
+20
+00:01:16,713 --> 00:01:18,642
+El aparato venía de CryptoBilis.
+
+21
+00:01:18,682 --> 00:01:20,550
+No de un desconocido en internet.
+
+22
+00:01:20,590 --> 00:01:25,482
+Un revendedor autorizado de Ledger para Malasia, Indonesia y Filipinas.
+
+23
+00:01:26,282 --> 00:01:28,907
+Pero diez días después, las 80 monedas habían desaparecido.
+
+24
+00:01:29,707 --> 00:01:31,971
+Salieron en un solo bloque de Bitcoin.
+
+25
+00:01:32,011 --> 00:01:34,892
+Junto con las monedas de otras 110 billeteras.
+
+26
+00:01:35,493 --> 00:01:39,702
+Sin enlace de phishing. Sin falsa llamada de soporte. Sin malware en un portátil.
+
+27
+00:01:40,602 --> 00:01:43,319
+¿Cómo se roba una billetera que nunca se conecta?
+
+28
+00:01:43,919 --> 00:01:46,289
+Para responder, hay que abrir la caja.
+
+29
+00:01:50,289 --> 00:01:51,765
+Un Ledger tiene dos cerebros.
+
+30
+00:01:52,365 --> 00:01:53,755
+El primero es un chip seguro.
+
+31
+00:01:53,795 --> 00:01:56,814
+Guarda tus claves y está hecho para no dejarlas salir nunca.
+
+32
+00:01:57,414 --> 00:01:59,301
+El segundo es un chip corriente.
+
+33
+00:01:59,341 --> 00:02:02,511
+Controla los botones, el Bluetooth. Y la pantalla.
+
+34
+00:02:03,111 --> 00:02:05,783
+En 2020, Ledger dejó escrita una regla para el Nano X.
+
+35
+00:02:05,823 --> 00:02:10,195
+Ese segundo chip podía estar totalmente comprometido y los fondos seguirían a salvo.
+
+36
+00:02:12,895 --> 00:02:16,473
+Porque el secreto nunca sale del chip seguro. Salvo una vez.
+
+37
+00:02:17,172 --> 00:02:21,588
+Al configurar el aparato, te muestra tu frase de recuperación. 24 palabras.
+
+38
+00:02:21,628 --> 00:02:24,166
+En la pantalla. Para que las copies.
+
+39
+00:02:24,766 --> 00:02:27,741
+Durante unos minutos, tu secreto más valioso está a la vista.
+
+40
+00:02:28,540 --> 00:02:29,895
+Ahora, detrás de la pantalla.
+
+41
+00:02:30,495 --> 00:02:33,972
+Los investigadores que abrieron unidades manipuladas encontraron una placa extra,
+
+42
+00:02:34,012 --> 00:02:38,681
+metida donde debería haber una tira de espuma. Un microcontrolador. Un módem móvil.
+
+43
+00:02:38,721 --> 00:02:40,152
+Una antena. Y una eSIM.
+
+44
+00:02:42,452 --> 00:02:46,127
+Para hacer sitio, la batería original se cambió por una más pequeña.
+
+45
+00:02:46,728 --> 00:02:50,977
+El propio equipo de seguridad de Ledger, el Donjon, describió lo que hace el implante.
+
+46
+00:02:51,477 --> 00:02:53,685
+Lee los datos que van a la pantalla.
+
+47
+00:02:53,725 --> 00:02:56,583
+Cuando ve las palabras de recuperación, las descodifica.
+
+48
+00:02:56,623 --> 00:02:59,699
+Luego las envía por LTE. La red móvil.
+
+49
+00:03:00,398 --> 00:03:02,010
+No toca el chip seguro.
+
+50
+00:03:02,050 --> 00:03:04,002
+No cambia ni una sola transacción.
+
+51
+00:03:04,603 --> 00:03:07,071
+Y no necesita tu portátil ni tu teléfono.
+
+52
+00:03:07,111 --> 00:03:08,747
+Traía su propia conexión.
+
+53
+00:03:09,446 --> 00:03:12,782
+Ningún virus que pillar. Ningún enlace que pulsar. Solo una caja.
+
+54
+00:03:13,682 --> 00:03:16,711
+La verificación de Ledger está hecha para probar el chip seguro.
+
+55
+00:03:16,751 --> 00:03:19,565
+Y en estos aparatos, el chip seguro era el auténtico.
+
+56
+00:03:23,566 --> 00:03:24,982
+Pero esta placa no era nueva.
+
+57
+00:03:25,582 --> 00:03:29,938
+Según Tibane Labs, un grupo de investigación que documentó el implante,
+
+58
+00:03:29,978 --> 00:03:35,117
+el primer aviso público sobre un Nano X manipulado apareció en Reddit en agosto de 2025.
+
+59
+00:03:35,717 --> 00:03:39,292
+Este año, el hacker de hardware Joe Grand desmontó uno en un escenario.
+
+60
+00:03:39,332 --> 00:03:43,170
+Mostró la batería más pequeña y la placa que no debería estar ahí.
+
+61
+00:03:43,771 --> 00:03:47,675
+El 16 de septiembre, Mark Karpelès publicó fotos de una versión más nueva.
+
+62
+00:03:47,715 --> 00:03:49,810
+La llamó «toda una evolución».
+
+63
+00:03:50,410 --> 00:03:55,192
+Esas unidades venían de otros canales. Tiendas en línea de Japón.
+
+64
+00:03:55,232 --> 00:03:56,564
+No de CryptoBilis.
+
+65
+00:03:57,164 --> 00:04:01,557
+El implante ya era público. Lo que nadie había mostrado era una ola de pérdidas reales.
+
+66
+00:04:02,357 --> 00:04:03,611
+Eso estaba a punto de cambiar.
+
+67
+00:04:04,411 --> 00:04:07,207
+En marzo, CryptoBilis había cambiado de manos.
+
+68
+00:04:07,807 --> 00:04:10,894
+Sus fundadores dijeron después que la empresa se vendió a un equipo nuevo
+
+69
+00:04:10,934 --> 00:04:14,656
+y que entregaron todas las operaciones. No han nombrado al comprador.
+
+70
+00:04:14,696 --> 00:04:16,074
+Niegan cualquier implicación.
+
+71
+00:04:16,873 --> 00:04:20,192
+¿Quién era el dueño en octubre? Nadie lo ha dicho en público.
+
+72
+00:04:24,192 --> 00:04:25,882
+Así que el ladrón empezó a prepararse.
+
+73
+00:04:25,922 --> 00:04:27,986
+Y la blockchain guardó los recibos.
+
+74
+00:04:28,586 --> 00:04:33,605
+El 24 de septiembre, un retiro del exchange Bybit llegó a una billetera de la
+
+75
+00:04:33,645 --> 00:04:34,478
+red Tron.
+
+76
+00:04:35,078 --> 00:04:37,221
+Ese dinero pagó después las comisiones del ataque.
+
+77
+00:04:37,821 --> 00:04:43,679
+Desde el día 25, el ladrón hizo pruebas. 21 bucles pequeños en Tron. 20 en Ethereum.
+
+78
+00:04:45,579 --> 00:04:47,119
+Recuerda una sola cosa de esto.
+
+79
+00:04:47,159 --> 00:04:50,429
+Una única dirección Tron, que hacía de billetera de control del ladrón.
+
+80
+00:04:53,129 --> 00:04:55,835
+Mientras tanto, las víctimas seguían cargando sus billeteras.
+
+81
+00:04:55,875 --> 00:05:00,393
+Bitquery halló que unas 6 de cada 10 billeteras vaciadas recibieron fondos por primera vez en los últimos
+
+82
+00:05:00,433 --> 00:05:01,033
+90 días.
+
+83
+00:05:01,472 --> 00:05:04,336
+Alguien tenía las claves de antemano. Y esperó.
+
+84
+00:05:11,336 --> 00:05:18,465
+A las 04:59 UTC, 30 billeteras Tron recibieron una clave nueva. Cada una pagó 100 TRX.
+
+85
+00:05:19,265 --> 00:05:22,069
+El ladrón aún no robaba. Cambiaba las cerraduras.
+
+86
+00:05:25,269 --> 00:05:31,006
+A las 05:07. 25 billeteras Tron firman la misma aprobación, en 3 segundos.
+
+87
+00:05:31,607 --> 00:05:34,576
+Salen 29 millones de dólares en 6 segundos.
+
+88
+00:05:35,276 --> 00:05:38,817
+Luego BNB Chain. Polygon. Ethereum. Solana.
+
+89
+00:05:39,417 --> 00:05:45,857
+A las 05:54, un bloque de Bitcoin. 111 billeteras vaciadas a la vez. Ahí iban las 80 monedas.
+
+90
+00:05:46,557 --> 00:05:49,500
+Otra billetera, con fondos desde el 15 de septiembre,
+
+91
+00:05:49,540 --> 00:05:52,854
+perdió 7 millones de dólares en Tether en una sola transacción.
+
+92
+00:05:53,453 --> 00:05:57,284
+Una billetera Tron había recibido 33 millones de dólares desde que empezó octubre.
+
+93
+00:05:57,324 --> 00:05:58,974
+Parecía un negocio.
+
+94
+00:05:59,575 --> 00:06:05,738
+Según Bitquery, el total llegó a 102 millones de dólares, de 335 billeteras,
+
+95
+00:06:05,778 --> 00:06:06,936
+en 6 redes.
+
+96
+00:06:07,935 --> 00:06:10,474
+Casi todo se fue antes de que sonara la alarma.
+
+97
+00:06:13,575 --> 00:06:15,265
+Pero las stablecoins se pueden congelar.
+
+98
+00:06:15,305 --> 00:06:17,207
+Y al mediodía, Tether estaba congelando.
+
+99
+00:06:17,807 --> 00:06:20,238
+El primer congelamiento llegó a las 12:09 UTC.
+
+100
+00:06:20,278 --> 00:06:23,456
+7 horas después de que se vaciaran las primeras billeteras.
+
+101
+00:06:25,556 --> 00:06:27,487
+Unos 10 millones de dólares quedaron bloqueados.
+
+102
+00:06:29,387 --> 00:06:31,858
+El ladrón también lo había previsto.
+
+103
+00:06:31,898 --> 00:06:37,128
+23,7 millones de dólares en Tether se cambiaron a USDD, un token que Tether no puede congelar.
+
+104
+00:06:37,828 --> 00:06:42,110
+El resto pasó por THORChain, Chainflip y otros servicios de intercambio.
+
+105
+00:06:42,150 --> 00:06:44,248
+A Tornado Cash. A través de Zcash.
+
+106
+00:06:45,048 --> 00:06:49,477
+Ese mismo día 9, Mark Karpelès abrió un Nano X que le enviaron desde Malasia.
+
+107
+00:06:49,517 --> 00:06:51,528
+Llegó aún con su plástico.
+
+108
+00:06:52,128 --> 00:06:55,179
+Detrás de la pantalla, donde debería estar la espuma, encontró la placa.
+
+109
+00:06:56,080 --> 00:07:00,012
+El 10 de octubre, Ledger confirmó un implante en el aparato de una víctima.
+
+110
+00:07:00,052 --> 00:07:02,420
+El día 13, describió la placa LTE.
+
+111
+00:07:02,460 --> 00:07:06,733
+Dijo que todas las pérdidas confirmadas implicaban aparatos vendidos por CryptoBilis.
+
+112
+00:07:07,333 --> 00:07:10,772
+Dos días después, culpó a «un grupo criminal sofisticado»
+
+113
+00:07:10,812 --> 00:07:14,605
+y endureció las reglas para sus revendedores. Sin aparatos en exposición.
+
+114
+00:07:14,645 --> 00:07:17,358
+Entregados en la compra. Sin reventa de devoluciones.
+
+115
+00:07:17,958 --> 00:07:22,766
+Después, la policía de Singapur informó de al menos 2 casos desde el 10 de septiembre.
+
+116
+00:07:22,806 --> 00:07:26,496
+Unos 3,5 millones de dólares singapurenses. Aparatos comprados en tiendas locales.
+
+117
+00:07:27,096 --> 00:07:31,303
+En Europa, la cadena de electrónica MediaMarkt pausó sus ventas de Ledger.
+
+118
+00:07:32,103 --> 00:07:34,885
+Así que no era solo un revendedor, en un solo país.
+
+119
+00:07:38,884 --> 00:07:45,565
+Luego, el 14 de noviembre, a las 19:43 UTC, se vaciaron 4 billeteras Tron.
+
+120
+00:07:46,165 --> 00:07:50,238
+10 minutos después, 9 billeteras Bitcoin, en un bloque. Y más.
+
+121
+00:07:50,838 --> 00:07:54,088
+Esta vez, los aparatos no venían del Sudeste Asiático.
+
+122
+00:07:54,128 --> 00:07:58,494
+Un Ledger Flex y un Ledger Stax comprados en Dubái. Un Flex comprado en Berlín.
+
+123
+00:07:59,094 --> 00:08:02,469
+1,68 millones de dólares, de 16 billeteras.
+
+124
+00:08:04,368 --> 00:08:08,520
+Y en el mismo bloque del vaciado, una dirección Tron pagó las comisiones.
+
+125
+00:08:09,320 --> 00:08:12,318
+Según Bitquery, era la misma dirección de control.
+
+126
+00:08:13,218 --> 00:08:16,824
+El 19 de noviembre, Ledger escribió que es el mismo incidente.
+
+127
+00:08:16,864 --> 00:08:20,825
+Aparatos manipulados fuera del Sudeste Asiático. Y puede haber más.
+
+128
+00:08:21,525 --> 00:08:26,233
+Ledger ofrece ahora a los dueños preocupados una inspección por rayos X en su fábrica de Vierzon,
+
+129
+00:08:26,273 --> 00:08:26,873
+Francia.
+
+130
+00:08:30,693 --> 00:08:33,649
+Si tienes una billetera física comprada en una tienda o a un revendedor,
+
+131
+00:08:33,689 --> 00:08:35,138
+esto es lo que aconseja la policía.
+
+132
+00:08:35,738 --> 00:08:37,978
+Si sospechas del aparato, deja de usarlo.
+
+133
+00:08:38,018 --> 00:08:40,203
+No escribas en él tu frase de recuperación.
+
+134
+00:08:40,243 --> 00:08:42,857
+Contacta al fabricante por su soporte oficial.
+
+135
+00:08:43,558 --> 00:08:47,105
+Si crees que las palabras se filtraron, mueve lo que quede a otra billetera,
+
+136
+00:08:47,145 --> 00:08:50,108
+con una frase nueva, configurada en un aparato de confianza.
+
+137
+00:08:50,808 --> 00:08:52,014
+Y nunca compartas esas palabras.
+
+138
+00:08:52,054 --> 00:08:54,594
+Ni con quien diga ser de la empresa.
+
+139
+00:08:54,634 --> 00:08:56,636
+Ni con quien diga ser la policía.
+
+140
+00:09:00,836 --> 00:09:04,668
+Mientras hacemos este vídeo, no hallamos arrestos públicos ni cargos.
+
+141
+00:09:05,369 --> 00:09:08,533
+No sabemos quién instaló las placas, ni en qué punto de la cadena.
+
+142
+00:09:08,573 --> 00:09:10,485
+No sabemos quién compró CryptoBilis.
+
+143
+00:09:11,185 --> 00:09:14,432
+Ledger no ha confirmado cuántos aparatos se manipularon
+
+144
+00:09:14,472 --> 00:09:16,116
+ni cuánto se perdió en total.
+
+145
+00:09:16,816 --> 00:09:18,818
+Y no sabemos si ha terminado.
+
+146
+00:09:18,858 --> 00:09:21,756
+La propia Ledger dice que pueden aparecer más aparatos.
+
+147
+00:09:22,556 --> 00:09:25,026
+Esto es lo que sí sabemos. El chip nunca se rompió.
+
+148
+00:09:27,726 --> 00:09:31,638
+En algún lugar hay una caja como esta. Plástico tenso. Precinto intacto.
+
+149
+00:09:32,337 --> 00:09:35,635
+Un precinto demuestra que la caja no se abrió desde que alguien la cerró.
+
+150
+00:09:35,675 --> 00:09:37,780
+No te dice quién fue ese alguien.
+
+151
+00:09:38,580 --> 00:09:42,356
+Y el rastro del dinero empieza con un retiro de un exchange.
+
+152
+00:09:42,396 --> 00:09:43,650
+Los exchanges guardan datos.
+
+153
+00:09:44,250 --> 00:09:48,166
+Si esos registros llevan a un nombre, nadie lo ha dicho. Por ahora.
+
+154
+00:09:49,167 --> 00:09:51,738
+Antes de fiarte de un precinto, pregunta quién lo puso.
+
+155
+00:09:52,737 --> 00:09:55,148
+Soy Thomas Archer. Esto fue Siphon Files.

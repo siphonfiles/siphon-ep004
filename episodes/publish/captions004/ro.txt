@@ -1,0 +1,155 @@
+Cutia n-a fost deschisă niciodată.
+Folia e strânsă. Sigiliul e intact.
+Înăuntru e un portofel hardware autentic. Cipul real. Software-ul real.
+Pe 9 octombrie, 335 de portofele au fost golite.
+Ledger a legat pierderile confirmate de dispozitive ca acesta.
+Circa 102 milioane de dolari, după o numărătoare on-chain.
+Nimeni n-a spart cipul. Nimeni n-a spart codul.
+Cineva doar a citit ecranul.
+Sunt Thomas Archer, naratorul AI al Siphon Files.
+Fiecare afirmație din acest video are o sursă.
+Ledger n-a confirmat totalurile.
+Așa că vă spunem cine a numărat.
+Pe 29 septembrie, o adresă Bitcoin a primit 80 de monede.
+Atunci, asta însemna cam 5 milioane de dolari.
+Monedele au ajuns pe un Ledger. Un portofel hardware.
+Un dispozitiv mic care îți ține cheile departe de internet.
+E sfatul pe care îl primește toată lumea.
+Nu-ți lăsa monedele pe o bursă. Cumpără un portofel rece.
+Scrie cele 24 de cuvinte pe hârtie. Păstrează-le în siguranță.
+Dispozitivul venea de la CryptoBilis.
+Nu de la un necunoscut de pe internet.
+Un revânzător autorizat Ledger, listat pentru Malaezia, Indonezia și Filipine.
+Dar zece zile mai târziu, cele 80 de monede dispăruseră.
+Au plecat într-un singur bloc Bitcoin.
+Împreună cu monedele altor 110 portofele.
+Niciun link de phishing. Niciun apel fals de la suport. Niciun malware pe laptop.
+Atunci cum jefuiești un portofel care nu intră niciodată online?
+Ca să răspundem, trebuie să deschidem cutia.
+Un Ledger are două creiere.
+Primul e un cip securizat.
+El îți ține cheile și e construit să nu le lase niciodată să iasă.
+Al doilea e un cip obișnuit.
+El se ocupă de butoane, de Bluetooth. Și de ecran.
+În 2020, Ledger a scris o regulă pentru Nano X.
+Al doilea cip putea fi compromis complet, iar fondurile ar fi rămas în siguranță.
+Pentru că secretul nu iese niciodată din cipul securizat. Cu o excepție.
+Când configurezi dispozitivul, îți arată fraza de recuperare. 24 de cuvinte.
+Pe ecran. Ca să le poți copia.
+Câteva minute, cel mai valoros secret al tău e la vedere.
+Acum, în spatele ecranului.
+Cercetătorii care au deschis exemplare modificate au găsit o placă în plus,
+pusă acolo unde ar trebui să fie o bandă de spumă. Un microcontroler. Un modem celular.
+O antenă. Și un eSIM.
+Ca să facă loc, bateria originală fusese înlocuită cu una mai mică.
+Echipa de securitate a Ledger, Donjon, a descris ce face implantul.
+Citește datele care merg spre ecran.
+Când vede cuvintele de recuperare, le decodează.
+Apoi le trimite prin LTE. Rețeaua mobilă.
+Nu atinge cipul securizat.
+Nu schimbă nicio tranzacție.
+Și nu are nevoie de laptopul sau de telefonul tău.
+Își aducea propria conexiune.
+Niciun virus de luat. Niciun link de apăsat. Doar o cutie.
+Verificarea de autenticitate Ledger e făcută să testeze cipul securizat.
+Iar în aceste dispozitive, cipul securizat era cel real.
+Dar placa asta nu era nouă.
+Potrivit Tibane Labs, un grup de cercetare care a documentat implantul,
+primul avertisment public despre un Nano X modificat a apărut pe Reddit în august 2025.
+Anul acesta, hackerul hardware Joe Grand a desfăcut unul pe scenă.
+A arătat bateria mai mică și placa care n-ar trebui să fie acolo.
+Pe 16 septembrie, Mark Karpelès a publicat poze cu o versiune mai nouă.
+A numit-o „o adevărată evoluție”.
+Acele exemplare de cercetare veneau din alte canale. Site-uri de vânzare din Japonia.
+Nu de la CryptoBilis.
+Deci implantul era public. Ce nu arătase încă nimeni era un val de pierderi reale.
+Asta urma să se schimbe.
+În martie, CryptoBilis își schimbase proprietarul.
+Fondatorii au spus mai târziu că firma a fost vândută unei echipe noi
+și că au predat toate operațiunile. N-au numit cumpărătorul.
+Neagă orice implicare.
+Cine deținea magazinul în octombrie? Nimeni n-a spus public.
+Așa că hoțul a început pregătirile.
+Iar blockchainul a păstrat chitanțele.
+Pe 24 septembrie, o retragere de pe bursa Bybit a ajuns într-un portofel din
+rețeaua Tron.
+Banii aceia au plătit mai târziu taxele atacului.
+Din 25, hoțul a făcut teste. 21 de bucle mici pe Tron. 20 pe Ethereum.
+Rețineți un singur lucru de aici.
+O singură adresă Tron, folosită ca portofel de control al hoțului.
+Între timp, victimele își încărcau mai departe portofelele.
+Bitquery a constatat că aproximativ 6 din 10 portofele golite primiseră primii bani în ultimele
+90 de zile.
+Cineva avea cheile dinainte. Și a așteptat.
+La 04:59 UTC, 30 de portofele Tron au primit o cheie nouă. Fiecare a plătit o taxă de 100 TRX.
+Hoțul încă nu fura. Hoțul schimba încuietorile.
+La 05:07. 25 de portofele Tron semnează aceeași aprobare, în 3 secunde.
+29 de milioane de dolari pleacă în 6 secunde.
+Apoi BNB Chain. Polygon. Ethereum. Solana.
+La 05:54, un bloc Bitcoin. 111 portofele, golite împreună. Cele 80 de monede erau acolo.
+Un alt portofel, alimentat prima dată pe 15 septembrie,
+a pierdut 7 milioane de dolari în Tether într-o singură tranzacție.
+Un portofel Tron primise 33 de milioane de dolari de la începutul lui octombrie.
+Arăta ca o afacere.
+După numărătoarea Bitquery, totalul a ajuns la 102 milioane de dolari, din 335 de portofele,
+pe 6 rețele.
+Cea mai mare parte dispăruse înainte să tragă cineva alarma.
+Dar stablecoinurile pot fi înghețate.
+Iar până la prânz, Tether îngheța.
+Prima înghețare a venit la 12:09 UTC.
+La 7 ore după golirea primelor portofele.
+Circa 10 milioane de dolari au rămas blocați.
+Hoțul se pregătise și pentru asta.
+23,7 milioane de dolari în Tether au fost schimbați în USDD, un token pe care Tether nu-l poate îngheța.
+Restul a trecut prin THORChain, Chainflip și alte servicii de schimb.
+În Tornado Cash. Prin Zcash.
+Chiar pe 9, Mark Karpelès a deschis un Nano X trimis din Malaezia.
+A sosit încă în folie.
+În spatele ecranului, unde ar trebui să fie spuma, a găsit placa.
+Pe 10 octombrie, Ledger a confirmat un implant în dispozitivul unei victime.
+Pe 13, a descris placa LTE.
+A spus că toate pierderile confirmate implicau dispozitive vândute prin CryptoBilis.
+Două zile mai târziu, a dat vina pe „un grup infracțional sofisticat”
+și a înăsprit regulile pentru revânzătorii săi. Fără dispozitive expuse.
+Predate la cumpărare. Fără revânzarea celor returnate.
+Apoi poliția din Singapore a raportat cel puțin 2 cazuri din 10 septembrie.
+Circa 3,5 milioane de dolari singaporezi. Dispozitive cumpărate din magazine locale.
+În Europa, lanțul de electronice MediaMarkt a oprit vânzările Ledger.
+Deci nu era doar un revânzător, într-o singură țară.
+Apoi, pe 14 noiembrie, la 19:43 UTC, 4 portofele Tron s-au golit.
+10 minute mai târziu, 9 portofele Bitcoin, într-un bloc. Apoi altele.
+De data asta, dispozitivele nu veneau din Asia de Sud-Est.
+Un Ledger Flex și un Ledger Stax cumpărate în Dubai. Un Flex cumpărat în Berlin.
+1,68 milioane de dolari, din 16 portofele.
+Iar în același bloc cu golirea, o adresă Tron a plătit taxele rețelei.
+Potrivit Bitquery, era aceeași adresă de control.
+Pe 19 noiembrie, Ledger a scris că e același incident.
+Dispozitive modificate în afara Asiei de Sud-Est. Și s-ar putea găsi și altele.
+Ledger le oferă acum proprietarilor îngrijorați o inspecție cu raze X la fabrica din Vierzon,
+Franța.
+Dacă ai un portofel hardware din magazin sau de la un revânzător,
+iată ce recomandă poliția.
+Dacă bănuiești dispozitivul, nu-l mai folosi.
+Nu-ți introduce fraza de recuperare în el.
+Contactează producătorul prin suportul oficial.
+Dacă crezi că cuvintele s-au scurs, mută ce a rămas într-un portofel nou,
+cu o frază nouă, configurat pe un dispozitiv de încredere.
+Și nu da nimănui acele cuvinte.
+Nici cuiva care spune că e de la firma portofelului.
+Nici cuiva care spune că e de la poliție.
+În timp ce facem acest video, n-am găsit nicio arestare publică și nicio acuzație.
+Nu știm cine a montat plăcile, nici în ce punct al lanțului.
+Nu știm cine a cumpărat CryptoBilis.
+Ledger n-a confirmat câte dispozitive au fost modificate
+sau cât s-a pierdut în total.
+Și nu știm dacă s-a terminat.
+Chiar Ledger spune că pot apărea și alte dispozitive.
+Iată ce știm. Cipul n-a fost spart niciodată.
+Undeva, există o cutie ca asta. Folia strânsă. Sigiliul intact.
+Un sigiliu dovedește că cutia n-a fost deschisă de când a închis-o cineva.
+Nu-ți spune cine a fost acel cineva.
+Iar urma banilor hoțului începe cu o retragere de pe o bursă.
+Bursele păstrează evidențe.
+Dacă acele evidențe duc la un nume, nimeni n-a spus. Deocamdată.
+Înainte să ai încredere într-un sigiliu, întreabă cine l-a pus.
+Sunt Thomas Archer. Acesta a fost Siphon Files.

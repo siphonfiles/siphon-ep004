@@ -1,0 +1,155 @@
+Esta caja nunca se ha abierto.
+El plástico está tenso. El precinto, intacto.
+Dentro hay una billetera física auténtica. El chip real. El software real.
+El 9 de octubre se vaciaron 335 billeteras.
+Ledger vinculó las pérdidas confirmadas a dispositivos como este.
+Unos 102 millones de dólares, según un recuento on-chain.
+Nadie rompió el chip. Nadie descifró el código.
+Alguien solo leyó la pantalla.
+Soy Thomas Archer, el narrador IA de Siphon Files.
+Cada afirmación de este vídeo tiene una fuente.
+Ledger no ha confirmado las cifras totales.
+Así que te diremos quién las contó.
+El 29 de septiembre, una dirección Bitcoin recibió 80 monedas.
+Entonces eran unos 5 millones de dólares.
+Las monedas fueron a un Ledger. Una billetera física.
+Un pequeño aparato que mantiene tus claves lejos de internet.
+Es el consejo que recibe todo el mundo.
+No dejes tus monedas en un exchange. Compra una billetera fría.
+Escribe las 24 palabras en papel. Guárdalas bien.
+El aparato venía de CryptoBilis.
+No de un desconocido en internet.
+Un revendedor autorizado de Ledger para Malasia, Indonesia y Filipinas.
+Pero diez días después, las 80 monedas habían desaparecido.
+Salieron en un solo bloque de Bitcoin.
+Junto con las monedas de otras 110 billeteras.
+Sin enlace de phishing. Sin falsa llamada de soporte. Sin malware en un portátil.
+¿Cómo se roba una billetera que nunca se conecta?
+Para responder, hay que abrir la caja.
+Un Ledger tiene dos cerebros.
+El primero es un chip seguro.
+Guarda tus claves y está hecho para no dejarlas salir nunca.
+El segundo es un chip corriente.
+Controla los botones, el Bluetooth. Y la pantalla.
+En 2020, Ledger dejó escrita una regla para el Nano X.
+Ese segundo chip podía estar totalmente comprometido y los fondos seguirían a salvo.
+Porque el secreto nunca sale del chip seguro. Salvo una vez.
+Al configurar el aparato, te muestra tu frase de recuperación. 24 palabras.
+En la pantalla. Para que las copies.
+Durante unos minutos, tu secreto más valioso está a la vista.
+Ahora, detrás de la pantalla.
+Los investigadores que abrieron unidades manipuladas encontraron una placa extra,
+metida donde debería haber una tira de espuma. Un microcontrolador. Un módem móvil.
+Una antena. Y una eSIM.
+Para hacer sitio, la batería original se cambió por una más pequeña.
+El propio equipo de seguridad de Ledger, el Donjon, describió lo que hace el implante.
+Lee los datos que van a la pantalla.
+Cuando ve las palabras de recuperación, las descodifica.
+Luego las envía por LTE. La red móvil.
+No toca el chip seguro.
+No cambia ni una sola transacción.
+Y no necesita tu portátil ni tu teléfono.
+Traía su propia conexión.
+Ningún virus que pillar. Ningún enlace que pulsar. Solo una caja.
+La verificación de Ledger está hecha para probar el chip seguro.
+Y en estos aparatos, el chip seguro era el auténtico.
+Pero esta placa no era nueva.
+Según Tibane Labs, un grupo de investigación que documentó el implante,
+el primer aviso público sobre un Nano X manipulado apareció en Reddit en agosto de 2025.
+Este año, el hacker de hardware Joe Grand desmontó uno en un escenario.
+Mostró la batería más pequeña y la placa que no debería estar ahí.
+El 16 de septiembre, Mark Karpelès publicó fotos de una versión más nueva.
+La llamó «toda una evolución».
+Esas unidades venían de otros canales. Tiendas en línea de Japón.
+No de CryptoBilis.
+El implante ya era público. Lo que nadie había mostrado era una ola de pérdidas reales.
+Eso estaba a punto de cambiar.
+En marzo, CryptoBilis había cambiado de manos.
+Sus fundadores dijeron después que la empresa se vendió a un equipo nuevo
+y que entregaron todas las operaciones. No han nombrado al comprador.
+Niegan cualquier implicación.
+¿Quién era el dueño en octubre? Nadie lo ha dicho en público.
+Así que el ladrón empezó a prepararse.
+Y la blockchain guardó los recibos.
+El 24 de septiembre, un retiro del exchange Bybit llegó a una billetera de la
+red Tron.
+Ese dinero pagó después las comisiones del ataque.
+Desde el día 25, el ladrón hizo pruebas. 21 bucles pequeños en Tron. 20 en Ethereum.
+Recuerda una sola cosa de esto.
+Una única dirección Tron, que hacía de billetera de control del ladrón.
+Mientras tanto, las víctimas seguían cargando sus billeteras.
+Bitquery halló que unas 6 de cada 10 billeteras vaciadas recibieron fondos por primera vez en los últimos
+90 días.
+Alguien tenía las claves de antemano. Y esperó.
+A las 04:59 UTC, 30 billeteras Tron recibieron una clave nueva. Cada una pagó 100 TRX.
+El ladrón aún no robaba. Cambiaba las cerraduras.
+A las 05:07. 25 billeteras Tron firman la misma aprobación, en 3 segundos.
+Salen 29 millones de dólares en 6 segundos.
+Luego BNB Chain. Polygon. Ethereum. Solana.
+A las 05:54, un bloque de Bitcoin. 111 billeteras vaciadas a la vez. Ahí iban las 80 monedas.
+Otra billetera, con fondos desde el 15 de septiembre,
+perdió 7 millones de dólares en Tether en una sola transacción.
+Una billetera Tron había recibido 33 millones de dólares desde que empezó octubre.
+Parecía un negocio.
+Según Bitquery, el total llegó a 102 millones de dólares, de 335 billeteras,
+en 6 redes.
+Casi todo se fue antes de que sonara la alarma.
+Pero las stablecoins se pueden congelar.
+Y al mediodía, Tether estaba congelando.
+El primer congelamiento llegó a las 12:09 UTC.
+7 horas después de que se vaciaran las primeras billeteras.
+Unos 10 millones de dólares quedaron bloqueados.
+El ladrón también lo había previsto.
+23,7 millones de dólares en Tether se cambiaron a USDD, un token que Tether no puede congelar.
+El resto pasó por THORChain, Chainflip y otros servicios de intercambio.
+A Tornado Cash. A través de Zcash.
+Ese mismo día 9, Mark Karpelès abrió un Nano X que le enviaron desde Malasia.
+Llegó aún con su plástico.
+Detrás de la pantalla, donde debería estar la espuma, encontró la placa.
+El 10 de octubre, Ledger confirmó un implante en el aparato de una víctima.
+El día 13, describió la placa LTE.
+Dijo que todas las pérdidas confirmadas implicaban aparatos vendidos por CryptoBilis.
+Dos días después, culpó a «un grupo criminal sofisticado»
+y endureció las reglas para sus revendedores. Sin aparatos en exposición.
+Entregados en la compra. Sin reventa de devoluciones.
+Después, la policía de Singapur informó de al menos 2 casos desde el 10 de septiembre.
+Unos 3,5 millones de dólares singapurenses. Aparatos comprados en tiendas locales.
+En Europa, la cadena de electrónica MediaMarkt pausó sus ventas de Ledger.
+Así que no era solo un revendedor, en un solo país.
+Luego, el 14 de noviembre, a las 19:43 UTC, se vaciaron 4 billeteras Tron.
+10 minutos después, 9 billeteras Bitcoin, en un bloque. Y más.
+Esta vez, los aparatos no venían del Sudeste Asiático.
+Un Ledger Flex y un Ledger Stax comprados en Dubái. Un Flex comprado en Berlín.
+1,68 millones de dólares, de 16 billeteras.
+Y en el mismo bloque del vaciado, una dirección Tron pagó las comisiones.
+Según Bitquery, era la misma dirección de control.
+El 19 de noviembre, Ledger escribió que es el mismo incidente.
+Aparatos manipulados fuera del Sudeste Asiático. Y puede haber más.
+Ledger ofrece ahora a los dueños preocupados una inspección por rayos X en su fábrica de Vierzon,
+Francia.
+Si tienes una billetera física comprada en una tienda o a un revendedor,
+esto es lo que aconseja la policía.
+Si sospechas del aparato, deja de usarlo.
+No escribas en él tu frase de recuperación.
+Contacta al fabricante por su soporte oficial.
+Si crees que las palabras se filtraron, mueve lo que quede a otra billetera,
+con una frase nueva, configurada en un aparato de confianza.
+Y nunca compartas esas palabras.
+Ni con quien diga ser de la empresa.
+Ni con quien diga ser la policía.
+Mientras hacemos este vídeo, no hallamos arrestos públicos ni cargos.
+No sabemos quién instaló las placas, ni en qué punto de la cadena.
+No sabemos quién compró CryptoBilis.
+Ledger no ha confirmado cuántos aparatos se manipularon
+ni cuánto se perdió en total.
+Y no sabemos si ha terminado.
+La propia Ledger dice que pueden aparecer más aparatos.
+Esto es lo que sí sabemos. El chip nunca se rompió.
+En algún lugar hay una caja como esta. Plástico tenso. Precinto intacto.
+Un precinto demuestra que la caja no se abrió desde que alguien la cerró.
+No te dice quién fue ese alguien.
+Y el rastro del dinero empieza con un retiro de un exchange.
+Los exchanges guardan datos.
+Si esos registros llevan a un nombre, nadie lo ha dicho. Por ahora.
+Antes de fiarte de un precinto, pregunta quién lo puso.
+Soy Thomas Archer. Esto fue Siphon Files.

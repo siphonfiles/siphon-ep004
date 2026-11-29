@@ -1,0 +1,619 @@
+1
+00:00:01,200 --> 00:00:02,710
+Cutia n-a fost deschisă niciodată.
+
+2
+00:00:05,610 --> 00:00:07,877
+Folia e strânsă. Sigiliul e intact.
+
+3
+00:00:08,777 --> 00:00:12,930
+Înăuntru e un portofel hardware autentic. Cipul real. Software-ul real.
+
+4
+00:00:13,830 --> 00:00:16,805
+Pe 9 octombrie, 335 de portofele au fost golite.
+
+5
+00:00:16,845 --> 00:00:21,330
+Ledger a legat pierderile confirmate de dispozitive ca acesta.
+
+6
+00:00:23,830 --> 00:00:27,399
+Circa 102 milioane de dolari, după o numărătoare on-chain.
+
+7
+00:00:28,299 --> 00:00:31,278
+Nimeni n-a spart cipul. Nimeni n-a spart codul.
+
+8
+00:00:32,179 --> 00:00:33,408
+Cineva doar a citit ecranul.
+
+9
+00:00:39,657 --> 00:00:43,027
+Sunt Thomas Archer, naratorul AI al Siphon Files.
+
+10
+00:00:43,527 --> 00:00:45,945
+Fiecare afirmație din acest video are o sursă.
+
+11
+00:00:46,545 --> 00:00:48,402
+Ledger n-a confirmat totalurile.
+
+12
+00:00:48,442 --> 00:00:50,068
+Așa că vă spunem cine a numărat.
+
+13
+00:00:53,168 --> 00:00:57,488
+Pe 29 septembrie, o adresă Bitcoin a primit 80 de monede.
+
+14
+00:00:58,188 --> 00:01:00,977
+Atunci, asta însemna cam 5 milioane de dolari.
+
+15
+00:01:01,678 --> 00:01:04,219
+Monedele au ajuns pe un Ledger. Un portofel hardware.
+
+16
+00:01:04,259 --> 00:01:07,431
+Un dispozitiv mic care îți ține cheile departe de internet.
+
+17
+00:01:08,031 --> 00:01:09,842
+E sfatul pe care îl primește toată lumea.
+
+18
+00:01:09,882 --> 00:01:13,358
+Nu-ți lăsa monedele pe o bursă. Cumpără un portofel rece.
+
+19
+00:01:13,398 --> 00:01:16,113
+Scrie cele 24 de cuvinte pe hârtie. Păstrează-le în siguranță.
+
+20
+00:01:16,713 --> 00:01:18,642
+Dispozitivul venea de la CryptoBilis.
+
+21
+00:01:18,682 --> 00:01:20,550
+Nu de la un necunoscut de pe internet.
+
+22
+00:01:20,590 --> 00:01:25,482
+Un revânzător autorizat Ledger, listat pentru Malaezia, Indonezia și Filipine.
+
+23
+00:01:26,282 --> 00:01:28,907
+Dar zece zile mai târziu, cele 80 de monede dispăruseră.
+
+24
+00:01:29,707 --> 00:01:31,971
+Au plecat într-un singur bloc Bitcoin.
+
+25
+00:01:32,011 --> 00:01:34,892
+Împreună cu monedele altor 110 portofele.
+
+26
+00:01:35,493 --> 00:01:39,702
+Niciun link de phishing. Niciun apel fals de la suport. Niciun malware pe laptop.
+
+27
+00:01:40,602 --> 00:01:43,319
+Atunci cum jefuiești un portofel care nu intră niciodată online?
+
+28
+00:01:43,919 --> 00:01:46,289
+Ca să răspundem, trebuie să deschidem cutia.
+
+29
+00:01:50,289 --> 00:01:51,765
+Un Ledger are două creiere.
+
+30
+00:01:52,365 --> 00:01:53,755
+Primul e un cip securizat.
+
+31
+00:01:53,795 --> 00:01:56,814
+El îți ține cheile și e construit să nu le lase niciodată să iasă.
+
+32
+00:01:57,414 --> 00:01:59,301
+Al doilea e un cip obișnuit.
+
+33
+00:01:59,341 --> 00:02:02,511
+El se ocupă de butoane, de Bluetooth. Și de ecran.
+
+34
+00:02:03,111 --> 00:02:05,783
+În 2020, Ledger a scris o regulă pentru Nano X.
+
+35
+00:02:05,823 --> 00:02:10,195
+Al doilea cip putea fi compromis complet, iar fondurile ar fi rămas în siguranță.
+
+36
+00:02:12,895 --> 00:02:16,473
+Pentru că secretul nu iese niciodată din cipul securizat. Cu o excepție.
+
+37
+00:02:17,172 --> 00:02:21,588
+Când configurezi dispozitivul, îți arată fraza de recuperare. 24 de cuvinte.
+
+38
+00:02:21,628 --> 00:02:24,166
+Pe ecran. Ca să le poți copia.
+
+39
+00:02:24,766 --> 00:02:27,741
+Câteva minute, cel mai valoros secret al tău e la vedere.
+
+40
+00:02:28,540 --> 00:02:29,895
+Acum, în spatele ecranului.
+
+41
+00:02:30,495 --> 00:02:33,972
+Cercetătorii care au deschis exemplare modificate au găsit o placă în plus,
+
+42
+00:02:34,012 --> 00:02:38,681
+pusă acolo unde ar trebui să fie o bandă de spumă. Un microcontroler. Un modem celular.
+
+43
+00:02:38,721 --> 00:02:40,152
+O antenă. Și un eSIM.
+
+44
+00:02:42,452 --> 00:02:46,127
+Ca să facă loc, bateria originală fusese înlocuită cu una mai mică.
+
+45
+00:02:46,728 --> 00:02:50,977
+Echipa de securitate a Ledger, Donjon, a descris ce face implantul.
+
+46
+00:02:51,477 --> 00:02:53,685
+Citește datele care merg spre ecran.
+
+47
+00:02:53,725 --> 00:02:56,583
+Când vede cuvintele de recuperare, le decodează.
+
+48
+00:02:56,623 --> 00:02:59,699
+Apoi le trimite prin LTE. Rețeaua mobilă.
+
+49
+00:03:00,398 --> 00:03:02,010
+Nu atinge cipul securizat.
+
+50
+00:03:02,050 --> 00:03:04,002
+Nu schimbă nicio tranzacție.
+
+51
+00:03:04,603 --> 00:03:07,071
+Și nu are nevoie de laptopul sau de telefonul tău.
+
+52
+00:03:07,111 --> 00:03:08,747
+Își aducea propria conexiune.
+
+53
+00:03:09,446 --> 00:03:12,782
+Niciun virus de luat. Niciun link de apăsat. Doar o cutie.
+
+54
+00:03:13,682 --> 00:03:16,711
+Verificarea de autenticitate Ledger e făcută să testeze cipul securizat.
+
+55
+00:03:16,751 --> 00:03:19,565
+Iar în aceste dispozitive, cipul securizat era cel real.
+
+56
+00:03:23,566 --> 00:03:24,982
+Dar placa asta nu era nouă.
+
+57
+00:03:25,582 --> 00:03:29,938
+Potrivit Tibane Labs, un grup de cercetare care a documentat implantul,
+
+58
+00:03:29,978 --> 00:03:35,117
+primul avertisment public despre un Nano X modificat a apărut pe Reddit în august 2025.
+
+59
+00:03:35,717 --> 00:03:39,292
+Anul acesta, hackerul hardware Joe Grand a desfăcut unul pe scenă.
+
+60
+00:03:39,332 --> 00:03:43,170
+A arătat bateria mai mică și placa care n-ar trebui să fie acolo.
+
+61
+00:03:43,771 --> 00:03:47,675
+Pe 16 septembrie, Mark Karpelès a publicat poze cu o versiune mai nouă.
+
+62
+00:03:47,715 --> 00:03:49,810
+A numit-o „o adevărată evoluție”.
+
+63
+00:03:50,410 --> 00:03:55,192
+Acele exemplare de cercetare veneau din alte canale. Site-uri de vânzare din Japonia.
+
+64
+00:03:55,232 --> 00:03:56,564
+Nu de la CryptoBilis.
+
+65
+00:03:57,164 --> 00:04:01,557
+Deci implantul era public. Ce nu arătase încă nimeni era un val de pierderi reale.
+
+66
+00:04:02,357 --> 00:04:03,611
+Asta urma să se schimbe.
+
+67
+00:04:04,411 --> 00:04:07,207
+În martie, CryptoBilis își schimbase proprietarul.
+
+68
+00:04:07,807 --> 00:04:10,894
+Fondatorii au spus mai târziu că firma a fost vândută unei echipe noi
+
+69
+00:04:10,934 --> 00:04:14,656
+și că au predat toate operațiunile. N-au numit cumpărătorul.
+
+70
+00:04:14,696 --> 00:04:16,074
+Neagă orice implicare.
+
+71
+00:04:16,873 --> 00:04:20,192
+Cine deținea magazinul în octombrie? Nimeni n-a spus public.
+
+72
+00:04:24,192 --> 00:04:25,882
+Așa că hoțul a început pregătirile.
+
+73
+00:04:25,922 --> 00:04:27,986
+Iar blockchainul a păstrat chitanțele.
+
+74
+00:04:28,586 --> 00:04:33,605
+Pe 24 septembrie, o retragere de pe bursa Bybit a ajuns într-un portofel din
+
+75
+00:04:33,645 --> 00:04:34,478
+rețeaua Tron.
+
+76
+00:04:35,078 --> 00:04:37,221
+Banii aceia au plătit mai târziu taxele atacului.
+
+77
+00:04:37,821 --> 00:04:43,679
+Din 25, hoțul a făcut teste. 21 de bucle mici pe Tron. 20 pe Ethereum.
+
+78
+00:04:45,579 --> 00:04:47,119
+Rețineți un singur lucru de aici.
+
+79
+00:04:47,159 --> 00:04:50,429
+O singură adresă Tron, folosită ca portofel de control al hoțului.
+
+80
+00:04:53,129 --> 00:04:55,835
+Între timp, victimele își încărcau mai departe portofelele.
+
+81
+00:04:55,875 --> 00:05:00,393
+Bitquery a constatat că aproximativ 6 din 10 portofele golite primiseră primii bani în ultimele
+
+82
+00:05:00,433 --> 00:05:01,033
+90 de zile.
+
+83
+00:05:01,472 --> 00:05:04,336
+Cineva avea cheile dinainte. Și a așteptat.
+
+84
+00:05:11,336 --> 00:05:18,465
+La 04:59 UTC, 30 de portofele Tron au primit o cheie nouă. Fiecare a plătit o taxă de 100 TRX.
+
+85
+00:05:19,265 --> 00:05:22,069
+Hoțul încă nu fura. Hoțul schimba încuietorile.
+
+86
+00:05:25,269 --> 00:05:31,006
+La 05:07. 25 de portofele Tron semnează aceeași aprobare, în 3 secunde.
+
+87
+00:05:31,607 --> 00:05:34,576
+29 de milioane de dolari pleacă în 6 secunde.
+
+88
+00:05:35,276 --> 00:05:38,817
+Apoi BNB Chain. Polygon. Ethereum. Solana.
+
+89
+00:05:39,417 --> 00:05:45,857
+La 05:54, un bloc Bitcoin. 111 portofele, golite împreună. Cele 80 de monede erau acolo.
+
+90
+00:05:46,557 --> 00:05:49,500
+Un alt portofel, alimentat prima dată pe 15 septembrie,
+
+91
+00:05:49,540 --> 00:05:52,854
+a pierdut 7 milioane de dolari în Tether într-o singură tranzacție.
+
+92
+00:05:53,453 --> 00:05:57,284
+Un portofel Tron primise 33 de milioane de dolari de la începutul lui octombrie.
+
+93
+00:05:57,324 --> 00:05:58,974
+Arăta ca o afacere.
+
+94
+00:05:59,575 --> 00:06:05,738
+După numărătoarea Bitquery, totalul a ajuns la 102 milioane de dolari, din 335 de portofele,
+
+95
+00:06:05,778 --> 00:06:06,936
+pe 6 rețele.
+
+96
+00:06:07,935 --> 00:06:10,474
+Cea mai mare parte dispăruse înainte să tragă cineva alarma.
+
+97
+00:06:13,575 --> 00:06:15,265
+Dar stablecoinurile pot fi înghețate.
+
+98
+00:06:15,305 --> 00:06:17,207
+Iar până la prânz, Tether îngheța.
+
+99
+00:06:17,807 --> 00:06:20,238
+Prima înghețare a venit la 12:09 UTC.
+
+100
+00:06:20,278 --> 00:06:23,456
+La 7 ore după golirea primelor portofele.
+
+101
+00:06:25,556 --> 00:06:27,487
+Circa 10 milioane de dolari au rămas blocați.
+
+102
+00:06:29,387 --> 00:06:31,858
+Hoțul se pregătise și pentru asta.
+
+103
+00:06:31,898 --> 00:06:37,128
+23,7 milioane de dolari în Tether au fost schimbați în USDD, un token pe care Tether nu-l poate îngheța.
+
+104
+00:06:37,828 --> 00:06:42,110
+Restul a trecut prin THORChain, Chainflip și alte servicii de schimb.
+
+105
+00:06:42,150 --> 00:06:44,248
+În Tornado Cash. Prin Zcash.
+
+106
+00:06:45,048 --> 00:06:49,477
+Chiar pe 9, Mark Karpelès a deschis un Nano X trimis din Malaezia.
+
+107
+00:06:49,517 --> 00:06:51,528
+A sosit încă în folie.
+
+108
+00:06:52,128 --> 00:06:55,179
+În spatele ecranului, unde ar trebui să fie spuma, a găsit placa.
+
+109
+00:06:56,080 --> 00:07:00,012
+Pe 10 octombrie, Ledger a confirmat un implant în dispozitivul unei victime.
+
+110
+00:07:00,052 --> 00:07:02,420
+Pe 13, a descris placa LTE.
+
+111
+00:07:02,460 --> 00:07:06,733
+A spus că toate pierderile confirmate implicau dispozitive vândute prin CryptoBilis.
+
+112
+00:07:07,333 --> 00:07:10,772
+Două zile mai târziu, a dat vina pe „un grup infracțional sofisticat”
+
+113
+00:07:10,812 --> 00:07:14,605
+și a înăsprit regulile pentru revânzătorii săi. Fără dispozitive expuse.
+
+114
+00:07:14,645 --> 00:07:17,358
+Predate la cumpărare. Fără revânzarea celor returnate.
+
+115
+00:07:17,958 --> 00:07:22,766
+Apoi poliția din Singapore a raportat cel puțin 2 cazuri din 10 septembrie.
+
+116
+00:07:22,806 --> 00:07:26,496
+Circa 3,5 milioane de dolari singaporezi. Dispozitive cumpărate din magazine locale.
+
+117
+00:07:27,096 --> 00:07:31,303
+În Europa, lanțul de electronice MediaMarkt a oprit vânzările Ledger.
+
+118
+00:07:32,103 --> 00:07:34,885
+Deci nu era doar un revânzător, într-o singură țară.
+
+119
+00:07:38,884 --> 00:07:45,565
+Apoi, pe 14 noiembrie, la 19:43 UTC, 4 portofele Tron s-au golit.
+
+120
+00:07:46,165 --> 00:07:50,238
+10 minute mai târziu, 9 portofele Bitcoin, într-un bloc. Apoi altele.
+
+121
+00:07:50,838 --> 00:07:54,088
+De data asta, dispozitivele nu veneau din Asia de Sud-Est.
+
+122
+00:07:54,128 --> 00:07:58,494
+Un Ledger Flex și un Ledger Stax cumpărate în Dubai. Un Flex cumpărat în Berlin.
+
+123
+00:07:59,094 --> 00:08:02,469
+1,68 milioane de dolari, din 16 portofele.
+
+124
+00:08:04,368 --> 00:08:08,520
+Iar în același bloc cu golirea, o adresă Tron a plătit taxele rețelei.
+
+125
+00:08:09,320 --> 00:08:12,318
+Potrivit Bitquery, era aceeași adresă de control.
+
+126
+00:08:13,218 --> 00:08:16,824
+Pe 19 noiembrie, Ledger a scris că e același incident.
+
+127
+00:08:16,864 --> 00:08:20,825
+Dispozitive modificate în afara Asiei de Sud-Est. Și s-ar putea găsi și altele.
+
+128
+00:08:21,525 --> 00:08:26,233
+Ledger le oferă acum proprietarilor îngrijorați o inspecție cu raze X la fabrica din Vierzon,
+
+129
+00:08:26,273 --> 00:08:26,873
+Franța.
+
+130
+00:08:30,693 --> 00:08:33,649
+Dacă ai un portofel hardware din magazin sau de la un revânzător,
+
+131
+00:08:33,689 --> 00:08:35,138
+iată ce recomandă poliția.
+
+132
+00:08:35,738 --> 00:08:37,978
+Dacă bănuiești dispozitivul, nu-l mai folosi.
+
+133
+00:08:38,018 --> 00:08:40,203
+Nu-ți introduce fraza de recuperare în el.
+
+134
+00:08:40,243 --> 00:08:42,857
+Contactează producătorul prin suportul oficial.
+
+135
+00:08:43,558 --> 00:08:47,105
+Dacă crezi că cuvintele s-au scurs, mută ce a rămas într-un portofel nou,
+
+136
+00:08:47,145 --> 00:08:50,108
+cu o frază nouă, configurat pe un dispozitiv de încredere.
+
+137
+00:08:50,808 --> 00:08:52,014
+Și nu da nimănui acele cuvinte.
+
+138
+00:08:52,054 --> 00:08:54,594
+Nici cuiva care spune că e de la firma portofelului.
+
+139
+00:08:54,634 --> 00:08:56,636
+Nici cuiva care spune că e de la poliție.
+
+140
+00:09:00,836 --> 00:09:04,668
+În timp ce facem acest video, n-am găsit nicio arestare publică și nicio acuzație.
+
+141
+00:09:05,369 --> 00:09:08,533
+Nu știm cine a montat plăcile, nici în ce punct al lanțului.
+
+142
+00:09:08,573 --> 00:09:10,485
+Nu știm cine a cumpărat CryptoBilis.
+
+143
+00:09:11,185 --> 00:09:14,432
+Ledger n-a confirmat câte dispozitive au fost modificate
+
+144
+00:09:14,472 --> 00:09:16,116
+sau cât s-a pierdut în total.
+
+145
+00:09:16,816 --> 00:09:18,818
+Și nu știm dacă s-a terminat.
+
+146
+00:09:18,858 --> 00:09:21,756
+Chiar Ledger spune că pot apărea și alte dispozitive.
+
+147
+00:09:22,556 --> 00:09:25,026
+Iată ce știm. Cipul n-a fost spart niciodată.
+
+148
+00:09:27,726 --> 00:09:31,638
+Undeva, există o cutie ca asta. Folia strânsă. Sigiliul intact.
+
+149
+00:09:32,337 --> 00:09:35,635
+Un sigiliu dovedește că cutia n-a fost deschisă de când a închis-o cineva.
+
+150
+00:09:35,675 --> 00:09:37,780
+Nu-ți spune cine a fost acel cineva.
+
+151
+00:09:38,580 --> 00:09:42,356
+Iar urma banilor hoțului începe cu o retragere de pe o bursă.
+
+152
+00:09:42,396 --> 00:09:43,650
+Bursele păstrează evidențe.
+
+153
+00:09:44,250 --> 00:09:48,166
+Dacă acele evidențe duc la un nume, nimeni n-a spus. Deocamdată.
+
+154
+00:09:49,167 --> 00:09:51,738
+Înainte să ai încredere într-un sigiliu, întreabă cine l-a pus.
+
+155
+00:09:52,737 --> 00:09:55,148
+Sunt Thomas Archer. Acesta a fost Siphon Files.
