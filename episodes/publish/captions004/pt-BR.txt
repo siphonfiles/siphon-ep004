@@ -1,0 +1,155 @@
+Esta caixa nunca foi aberta.
+O plástico está esticado. O lacre, intacto.
+Dentro há uma carteira física autêntica. O chip real. O software real.
+Em 9 de outubro, 335 carteiras foram esvaziadas.
+A Ledger ligou as perdas confirmadas a aparelhos como este.
+Cerca de 102 milhões de dólares, segundo uma contagem on-chain.
+Ninguém quebrou o chip. Ninguém decifrou o código.
+Alguém só leu a tela.
+Sou Thomas Archer, o narrador de IA do Siphon Files.
+Cada afirmação deste vídeo tem uma fonte.
+A Ledger não confirmou os totais.
+Então vamos dizer quem contou.
+Em 29 de setembro, um endereço Bitcoin recebeu 80 moedas.
+Na época, cerca de 5 milhões de dólares.
+As moedas foram para uma Ledger. Uma carteira física.
+Um pequeno aparelho que mantém suas chaves longe da internet.
+É o conselho que todo mundo recebe.
+Não deixe suas moedas numa corretora. Compre uma carteira fria.
+Anote as 24 palavras no papel. Guarde-as bem.
+O aparelho veio da CryptoBilis.
+Não de um estranho na internet.
+Uma revendedora autorizada da Ledger, listada para Malásia, Indonésia e Filipinas.
+Mas dez dias depois, as 80 moedas tinham sumido.
+Saíram num único bloco de Bitcoin.
+Junto com as moedas de outras 110 carteiras.
+Sem link de phishing. Sem falso suporte ao telefone. Sem malware no notebook.
+Então como se rouba uma carteira que nunca fica online?
+Para responder, precisamos abrir a caixa.
+Uma Ledger tem dois cérebros.
+O primeiro é um chip seguro.
+Ele guarda suas chaves e foi feito para nunca deixá-las sair.
+O segundo é um chip comum.
+Ele cuida dos botões, do Bluetooth. E da tela.
+Em 2020, a Ledger escreveu uma regra para o Nano X.
+Esse segundo chip podia ser totalmente comprometido, e os fundos continuariam seguros.
+Porque o segredo nunca sai do chip seguro. Exceto uma vez.
+Na configuração, o aparelho mostra sua frase de recuperação. 24 palavras.
+Na tela. Para você copiá-las.
+Por alguns minutos, seu segredo mais valioso fica à vista.
+Agora, olhe atrás da tela.
+Pesquisadores que abriram unidades adulteradas acharam uma placa a mais,
+encaixada onde devia haver uma faixa de espuma. Um microcontrolador. Um modem celular.
+Uma antena. E um eSIM.
+Para abrir espaço, a bateria original foi trocada por uma menor.
+A própria equipe de segurança da Ledger, o Donjon, descreveu o que o implante faz.
+Ele lê os dados enviados à tela.
+Quando vê as palavras de recuperação, ele as decodifica.
+Depois as envia por LTE. A rede móvel.
+Não mexe no chip seguro.
+Não altera nenhuma transação.
+E não precisa do seu notebook nem do seu celular.
+Tinha sua própria conexão.
+Nenhum vírus. Nenhum link para clicar. Só uma caixa.
+A verificação de autenticidade da Ledger testa o chip seguro.
+E nesses aparelhos, o chip seguro era o verdadeiro.
+Mas essa placa não era novidade.
+Segundo a Tibane Labs, um grupo de pesquisa que documentou o implante,
+o primeiro alerta público sobre um Nano X adulterado apareceu no Reddit em agosto de 2025.
+Este ano, o hacker de hardware Joe Grand desmontou um no palco.
+Mostrou a bateria menor e a placa que não devia estar ali.
+Em 16 de setembro, Mark Karpelès publicou fotos de uma versão mais nova.
+Chamou de "uma bela evolução".
+Essas unidades vieram de outros canais. Sites de venda no Japão.
+Não da CryptoBilis.
+O implante já era conhecido. Ninguém tinha mostrado uma onda de perdas reais.
+Isso estava para mudar.
+Em março, a CryptoBilis tinha mudado de dono.
+Os fundadores disseram depois que a empresa foi vendida a uma nova equipe
+e que entregaram todas as operações. Não disseram quem comprou.
+Negam qualquer envolvimento.
+Quem era o dono em outubro? Ninguém disse publicamente.
+Então o ladrão começou a se preparar.
+E a blockchain guardou os recibos.
+Em 24 de setembro, um saque da corretora Bybit caiu numa carteira da
+rede Tron.
+Esse dinheiro pagou depois as taxas do ataque.
+A partir do dia 25, o ladrão fez testes. 21 pequenos ciclos na Tron. 20 no Ethereum.
+Guarde uma coisa daqui.
+Um único endereço Tron, a carteira de controle do ladrão.
+Enquanto isso, as vítimas seguiam abastecendo suas carteiras.
+A Bitquery viu que cerca de 6 em 10 carteiras esvaziadas receberam fundos pela primeira vez nos últimos
+90 dias.
+Alguém tinha as chaves antes. E esperou.
+Às 04:59 UTC, 30 carteiras Tron ganharam uma nova chave. Cada uma pagou 100 TRX.
+O ladrão ainda não roubava. Trocava as fechaduras.
+Às 05:07. 25 carteiras Tron assinam a mesma aprovação, em 3 segundos.
+29 milhões de dólares saem em 6 segundos.
+Depois BNB Chain. Polygon. Ethereum. Solana.
+Às 05:54, um bloco de Bitcoin. 111 carteiras esvaziadas juntas. As 80 moedas estavam nele.
+Outra carteira, abastecida pela primeira vez em 15 de setembro,
+perdeu 7 milhões de dólares em Tether numa única transação.
+Uma carteira Tron tinha recebido 33 milhões de dólares desde o início de outubro.
+Parecia um negócio.
+Pela conta da Bitquery, o total chegou a 102 milhões de dólares, de 335 carteiras,
+em 6 redes.
+Quase tudo sumiu antes de alguém dar o alarme.
+Mas stablecoins podem ser congeladas.
+E ao meio-dia, a Tether já congelava.
+O primeiro congelamento veio às 12:09 UTC.
+7 horas depois de as primeiras carteiras serem esvaziadas.
+Cerca de 10 milhões de dólares ficaram travados.
+O ladrão também tinha previsto isso.
+23,7 milhões de dólares em Tether viraram USDD, um token que a Tether não pode congelar.
+O resto passou pela THORChain, Chainflip e outros serviços de troca.
+Para o Tornado Cash. Via Zcash.
+No próprio dia 9, Mark Karpelès abriu um Nano X enviado da Malásia.
+Chegou ainda no plástico.
+Atrás da tela, onde devia estar a espuma, ele achou a placa.
+Em 10 de outubro, a Ledger confirmou um implante no aparelho de uma vítima.
+No dia 13, descreveu a placa LTE.
+Disse que toda perda confirmada envolvia aparelhos vendidos pela CryptoBilis.
+Dois dias depois, culpou "um grupo criminoso sofisticado"
+e apertou as regras para revendedores. Nada de aparelhos em exposição.
+Entregues na compra. Sem revenda de devoluções.
+Depois, a polícia de Singapura relatou pelo menos 2 casos desde 10 de setembro.
+Cerca de 3,5 milhões de dólares de Singapura. Aparelhos de lojas locais.
+Na Europa, a rede de eletrônicos MediaMarkt suspendeu as vendas da Ledger.
+Então não era só uma revendedora, em um só país.
+Aí, em 14 de novembro, às 19:43 UTC, 4 carteiras Tron foram esvaziadas.
+10 minutos depois, 9 carteiras Bitcoin, num bloco. Depois mais.
+Desta vez, os aparelhos não vinham do Sudeste Asiático.
+Uma Ledger Flex e uma Ledger Stax compradas em Dubai. Uma Flex comprada em Berlim.
+1,68 milhão de dólares, de 16 carteiras.
+E no mesmo bloco do roubo, um endereço Tron pagou as taxas.
+Segundo a Bitquery, era o mesmo endereço de controle.
+Em 19 de novembro, a Ledger escreveu que é o mesmo incidente.
+Aparelhos adulterados fora do Sudeste Asiático. E podem surgir outros.
+A Ledger agora oferece a donos preocupados um raio X na sua fábrica em Vierzon,
+na França.
+Se você tem uma carteira física comprada em loja ou de revendedor,
+veja o que a polícia recomenda.
+Se suspeitar do aparelho, pare de usá-lo.
+Não digite nele sua frase de recuperação.
+Fale com o fabricante pelo suporte oficial.
+Se acha que as palavras vazaram, passe o que sobrou para outra carteira,
+com uma frase nova, num aparelho confiável.
+E nunca passe essas palavras.
+Nem com quem diz ser da empresa da carteira.
+Nem com quem diz ser da polícia.
+Enquanto fazemos este vídeo, não achamos prisão nem acusação pública.
+Não sabemos quem instalou as placas, nem em que ponto da cadeia.
+Não sabemos quem comprou a CryptoBilis.
+A Ledger não confirmou quantos aparelhos foram adulterados
+nem quanto se perdeu no total.
+E não sabemos se acabou.
+A própria Ledger diz que podem surgir mais aparelhos.
+O que sabemos: o chip nunca foi quebrado.
+Em algum lugar há uma caixa como esta. Plástico esticado. Lacre intacto.
+Um lacre prova que a caixa não foi aberta desde que alguém a fechou.
+Não diz quem foi esse alguém.
+E o rastro do dinheiro começa com um saque numa corretora.
+Corretoras guardam registros.
+Se levam a um nome, ninguém disse. Por enquanto.
+Antes de confiar num lacre, pergunte quem o colocou.
+Sou Thomas Archer. Este foi o Siphon Files.
