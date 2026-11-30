@@ -52,3 +52,5 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 **29 nov, 08:34 (ZIUA 4, start real):** longcat-batch cu d15, e8, f6, g5 (4 clipuri 720p; al 4-lea din credite, ≤ $2/zi). Ziua 5 cel mai devreme 30 nov, 09:34: k5, k6, b7 (ultima zi de clipuri).
 
 **29 nov, 08:57 (ziua 4, rezultat):** toate 4 clipurile au ieșit (d15 322 s, e8 322 s, f6 318 s, g5 318 s de așteptare; 720p). Verificat pe cadre (0,2 / 2 / 4,5 s): aceeași față, pulover vișiniu, birou identic. Al 4-lea clip din credite (~$0,3, ca în ziua 3). Thomas: 13/16. Ziua 5 (ultima) cel mai devreme 30 nov, 09:34: k5, k6, b7.
+
+**30 nov, 09:36 (ZIUA 5, ultima, start real):** longcat-batch cu k5, k6, b7 (3 clipuri 720p, în cota gratuită). Run 46375039147.
