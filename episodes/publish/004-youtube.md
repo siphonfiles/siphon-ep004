@@ -41,3 +41,8 @@ Earlier options (not used): "Inside the Ledger Implant Heist: $102M From Sealed 
 ## Final checks (30 Nov 2026)
 - ASR on the final mix, two models (`renders:reports/ep004_mix_asr_1_large-v3.md`, `_2_medium.en.md`): no real problem. Differences are only numbers written as digits, US/UK spelling, and homophones (cash/cache, four Tron/Fortron, attack's/attacks). Names: "Tibane" heard "Tiban"/"Tibarn" (the voice says it the French way, as intended); "Z-cash" heard "Zecash"/"Zercache" by one model each; ear check if wanted at 3:25 and 6:37.
 - Video `ep004-render-6`: Thomas 16/16, no flashes under 1 s, no repeated shots (only the Thomas desk set recurs), chapters on their cards.
+
+## Uploaded (30 Nov 2026)
+- YouTube video **SHmu_b3oLVw** (https://youtu.be/SHmu_b3oLVw), file from `ep004-render-7` (4K), title "Is Your Ledger Already Hacked?", **scheduled public Mon 14 Dec 2026, 18:00 (GMT+2)**.
+- Set: description (`004-description.txt`, chapters + sources), tags, English (UK), Education, AI use = Yes, not made for kids, playlist, thumbnail D, end screen, English captions.
+- Translated titles + uploaded captions published in 14 languages (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko).
