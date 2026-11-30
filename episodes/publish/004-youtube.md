@@ -39,3 +39,7 @@ Note: $102M is Bitquery's count, not confirmed by Ledger; the description says s
 - [S2], [S5], [S19] linked (29 Nov 2026; URLs as embedded/linked by Forklog, The Block and Ryder). To open once on X before upload: S19 post text and date. [S6] stays as text: no public URL found for the LinkedIn post (reported by Bitcoin.com News / Odaily).
 - Chapter times re-checked on `ep004-render-6` (30 Nov 2026): every chapter lands on its card. Captions: audio unchanged since the captions were made, so the timings match.
 - Captions in 14 languages done (29 Nov 2026): `episodes/publish/captions004/004-captions-<lang>.srt` (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko), same timings as the English file, checked with `scripts/build_captions_ep004.py` (numbers, names, reading speed). Translated titles/descriptions after the title is chosen.
+
+## Final checks (30 Nov 2026)
+- ASR on the final mix, two models (`renders:reports/ep004_mix_asr_1_large-v3.md`, `_2_medium.en.md`): no real problem. Differences are only numbers written as digits, US/UK spelling, and homophones (cash/cache, four Tron/Fortron, attack's/attacks). Names: "Tibane" heard "Tiban"/"Tibarn" (the voice says it the French way, as intended); "Z-cash" heard "Zecash"/"Zercache" by one model each; ear check if wanted at 3:25 and 6:37.
+- Video `ep004-render-6`: Thomas 16/16, no flashes under 1 s, no repeated shots (only the Thomas desk set recurs), chapters on their cards.
