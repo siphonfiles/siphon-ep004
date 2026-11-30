@@ -10,12 +10,10 @@ Video: Release `ep004-render-N` from `render-ep004.yml` (scale 1 = 1080p + 720p 
 | Description (copy-paste, 3359 / 5000 characters) | `episodes/publish/004-description.txt` |
 | English captions | `episodes/publish/004-captions-en.srt` (155 cues, `scripts/make_captions_ep004.py`) |
 
-## Title (3 options, the owner picks; if no choice by upload day, use 1)
-1. **Inside the Ledger Implant Heist: $102M From Sealed Wallets** (recommended: "Inside X" pattern, the number from the first 30 s, "sealed" matches the first image)
-2. The Hardware Wallet Hack That Never Touched the Chip
-3. A Spy Board Behind the Screen: The $102M Ledger Reseller Heist
+## Title (chosen by the owner, 30 Nov 2026)
+**Is Your Ledger Already Hacked?**
 
-Note: $102M is Bitquery's count, not confirmed by Ledger; the description says so in the first paragraph and in STATUS.
+Earlier options (not used): "Inside the Ledger Implant Heist: $102M From Sealed Wallets" and the others; the owner wanted no more "Inside…" titles and a simple question with "Ledger" in it.
 
 ## Details
 - **Playlist:** Siphon Files
