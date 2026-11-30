@@ -56,3 +56,5 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 **30 nov, 09:36 (ZIUA 5, ultima, start real):** longcat-batch cu k5, k6, b7 (3 clipuri 720p, în cota gratuită). Run 46375039147.
 
 **30 nov, 09:43 (ziua 5):** k5 reușit (720p, verificat pe cadre). k6 a căzut după ~75 s: Space-ul a anulat cererea (`CancelledError`), fără clip; s-au consumat cel mult ~1–2 min de cotă. **09:47:** k6 și b7 repornite în aceeași zi, tot în cota gratuită (~10,7 + ~2 + ~21,4 ≈ 34 min din 40). Run 46376448315.
+
+**30 nov, 09:59 (ziua 5, rezultat):** k6 (320 s) și b7 (321 s) reușite, 720p, verificate pe cadre. **Thomas 16/16 — generarea pentru ep. 004 s-a încheiat.** Cotă estimată azi ~34 min, $0. Clipurile Thomas pentru ep. 005 pot începe de la următoarea zi de cotă (cel mai devreme 1 dec, 10:36).
