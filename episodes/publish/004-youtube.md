@@ -1,16 +1,16 @@
-# Ep. 004 — YouTube upload package (draft, 28 Nov 2026)
+# Ep. 004 — YouTube upload package (30 Nov 2026, Thomas 16/16)
 
 Video: Release `ep004-render-N` from `render-ep004.yml` (scale 1 = 1080p + 720p preview; scale 2 = 4K, only with the owner's OK).
 
 ## Files
 | What | File |
 |---|---|
-| Video | Release `ep004-render-N` |
+| Video | Release `ep004-render-6` (1080p + 720p, 10:02, all 16 Thomas clips; 4K only with the owner's OK) |
 | Thumbnail (1280x720) | `thumbnails/ep004/ep004_thumbnail_FINAL.jpg` (= option D, "LEDGER / SEALED. / ALREADY ROBBED.", chosen by the owner 28 Nov 2026) |
 | Description (copy-paste, 3359 / 5000 characters) | `episodes/publish/004-description.txt` |
 | English captions | `episodes/publish/004-captions-en.srt` (155 cues, `scripts/make_captions_ep004.py`) |
 
-## Title (3 options, the owner picks)
+## Title (3 options, the owner picks; if no choice by upload day, use 1)
 1. **Inside the Ledger Implant Heist: $102M From Sealed Wallets** (recommended: "Inside X" pattern, the number from the first 30 s, "sealed" matches the first image)
 2. The Hardware Wallet Hack That Never Touched the Chip
 3. A Spy Board Behind the Screen: The $102M Ledger Reseller Heist
@@ -37,5 +37,5 @@ Note: $102M is Bitquery's count, not confirmed by Ledger; the description says s
 
 ## Still to do before upload
 - [S2], [S5], [S19] linked (29 Nov 2026; URLs as embedded/linked by Forklog, The Block and Ryder). To open once on X before upload: S19 post text and date. [S6] stays as text: no public URL found for the LinkedIn post (reported by Bitcoin.com News / Odaily).
-- Chapter times re-checked on the final render.
+- Chapter times re-checked on `ep004-render-6` (30 Nov 2026): every chapter lands on its card. Captions: audio unchanged since the captions were made, so the timings match.
 - Captions in 14 languages done (29 Nov 2026): `episodes/publish/captions004/004-captions-<lang>.srt` (ro, es, pt-BR, de, fr, it, pl, tr, ru, id, vi, hi, ja, ko), same timings as the English file, checked with `scripts/build_captions_ep004.py` (numbers, names, reading speed). Translated titles/descriptions after the title is chosen.
