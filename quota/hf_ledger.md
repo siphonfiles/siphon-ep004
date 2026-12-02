@@ -62,3 +62,5 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 **1 dec, 09:59 (EP. 005, ziua 1, start real):** cota resetată (confirmat de proprietar). longcat-batch în `siphon-ep005` cu i1, i2, i3, a9 (720p; al 4-lea din credite, ~$0,3). Run 46602977430. Reset estimat: 24 h după primul apel → ziua 2 la **2 dec, 10:01** (a10, b8, b9, c9), apoi ziua 3 (d10, d11, e7, f7) și ziua 4 (h5, h7, k6, k7), fiecare la +24 h 2 min. Notă: reamintirea veche de la 10:37 de azi e caducă (lotul a pornit deja).
 
 **1 dec, 10:30 (ziua 1, rezultat):** i1, i2, i3 reușite (cota gratuită); a9 căzut o dată („GPU task aborted”, ~4,5 min), reluat 10:22 și reușit. Peste cotă ≈ **~$1,2 din credite** (excepție acceptată de proprietar). **Regulă nouă (Proprietarul, 1 dec): nimic din credite de acum — max 3 clipuri/zi.** Thomas ep. 005: 4/16. Zilele 2–5: 2–5 dec, start 10:01 pe 2 dec.
+
+**2 dec, 10:02 (EP. 005, ziua 2, start):** longcat-batch în `siphon-ep005` cu a10, b8, b9 (720p, doar cota gratuită, fără reîncercări). Run 46837650962. Ziua 3: **3 dec, 10:04** (c9, d10, d11); apoi e7, f7, h5 (4 dec); h7, k6, k7 (5 dec).
