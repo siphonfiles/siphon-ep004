@@ -72,3 +72,5 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 **3 dec, 10:27 (ziua 3, rezultat):** c9, d10, d11 reușite (720p, cota gratuită, $0), verificate pe cadre. Thomas ep. 005: **10/16**.
 
 **4 dec, 10:08 (EP. 005, ziua 4, start):** longcat-batch în `siphon-ep005` cu e7, f7, h5 (720p, cota gratuită, fără reîncercări). Ziua 5: **5 dec, 10:10** (h7, k6, k7).
+
+**4 dec, 10:29 (ziua 4, rezultat):** e7, f7, h5 reușite (720p, cota gratuită, $0), verificate pe cadre. Thomas ep. 005: **13/16**.
