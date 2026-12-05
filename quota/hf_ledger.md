@@ -76,3 +76,5 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 **4 dec, 10:29 (ziua 4, rezultat):** e7, f7, h5 reușite (720p, cota gratuită, $0), verificate pe cadre. Thomas ep. 005: **13/16**.
 
 **5 dec, 10:11 (EP. 005, ziua 5, start):** longcat-batch în `siphon-ep005` cu h7, k6, k7 (ultimele; 720p, cota gratuită, fără reîncercări).
+
+**5 dec, 10:32 (ziua 5, rezultat):** h7, k6, k7 reușite (720p, cota gratuită, $0). **Thomas ep. 005: 16/16, gata.** Total ep. 005 din credite: doar ziua 1 (~$1,2). Cota HF e liberă de mâine (6 dec, 10:13) pentru ep. 006.
