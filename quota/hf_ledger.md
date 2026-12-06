@@ -79,4 +79,4 @@ Refaceri ilustrații t1_sealed_box, a7_empty_wallets, d11_drain (~1 min) + clipu
 
 **5 dec, 10:32 (ziua 5, rezultat):** h7, k6, k7 reușite (720p, cota gratuită, $0). **Thomas ep. 005: 16/16, gata.** Total ep. 005 din credite: doar ziua 1 (~$1,2). Cota HF e liberă de mâine (6 dec, 10:13) pentru ep. 006.
 
-**6 dec, 12:11 (EP. 008, ziua 1, prima folosire a cotei azi):** ținuta nouă a lui Thomas (3 portrete Z-Image ~25 s + biroul cu Qwen-Image-Edit ~99 s ≈ 2 min de cotă). **12:44:** longcat-batch în `siphon-ep008` cu i1, i2, i3 (720p, cota gratuită, fără reîncercări, fără credite). Ziua 2: **7 dec, ~12:13** (a11, a12, b10); apoi c6, d1, d7 (8 dec); e1, e4, e11 (9 dec); f1, f7, g8 (10 dec).
+**6 dec, 12:11 (EP. 008, ziua 1, prima folosire a cotei azi):** ținuta nouă a lui Thomas (3 portrete Z-Image ~25 s + biroul cu Qwen-Image-Edit ~99 s ≈ 2 min de cotă). **12:33:** longcat-batch în `siphon-ep008` cu i1, i2, i3 (720p, cota gratuită, fără reîncercări, fără credite). Ziua 2: **7 dec, ~12:13** (a11, a12, b10); apoi c6, d1, d7 (8 dec); e1, e4, e11 (9 dec); f1, f7, g8 (10 dec).
