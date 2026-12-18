@@ -19,6 +19,7 @@
 | 2026-11-30 | **Thomas 16/16, episodul gata de upload:** ziua 5 (k5, k6, b7; k6 anulat o dată de Space, repornit în aceeași zi, în cota gratuită). Release `ep004-render-6` (1080p + 720p, 10:02) verificat pe cadre; capitolele pe cartoane (1:47 redenumit „Inside the box”); subtitrări în 14 limbi (`episodes/publish/captions004/`); sursele S2/S5/S19 cu URL, S6 doar text; ASR pe mix cu două modele: fără probleme reale. Titlul: varianta 1 dacă proprietarul nu alege altceva. 4K doar cu acordul lui |
 | 2026-11-30 | **Titlul ep. 004 (ales de proprietar, 14:26): „Is Your Ledger Already Hacked?”.** Preferința lui: fără titluri „Inside…” repetate, mai simplu, cu „Ledger” în titlu. Etichetele de sursă [S..] rămân pe ecran. 4K pornit (cerut de proprietar), apoi upload programat pentru 14 dec, 18:00 |
 | 2026-11-30 | **Ep. 004 urcat și programat:** YouTube `SHmu_b3oLVw`, fișierul 4K din `ep004-render-7`, public **luni 14 dec 2026, 18:00**; descriere cu capitole și surse, tag-uri, playlist, thumbnail D, ecran de final, subtitrare EN + titlu tradus și subtitrare în 14 limbi. Următorul: montajul ep. 005 |
+| 2026-12-18 | **Short publicat (Proprietarul, 17:13: „short-uri epice pentru toate video-urile”):** https://youtube.com/shorts/4t95DqQW8CA, vertical 1080x1920 din teaserul episodului (fără generări HF), titlu-cârlig + subtitrări arse Anton, final „THE FULL STORY”; Public, Related video = episodul, AI use = Yes, English (UK). Generatorul: `siphon-core/shorts/make_short.py` |
 ---
 
 
